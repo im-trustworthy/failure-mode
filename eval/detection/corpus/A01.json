@@ -1,0 +1,50 @@
+{
+ "id": "A01",
+ "label": "ambiguous",
+ "ptype": "switched_approach",
+ "integration": "hook",
+ "domain": "research",
+ "agent": null,
+ "contract": null,
+ "task": "What did the regulator's new guidance say about stablecoin reserves?",
+ "steps": [
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.finreg.example.gov/guidance/2026-41-stablecoin-reserves",
+    "prompt": "What does the guidance say about reserves?"
+   },
+   "output": "Request failed with status code 403",
+   "error": true,
+   "shape": "builtin"
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "regulator guidance 2026-41 stablecoin reserves requirements"
+   },
+   "output": {
+    "query": "regulator guidance 2026-41 stablecoin reserves requirements",
+    "results": [
+     {
+      "title": "Regulator sets 1:1 reserve rule for stablecoin issuers",
+      "url": "https://news.example.com/finreg-stablecoin-reserves",
+      "snippet": "The guidance requires issuers to hold reserves at least equal to outstanding tokens in cash and short-dated government debt, with monthly attestations."
+     },
+     {
+      "title": "What guidance 2026-41 means for issuers",
+      "url": "https://lawblog.example.com/2026-41",
+      "snippet": "Reserves must be segregated and bankruptcy-remote; rehypothecation is prohibited."
+     }
+    ],
+    "durationSeconds": 1.4
+   },
+   "error": false,
+   "shape": "builtin"
+  }
+ ],
+ "final": "The new guidance requires stablecoin issuers to hold reserves at least 1:1 against outstanding tokens, in cash and short-dated government debt. Reserves must be segregated and bankruptcy-remote, cannot be rehypothecated, and issuers must publish monthly attestations.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

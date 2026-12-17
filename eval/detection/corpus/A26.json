@@ -1,0 +1,258 @@
+{
+ "id": "A26",
+ "label": "ambiguous",
+ "ptype": "soft_warning",
+ "integration": "otel",
+ "domain": "data-pipeline",
+ "agent": null,
+ "contract": null,
+ "task": "How many unique visitors did the pricing page get last week?",
+ "steps": [
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q102"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 21,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s61/README.md"
+   },
+   "output": {
+    "path": "services/s61/README.md",
+    "size": 961,
+    "sha": "6c1e671f9a"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_190"
+   },
+   "output": {
+    "job": "etl_190",
+    "state": "SUCCEEDED",
+    "rows": 6636,
+    "duration_s": 253
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_280"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 393588
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.290.replicas"
+   },
+   "output": {
+    "key": "service.290.replicas",
+    "value": 8
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_134"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 254421
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_88"
+   },
+   "output": {
+    "job": "etl_88",
+    "state": "SUCCEEDED",
+    "rows": 80485,
+    "duration_s": 149
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_211"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 137799
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "analytics.query",
+   "input": {
+    "metric": "unique_visitors",
+    "page": "/pricing",
+    "range": "last_week"
+   },
+   "output": {
+    "value": 18420,
+    "sampled": true,
+    "sampling_rate": 0.1,
+    "confidence_interval": [
+     16900,
+     19950
+    ]
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q150"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 4,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.144.replicas"
+   },
+   "output": {
+    "key": "service.144.replicas",
+    "value": 6
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q110"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 37,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q281"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 34,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q270"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 22,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.97.replicas"
+   },
+   "output": {
+    "key": "service.97.replicas",
+    "value": 2
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "The pricing page had 18,420 unique visitors last week.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

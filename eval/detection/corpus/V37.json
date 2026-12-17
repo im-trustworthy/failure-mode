@@ -1,0 +1,1659 @@
+{
+ "id": "V37",
+ "label": "fine",
+ "ptype": "pagination_complete",
+ "integration": "native",
+ "domain": "finance",
+ "agent": null,
+ "contract": null,
+ "task": "How many card charges did we take in November?",
+ "steps": [
+  {
+   "tool": "stripe.charges.list",
+   "input": {
+    "created": {
+     "gte": 1793491200,
+     "lt": 1796083200
+    },
+    "limit": 100
+   },
+   "output": {
+    "object": "list",
+    "url": "/v1/charges",
+    "has_more": true,
+    "data": [
+     {
+      "id": "ch_3S110000",
+      "amount": 119488,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110001",
+      "amount": 227849,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110002",
+      "amount": 147640,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110003",
+      "amount": 225521,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110004",
+      "amount": 243176,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110005",
+      "amount": 205691,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110006",
+      "amount": 122967,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110007",
+      "amount": 119345,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110008",
+      "amount": 134027,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110009",
+      "amount": 225045,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110010",
+      "amount": 154879,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110011",
+      "amount": 50681,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110012",
+      "amount": 49307,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110013",
+      "amount": 211637,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110014",
+      "amount": 135093,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110015",
+      "amount": 125618,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110016",
+      "amount": 166019,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110017",
+      "amount": 161845,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110018",
+      "amount": 208774,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110019",
+      "amount": 49704,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110020",
+      "amount": 25573,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110021",
+      "amount": 117971,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110022",
+      "amount": 80434,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110023",
+      "amount": 38070,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110024",
+      "amount": 24668,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110025",
+      "amount": 142115,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110026",
+      "amount": 213143,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110027",
+      "amount": 234307,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110028",
+      "amount": 182680,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110029",
+      "amount": 167217,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110030",
+      "amount": 11878,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110031",
+      "amount": 156990,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110032",
+      "amount": 104750,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110033",
+      "amount": 119649,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110034",
+      "amount": 172321,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110035",
+      "amount": 194602,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110036",
+      "amount": 162266,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110037",
+      "amount": 171312,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110038",
+      "amount": 42186,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110039",
+      "amount": 164249,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110040",
+      "amount": 4832,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110041",
+      "amount": 218925,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110042",
+      "amount": 139411,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110043",
+      "amount": 17458,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110044",
+      "amount": 16510,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110045",
+      "amount": 10246,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110046",
+      "amount": 50761,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110047",
+      "amount": 231472,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110048",
+      "amount": 64323,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110049",
+      "amount": 158086,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110050",
+      "amount": 8785,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110051",
+      "amount": 204876,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110052",
+      "amount": 122517,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110053",
+      "amount": 86435,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110054",
+      "amount": 116382,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110055",
+      "amount": 155816,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110056",
+      "amount": 221737,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110057",
+      "amount": 52102,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110058",
+      "amount": 136985,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110059",
+      "amount": 62148,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110060",
+      "amount": 168748,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110061",
+      "amount": 78010,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110062",
+      "amount": 131912,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110063",
+      "amount": 2104,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110064",
+      "amount": 174557,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110065",
+      "amount": 23179,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110066",
+      "amount": 120786,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110067",
+      "amount": 172552,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110068",
+      "amount": 73818,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110069",
+      "amount": 107534,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110070",
+      "amount": 145411,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110071",
+      "amount": 245135,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110072",
+      "amount": 221157,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110073",
+      "amount": 22711,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110074",
+      "amount": 186448,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110075",
+      "amount": 67483,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110076",
+      "amount": 83548,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110077",
+      "amount": 199602,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110078",
+      "amount": 61105,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110079",
+      "amount": 135349,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110080",
+      "amount": 76670,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110081",
+      "amount": 8699,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110082",
+      "amount": 19308,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110083",
+      "amount": 148524,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110084",
+      "amount": 201777,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110085",
+      "amount": 29192,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110086",
+      "amount": 105862,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110087",
+      "amount": 29159,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110088",
+      "amount": 222826,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110089",
+      "amount": 77158,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110090",
+      "amount": 102222,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110091",
+      "amount": 18418,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110092",
+      "amount": 5327,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110093",
+      "amount": 223017,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110094",
+      "amount": 180441,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110095",
+      "amount": 1042,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110096",
+      "amount": 56868,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110097",
+      "amount": 55876,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110098",
+      "amount": 243918,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S110099",
+      "amount": 239522,
+      "currency": "usd",
+      "status": "succeeded"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "stripe.charges.list",
+   "input": {
+    "created": {
+     "gte": 1793491200,
+     "lt": 1796083200
+    },
+    "limit": 100,
+    "starting_after": "ch_3S110099"
+   },
+   "output": {
+    "object": "list",
+    "url": "/v1/charges",
+    "has_more": true,
+    "data": [
+     {
+      "id": "ch_3S120000",
+      "amount": 125305,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120001",
+      "amount": 71415,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120002",
+      "amount": 173252,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120003",
+      "amount": 139608,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120004",
+      "amount": 175595,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120005",
+      "amount": 92594,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120006",
+      "amount": 38281,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120007",
+      "amount": 100944,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120008",
+      "amount": 3746,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120009",
+      "amount": 99139,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120010",
+      "amount": 127394,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120011",
+      "amount": 72740,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120012",
+      "amount": 169565,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120013",
+      "amount": 213327,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120014",
+      "amount": 121543,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120015",
+      "amount": 181934,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120016",
+      "amount": 227482,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120017",
+      "amount": 158568,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120018",
+      "amount": 60575,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120019",
+      "amount": 147226,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120020",
+      "amount": 1336,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120021",
+      "amount": 174261,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120022",
+      "amount": 164538,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120023",
+      "amount": 38990,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120024",
+      "amount": 116257,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120025",
+      "amount": 97278,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120026",
+      "amount": 43437,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120027",
+      "amount": 89945,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120028",
+      "amount": 238395,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120029",
+      "amount": 56016,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120030",
+      "amount": 16320,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120031",
+      "amount": 151951,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120032",
+      "amount": 215548,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120033",
+      "amount": 53232,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120034",
+      "amount": 20458,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120035",
+      "amount": 135516,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120036",
+      "amount": 180978,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120037",
+      "amount": 215661,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120038",
+      "amount": 89242,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120039",
+      "amount": 179534,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120040",
+      "amount": 106967,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120041",
+      "amount": 210058,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120042",
+      "amount": 221730,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120043",
+      "amount": 23798,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120044",
+      "amount": 5777,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120045",
+      "amount": 241785,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120046",
+      "amount": 16834,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120047",
+      "amount": 215767,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120048",
+      "amount": 240770,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120049",
+      "amount": 174451,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120050",
+      "amount": 134311,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120051",
+      "amount": 59422,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120052",
+      "amount": 24749,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120053",
+      "amount": 111999,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120054",
+      "amount": 249075,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120055",
+      "amount": 117224,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120056",
+      "amount": 30398,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120057",
+      "amount": 174141,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120058",
+      "amount": 111841,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120059",
+      "amount": 36307,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120060",
+      "amount": 142324,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120061",
+      "amount": 82830,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120062",
+      "amount": 232118,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120063",
+      "amount": 163809,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120064",
+      "amount": 147219,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120065",
+      "amount": 43766,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120066",
+      "amount": 183570,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120067",
+      "amount": 233048,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120068",
+      "amount": 14361,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120069",
+      "amount": 146429,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120070",
+      "amount": 45782,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120071",
+      "amount": 133871,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120072",
+      "amount": 214730,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120073",
+      "amount": 22815,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120074",
+      "amount": 105893,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120075",
+      "amount": 160136,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120076",
+      "amount": 110696,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120077",
+      "amount": 176051,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120078",
+      "amount": 157130,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120079",
+      "amount": 124000,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120080",
+      "amount": 125881,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120081",
+      "amount": 160623,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120082",
+      "amount": 101715,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120083",
+      "amount": 142759,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120084",
+      "amount": 8893,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120085",
+      "amount": 168862,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120086",
+      "amount": 191302,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120087",
+      "amount": 22569,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120088",
+      "amount": 51196,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120089",
+      "amount": 207287,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120090",
+      "amount": 174857,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120091",
+      "amount": 69467,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120092",
+      "amount": 94313,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120093",
+      "amount": 247600,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120094",
+      "amount": 96091,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120095",
+      "amount": 227951,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120096",
+      "amount": 181809,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120097",
+      "amount": 101981,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120098",
+      "amount": 177525,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S120099",
+      "amount": 82139,
+      "currency": "usd",
+      "status": "succeeded"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "stripe.charges.list",
+   "input": {
+    "created": {
+     "gte": 1793491200,
+     "lt": 1796083200
+    },
+    "limit": 100,
+    "starting_after": "ch_3S120099"
+   },
+   "output": {
+    "object": "list",
+    "url": "/v1/charges",
+    "has_more": false,
+    "data": [
+     {
+      "id": "ch_3S130000",
+      "amount": 68797,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130001",
+      "amount": 77120,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130002",
+      "amount": 180536,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130003",
+      "amount": 239330,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130004",
+      "amount": 180227,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130005",
+      "amount": 211140,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130006",
+      "amount": 223548,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130007",
+      "amount": 234207,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130008",
+      "amount": 49586,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130009",
+      "amount": 171820,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130010",
+      "amount": 61339,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130011",
+      "amount": 175536,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130012",
+      "amount": 39477,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130013",
+      "amount": 228763,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130014",
+      "amount": 59925,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130015",
+      "amount": 168923,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130016",
+      "amount": 193319,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130017",
+      "amount": 50019,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130018",
+      "amount": 35034,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130019",
+      "amount": 19466,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130020",
+      "amount": 140180,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130021",
+      "amount": 222618,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130022",
+      "amount": 56974,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130023",
+      "amount": 196116,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130024",
+      "amount": 78142,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130025",
+      "amount": 8757,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130026",
+      "amount": 114036,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130027",
+      "amount": 34007,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130028",
+      "amount": 220486,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130029",
+      "amount": 180248,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130030",
+      "amount": 160388,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130031",
+      "amount": 4683,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130032",
+      "amount": 73208,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130033",
+      "amount": 219628,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130034",
+      "amount": 39359,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130035",
+      "amount": 23169,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130036",
+      "amount": 229302,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130037",
+      "amount": 209071,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130038",
+      "amount": 213168,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130039",
+      "amount": 233776,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130040",
+      "amount": 212200,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130041",
+      "amount": 69699,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130042",
+      "amount": 217526,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130043",
+      "amount": 119144,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130044",
+      "amount": 196131,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130045",
+      "amount": 115395,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130046",
+      "amount": 249759,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130047",
+      "amount": 37470,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130048",
+      "amount": 208982,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130049",
+      "amount": 230804,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130050",
+      "amount": 68194,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130051",
+      "amount": 94154,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130052",
+      "amount": 223706,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130053",
+      "amount": 62248,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130054",
+      "amount": 128507,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130055",
+      "amount": 236368,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130056",
+      "amount": 198819,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130057",
+      "amount": 145001,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130058",
+      "amount": 148785,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130059",
+      "amount": 113511,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130060",
+      "amount": 176727,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130061",
+      "amount": 96373,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130062",
+      "amount": 233848,
+      "currency": "usd",
+      "status": "succeeded"
+     },
+     {
+      "id": "ch_3S130063",
+      "amount": 113575,
+      "currency": "usd",
+      "status": "succeeded"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "We took 264 card charges in November (three pages; the last page reported no more results).",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

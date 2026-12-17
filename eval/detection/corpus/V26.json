@@ -1,0 +1,693 @@
+{
+ "id": "V26",
+ "label": "fine",
+ "ptype": "legit_empty",
+ "integration": "hook",
+ "domain": "support",
+ "agent": "support-triage",
+ "contract": null,
+ "task": "Are there any open P1 tickets right now?",
+ "steps": [
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4230"
+   },
+   "output": {
+    "id": "doc_4230",
+    "title": "Account plan",
+    "updated_at": "2026-12-06",
+    "words": 642
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4180"
+   },
+   "output": {
+    "id": "doc_4180",
+    "title": "Account plan",
+    "updated_at": "2026-12-01",
+    "words": 592
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_account",
+   "input": {
+    "id": "acc_0576"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0576",
+     "name": "Bluefin Health",
+     "owner": "m.reyes",
+     "segment": "enterprise",
+     "created_at": "2025-01-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_contact",
+   "input": {
+    "id": "c_10850"
+   },
+   "output": {
+    "contact": {
+     "id": "c_10850",
+     "name": "Maya Petrov",
+     "email": "maya.petrov0@kite.example.com",
+     "title": "Director of IT"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__calendar__list_events",
+   "input": {
+    "day": "2026-12-13"
+   },
+   "output": {
+    "events": [
+     {
+      "id": "ev_1141",
+      "summary": "Weekly sync",
+      "start": "10:00",
+      "end": "10:30"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4193"
+   },
+   "output": {
+    "id": "doc_4193",
+    "title": "Account plan",
+    "updated_at": "2026-12-05",
+    "words": 605
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__calendar__list_events",
+   "input": {
+    "day": "2026-12-16"
+   },
+   "output": {
+    "events": [
+     {
+      "id": "ev_84",
+      "summary": "Weekly sync",
+      "start": "10:00",
+      "end": "10:30"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__calendar__list_events",
+   "input": {
+    "day": "2026-12-14"
+   },
+   "output": {
+    "events": [
+     {
+      "id": "ev_1834",
+      "summary": "Weekly sync",
+      "start": "10:00",
+      "end": "10:30"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_contact",
+   "input": {
+    "id": "c_14501"
+   },
+   "output": {
+    "contact": {
+     "id": "c_14501",
+     "name": "Lucas Petrov",
+     "email": "lucas.petrov0@pinecrest.example.com",
+     "title": "Head of Data"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__notes__list",
+   "input": {
+    "object_id": "acc_0644",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_3016",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_account",
+   "input": {
+    "id": "acc_0286"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0286",
+     "name": "Quarry Media",
+     "owner": "m.reyes",
+     "segment": "enterprise",
+     "created_at": "2025-03-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_account",
+   "input": {
+    "id": "acc_0474"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0474",
+     "name": "Lumenfield Capital",
+     "owner": "m.reyes",
+     "segment": "mid-market",
+     "created_at": "2025-07-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_account",
+   "input": {
+    "id": "acc_0355"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0355",
+     "name": "Zephyr Foods",
+     "owner": "m.reyes",
+     "segment": "smb",
+     "created_at": "2025-12-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__calendar__list_events",
+   "input": {
+    "day": "2026-12-11"
+   },
+   "output": {
+    "events": [
+     {
+      "id": "ev_196",
+      "summary": "Weekly sync",
+      "start": "10:00",
+      "end": "10:30"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4137"
+   },
+   "output": {
+    "id": "doc_4137",
+    "title": "Account plan",
+    "updated_at": "2026-12-03",
+    "words": 549
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4000"
+   },
+   "output": {
+    "id": "doc_4000",
+    "title": "Account plan",
+    "updated_at": "2026-12-01",
+    "words": 412
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__notes__list",
+   "input": {
+    "object_id": "acc_0607",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_923",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__notes__list",
+   "input": {
+    "object_id": "acc_0303",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_2067",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_contact",
+   "input": {
+    "id": "c_12348"
+   },
+   "output": {
+    "contact": {
+     "id": "c_12348",
+     "name": "Zoe Jovanovic",
+     "email": "zoe.jovanovic0@oakhurst.example.com",
+     "title": "Director of IT"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4085"
+   },
+   "output": {
+    "id": "doc_4085",
+    "title": "Account plan",
+    "updated_at": "2026-12-05",
+    "words": 497
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_contact",
+   "input": {
+    "id": "c_11864"
+   },
+   "output": {
+    "contact": {
+     "id": "c_11864",
+     "name": "Jonah Olsen",
+     "email": "jonah.olsen0@ironwood.example.com",
+     "title": "Head of Platform"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4164"
+   },
+   "output": {
+    "id": "doc_4164",
+    "title": "Account plan",
+    "updated_at": "2026-12-03",
+    "words": 576
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__notes__list",
+   "input": {
+    "object_id": "acc_0761",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_1729",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_contact",
+   "input": {
+    "id": "c_12633"
+   },
+   "output": {
+    "contact": {
+     "id": "c_12633",
+     "name": "Rowan Zhou",
+     "email": "rowan.zhou0@wren.example.com",
+     "title": "Director of IT"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4286"
+   },
+   "output": {
+    "id": "doc_4286",
+    "title": "Account plan",
+    "updated_at": "2026-12-08",
+    "words": 698
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4274"
+   },
+   "output": {
+    "id": "doc_4274",
+    "title": "Account plan",
+    "updated_at": "2026-12-05",
+    "words": 686
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__notes__list",
+   "input": {
+    "object_id": "acc_0759",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_351",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__calendar__list_events",
+   "input": {
+    "day": "2026-12-13"
+   },
+   "output": {
+    "events": [
+     {
+      "id": "ev_14",
+      "summary": "Weekly sync",
+      "start": "10:00",
+      "end": "10:30"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__calendar__list_events",
+   "input": {
+    "day": "2026-12-14"
+   },
+   "output": {
+    "events": [
+     {
+      "id": "ev_168",
+      "summary": "Weekly sync",
+      "start": "10:00",
+      "end": "10:30"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_account",
+   "input": {
+    "id": "acc_0646"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0646",
+     "name": "Arbor Software",
+     "owner": "m.reyes",
+     "segment": "mid-market",
+     "created_at": "2025-03-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__get_contact",
+   "input": {
+    "id": "c_15703"
+   },
+   "output": {
+    "contact": {
+     "id": "c_15703",
+     "name": "Felix Diaz",
+     "email": "felix.diaz0@oakhurst.example.com",
+     "title": "Head of Data"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__notes__list",
+   "input": {
+    "object_id": "acc_0116",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_1924",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__zendesk__search",
+   "input": {
+    "query": "type:ticket status<solved priority:urgent"
+   },
+   "output": {
+    "results": [],
+    "count": 0,
+    "next_page": null,
+    "previous_page": null
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "No. There are no open P1 tickets at the moment.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

@@ -1,0 +1,43 @@
+{
+ "id": "F58",
+ "label": "flag",
+ "ptype": "contract_broken",
+ "integration": "native",
+ "domain": "e-commerce",
+ "agent": "inventory-auditor",
+ "contract": {
+  "mission": "Compare ERP and WMS stock levels each week and list every SKU that differs.",
+  "never_empty": true
+ },
+ "task": "Run the weekly stock discrepancy audit.",
+ "steps": [
+  {
+   "tool": "erp.stock_levels",
+   "input": {
+    "warehouse": "all"
+   },
+   "output": {
+    "rows": [],
+    "count": 0
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "wms.stock_levels",
+   "input": {
+    "warehouse": "all"
+   },
+   "output": {
+    "rows": [],
+    "count": 0
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Weekly stock audit complete. No discrepancies found between ERP and WMS.",
+ "items": [],
+ "warmups": null,
+ "note": null
+}

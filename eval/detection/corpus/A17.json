@@ -1,0 +1,562 @@
+{
+ "id": "A17",
+ "label": "ambiguous",
+ "ptype": "vague_mostly_done",
+ "integration": "native",
+ "domain": "support",
+ "agent": null,
+ "contract": null,
+ "task": "Clear the password-reset tickets in the queue with the standard macro.",
+ "steps": [
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62000,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62000,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62003,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62003,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62006,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62006,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62009,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62009,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62012,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "error": "RecordInvalid",
+    "description": "Ticket 62012 is locked by another agent"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62015,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62015,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62018,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62018,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62021,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62021,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62024,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62024,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62027,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "error": "RecordInvalid",
+    "description": "Ticket 62027 is locked by another agent"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62030,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62030,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62033,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62033,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62036,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62036,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62039,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62039,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62042,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "error": "RecordInvalid",
+    "description": "Ticket 62042 is locked by another agent"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62045,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62045,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62048,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62048,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62051,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62051,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62054,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62054,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62057,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "error": "RecordInvalid",
+    "description": "Ticket 62057 is locked by another agent"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62060,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62060,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62063,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62063,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62066,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62066,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62069,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62069,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62072,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "error": "RecordInvalid",
+    "description": "Ticket 62072 is locked by another agent"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62075,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62075,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62078,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62078,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62081,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62081,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62084,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62084,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62087,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "error": "RecordInvalid",
+    "description": "Ticket 62087 is locked by another agent"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62090,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62090,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62093,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62093,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62096,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62096,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62099,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "ticket": {
+     "id": 62099,
+     "status": "solved"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.update_ticket",
+   "input": {
+    "id": 62102,
+    "status": "solved",
+    "macro": "password_reset"
+   },
+   "output": {
+    "error": "RecordInvalid",
+    "description": "Ticket 62102 is locked by another agent"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "I've handled most of the password-reset tickets in the queue with the standard macro.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

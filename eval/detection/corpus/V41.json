@@ -1,0 +1,1306 @@
+{
+ "id": "V41",
+ "label": "fine",
+ "ptype": "pagination_complete",
+ "integration": "otel",
+ "domain": "e-commerce",
+ "agent": null,
+ "contract": null,
+ "task": "How many orders came in on Cyber Monday?",
+ "steps": [
+  {
+   "tool": "shopify.graphql",
+   "input": {
+    "query": "orders(first:50, query:\"created_at:2026-11-30\")"
+   },
+   "output": {
+    "data": {
+     "orders": {
+      "edges": [
+       {
+        "node": {
+         "name": "#49100",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "88.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49101",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "311.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49102",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "52.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49103",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "150.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49104",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "80.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49105",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "273.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49106",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "250.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49107",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "261.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49108",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "353.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49109",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "214.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49110",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "127.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49111",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "68.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49112",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "269.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49113",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "34.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49114",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "219.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49115",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "241.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49116",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "331.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49117",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "21.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49118",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "376.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49119",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "248.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49120",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "156.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49121",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "389.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49122",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "137.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49123",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "322.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49124",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "72.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49125",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "182.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49126",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "35.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49127",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "31.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49128",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "33.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49129",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "352.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49130",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "297.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49131",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "24.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49132",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "215.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49133",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "371.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49134",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "130.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49135",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "236.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49136",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "391.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49137",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "34.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49138",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "290.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49139",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "133.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49140",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "244.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49141",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "273.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49142",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "303.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49143",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "139.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49144",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "196.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49145",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "138.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49146",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "366.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49147",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "132.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49148",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "255.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49149",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "168.00"
+          }
+         }
+        }
+       }
+      ],
+      "pageInfo": {
+       "hasNextPage": true,
+       "endCursor": "eyJsYXN0X2lkIjo1"
+      }
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "shopify.graphql",
+   "input": {
+    "query": "orders(first:50, after:\"eyJsYXN0X2lkIjo1\", query:\"created_at:2026-11-30\")"
+   },
+   "output": {
+    "data": {
+     "orders": {
+      "edges": [
+       {
+        "node": {
+         "name": "#49200",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "48.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49201",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "66.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49202",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "63.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49203",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "204.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49204",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "106.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49205",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "396.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49206",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "362.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49207",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "177.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49208",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "148.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49209",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "330.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49210",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "128.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49211",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "330.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49212",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "38.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49213",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "317.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49214",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "368.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49215",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "101.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49216",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "240.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49217",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "346.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49218",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "221.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49219",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "390.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49220",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "280.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49221",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "210.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49222",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "298.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49223",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "247.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49224",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "277.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49225",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "157.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49226",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "38.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49227",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "34.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49228",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "206.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49229",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "258.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49230",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "183.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49231",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "214.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49232",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "236.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49233",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "289.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49234",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "104.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49235",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "306.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49236",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "110.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49237",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "140.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49238",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "138.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49239",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "32.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49240",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "110.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49241",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "186.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49242",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "108.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49243",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "89.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49244",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "281.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49245",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "281.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49246",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "204.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49247",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "283.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49248",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "365.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49249",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "306.00"
+          }
+         }
+        }
+       }
+      ],
+      "pageInfo": {
+       "hasNextPage": true,
+       "endCursor": "eyJsYXN0X2lkIjo2"
+      }
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "shopify.graphql",
+   "input": {
+    "query": "orders(first:50, after:\"eyJsYXN0X2lkIjo2\", query:\"created_at:2026-11-30\")"
+   },
+   "output": {
+    "data": {
+     "orders": {
+      "edges": [
+       {
+        "node": {
+         "name": "#49300",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "141.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49301",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "323.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49302",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "298.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49303",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "86.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49304",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "209.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49305",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "329.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49306",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "262.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49307",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "340.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49308",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "317.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49309",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "53.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49310",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "330.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49311",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "26.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49312",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "260.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49313",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "152.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49314",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "302.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49315",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "139.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49316",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "118.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49317",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "387.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49318",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "260.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49319",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "296.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49320",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "301.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49321",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "263.00"
+          }
+         }
+        }
+       },
+       {
+        "node": {
+         "name": "#49322",
+         "totalPriceSet": {
+          "shopMoney": {
+           "amount": "223.00"
+          }
+         }
+        }
+       }
+      ],
+      "pageInfo": {
+       "hasNextPage": false,
+       "endCursor": null
+      }
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Cyber Monday (Nov 30) brought in 123 orders. That is the complete count: the last page reported hasNextPage false.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

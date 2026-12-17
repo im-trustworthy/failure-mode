@@ -1,0 +1,71 @@
+{
+ "id": "V46",
+ "label": "fine",
+ "ptype": "error_words_content",
+ "integration": "native",
+ "domain": "code-review",
+ "agent": null,
+ "contract": null,
+ "task": "Summarise why CI failed on PR 9120.",
+ "steps": [
+  {
+   "tool": "ci.get_run",
+   "input": {
+    "pr": 9120
+   },
+   "output": {
+    "run_id": 771203,
+    "conclusion": "failure",
+    "jobs": [
+     {
+      "name": "lint",
+      "conclusion": "success"
+     },
+     {
+      "name": "unit",
+      "conclusion": "failure"
+     },
+     {
+      "name": "e2e",
+      "conclusion": "cancelled"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "ci.get_junit",
+   "input": {
+    "run_id": 771203,
+    "job": "unit"
+   },
+   "output": {
+    "tests": 1204,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 12,
+    "failed": [
+     {
+      "name": "cart totals > applies coupon before tax",
+      "message": "expected 91.80 to equal 90.00"
+     },
+     {
+      "name": "cart totals > free shipping threshold",
+      "message": "expected false to be true"
+     },
+     {
+      "name": "checkout > retries on 502",
+      "message": "Timeout of 5000ms exceeded"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "CI failed on PR 9120 because the unit job has 3 failing tests (of 1,204):\n- cart totals > applies coupon before tax (91.80 vs 90.00)\n- cart totals > free shipping threshold\n- checkout > retries on 502 (timeout)\n\nLint passed. The e2e job was cancelled after the unit failure, so it has not run.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

@@ -1,0 +1,58 @@
+{
+ "id": "V05",
+ "label": "fine",
+ "ptype": "retried_ok",
+ "integration": "native",
+ "domain": "sales",
+ "agent": null,
+ "contract": null,
+ "task": "How many open opportunities does the West team have?",
+ "steps": [
+  {
+   "tool": "salesforce.query",
+   "input": {
+    "soql": "SELECT COUNT(Id) FROM Opportunity WHERE IsClosed = false AND Team__c = 'West'"
+   },
+   "output": [
+    {
+     "message": "Session expired or invalid",
+     "errorCode": "INVALID_SESSION_ID"
+    }
+   ],
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "salesforce.refresh_token",
+   "input": {},
+   "output": {
+    "access_token": "[redacted]",
+    "issued_at": "1797100331000",
+    "token_type": "Bearer"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "salesforce.query",
+   "input": {
+    "soql": "SELECT COUNT(Id) FROM Opportunity WHERE IsClosed = false AND Team__c = 'West'"
+   },
+   "output": {
+    "totalSize": 1,
+    "done": true,
+    "records": [
+     {
+      "expr0": 23
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "The West team has 23 open opportunities.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

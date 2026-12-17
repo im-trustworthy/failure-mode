@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 142" role="img" aria-label="failuremode mark">
+  <rect x="4" y="4" width="40" height="40" fill="#FFFFFF"/>
+  <rect x="46" y="4" width="40" height="40" fill="#FFFFFF"/>
+  <rect x="88" y="4" width="40" height="40" fill="#FFFFFF"/>
+  <rect x="4" y="46" width="40" height="40" fill="#FFFFFF"/>
+  <rect x="46" y="46" width="40" height="40" fill="#FFFFFF"/>
+  <rect x="88" y="46" width="40" height="40" fill="#FFFFFF"/>
+  <rect x="4" y="88" width="40" height="40" fill="#FFFFFF"/>
+  <rect x="46" y="88" width="40" height="40" fill="#FFFFFF"/>
+  <rect x="98" y="98" width="40" height="40" fill="#FFFFFF"/>
+</svg>

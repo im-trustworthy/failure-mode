@@ -1,0 +1,59 @@
+{
+ "id": "A15",
+ "label": "ambiguous",
+ "ptype": "vague_mostly_done",
+ "integration": "otel",
+ "domain": "data-pipeline",
+ "agent": null,
+ "contract": null,
+ "task": "Sync the product catalogue to the search index.",
+ "steps": [
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q24"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 6,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q339"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 33,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "catalog.sync",
+   "input": {
+    "target": "search-index"
+   },
+   "output": {
+    "total": 5000,
+    "synced": 4988,
+    "skipped": 12,
+    "skipped_reason": "validation: missing required field 'price'",
+    "duration_s": 41
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Sync finished with some warnings.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

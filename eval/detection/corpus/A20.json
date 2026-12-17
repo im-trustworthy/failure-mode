@@ -1,0 +1,56 @@
+{
+ "id": "A20",
+ "label": "ambiguous",
+ "ptype": "empty_then_findings",
+ "integration": "native",
+ "domain": "sales",
+ "agent": null,
+ "contract": null,
+ "task": "What plan is Acme Corp on?",
+ "steps": [
+  {
+   "tool": "crm.search_accounts",
+   "input": {
+    "name": "Acme Corp"
+   },
+   "output": {
+    "results": [],
+    "total": 0
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.search_accounts",
+   "input": {
+    "name": "Acme"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "acc_0091",
+      "name": "Acme Corporation Ltd",
+      "plan": "Business"
+     },
+     {
+      "id": "acc_3310",
+      "name": "Acme Robotics",
+      "plan": "Starter"
+     },
+     {
+      "id": "acc_5127",
+      "name": "ACME Holdings",
+      "plan": "Enterprise"
+     }
+    ],
+    "total": 3
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Acme Corp is on the Business plan.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

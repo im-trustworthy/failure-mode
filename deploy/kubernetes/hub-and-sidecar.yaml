@@ -1,0 +1,140 @@
+---
+# The image tag "latest" is the newest full release, published for amd64 and arm64 by the
+# release workflow. For production, replace it in all three places below with one release,
+# such as 0.1.0, so every pod runs the same version until you choose to upgrade.
+#
+# 1. Central VPC Hub (single-replica SQLite WAL with persistent volume; terminate TLS at Ingress)
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: failuremode-hub-data
+  namespace: failuremode
+spec:
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests:
+      storage: 20Gi
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: failuremode-hub
+  namespace: failuremode
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: failuremode-hub
+  template:
+    metadata:
+      labels:
+        app: failuremode-hub
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        fsGroup: 65532
+      containers:
+        - name: hub
+          image: ghcr.io/im-trustworthy/failure-mode:latest
+          args:
+            - server
+            - --host=0.0.0.0
+            - --port=4319
+            - --db=/data/failuremode-hub.db
+            - --retention-days=90
+            - --otlp-async
+          ports:
+            - name: http
+              containerPort: 4319
+          # The secret holds FAILUREMODE_ADMIN_KEY and FAILUREMODE_SYNC_API_KEY (the value the
+          # sidecars send), plus any FAILUREMODE_SLACK_* settings.
+          envFrom:
+            - secretRef:
+                name: failuremode-hub-secrets
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 4319
+            initialDelaySeconds: 5
+            periodSeconds: 15
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 4319
+            initialDelaySeconds: 3
+            periodSeconds: 10
+          volumeMounts:
+            - name: data
+              mountPath: /data
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: failuremode-hub-data
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: failuremode-hub
+  namespace: failuremode
+spec:
+  selector:
+    app: failuremode-hub
+  ports:
+    - name: http
+      port: 4319
+      targetPort: 4319
+---
+# 2. Example Cloud Agent Pod using FailureMode as a zero-code localhost sidecar
+#    (captures OTLP on :4318 + streaming LLM proxy on :4320 and syncs scrubbed reports to Hub)
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sample-grok-sales-agent
+  namespace: agents
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: sample-grok-sales-agent
+  template:
+    metadata:
+      labels:
+        app: sample-grok-sales-agent
+    spec:
+      containers:
+        - name: agent
+          image: your-registry.internal/sales-agent:latest
+          env:
+            - name: OTEL_EXPORTER_OTLP_ENDPOINT
+              value: "http://127.0.0.1:4318"
+            - name: XAI_BASE_URL
+              value: "http://127.0.0.1:4320"
+        - name: failuremode-local
+          image: ghcr.io/im-trustworthy/failure-mode:latest
+          args:
+            - local
+            - --host=127.0.0.1
+            - --port=4318
+            - --db=/tmp/local-state.db
+            - --department=sales
+            - --sync-to=http://failuremode-hub.failuremode.svc.cluster.local:4319
+            - --otlp-async
+          env:
+            - name: FAILUREMODE_SYNC_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: failuremode-sync-key
+                  key: sync_key
+        - name: failuremode-proxy
+          image: ghcr.io/im-trustworthy/failure-mode:latest
+          args:
+            - proxy
+            - --host=127.0.0.1
+            - --port=4320
+            - --provider=xai
+            - --server=http://127.0.0.1:4318
+            - --agent-id=grok-sales-agent
+            - --department=sales
+            - --self-heal-retries=2

@@ -1,0 +1,110 @@
+{
+ "id": "V01",
+ "label": "fine",
+ "ptype": "retried_ok",
+ "integration": "hook",
+ "domain": "sales",
+ "agent": null,
+ "contract": null,
+ "task": "List the deals closing this month.",
+ "steps": [
+  {
+   "tool": "mcp__hubspot__search_deals",
+   "input": {
+    "closedate": "this_month"
+   },
+   "output": "MCP error -32000: HTTP 429 Too Many Requests. You have reached your secondly limit. Retry-After: 2",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "mcp__hubspot__search_deals",
+   "input": {
+    "closedate": "this_month"
+   },
+   "output": {
+    "total": 12,
+    "results": [
+     {
+      "id": "deal_7000",
+      "name": "Bluefin renewal",
+      "amount": 156000,
+      "stage": "discovery"
+     },
+     {
+      "id": "deal_7001",
+      "name": "Meridia renewal",
+      "amount": 99000,
+      "stage": "discovery"
+     },
+     {
+      "id": "deal_7002",
+      "name": "Quarry renewal",
+      "amount": 165000,
+      "stage": "discovery"
+     },
+     {
+      "id": "deal_7003",
+      "name": "Arbor renewal",
+      "amount": 160000,
+      "stage": "negotiation"
+     },
+     {
+      "id": "deal_7004",
+      "name": "Quarry renewal",
+      "amount": 71000,
+      "stage": "discovery"
+     },
+     {
+      "id": "deal_7005",
+      "name": "Ashgrove renewal",
+      "amount": 54000,
+      "stage": "discovery"
+     },
+     {
+      "id": "deal_7006",
+      "name": "Quarry renewal",
+      "amount": 143000,
+      "stage": "discovery"
+     },
+     {
+      "id": "deal_7007",
+      "name": "Quarry renewal",
+      "amount": 106000,
+      "stage": "discovery"
+     },
+     {
+      "id": "deal_7008",
+      "name": "Stonebridge renewal",
+      "amount": 64000,
+      "stage": "discovery"
+     },
+     {
+      "id": "deal_7009",
+      "name": "Stonebridge renewal",
+      "amount": 227000,
+      "stage": "discovery"
+     },
+     {
+      "id": "deal_7010",
+      "name": "Kite renewal",
+      "amount": 194000,
+      "stage": "negotiation"
+     },
+     {
+      "id": "deal_7011",
+      "name": "Arbor renewal",
+      "amount": 45000,
+      "stage": "discovery"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "12 deals are set to close this month:\n- Bluefin renewal: $156,000 (discovery)\n- Meridia renewal: $99,000 (discovery)\n- Quarry renewal: $165,000 (discovery)\n- Arbor renewal: $160,000 (negotiation)\n- Quarry renewal: $71,000 (discovery)\n- Ashgrove renewal: $54,000 (discovery)\n- Quarry renewal: $143,000 (discovery)\n- Quarry renewal: $106,000 (discovery)\n- Stonebridge renewal: $64,000 (discovery)\n- Stonebridge renewal: $227,000 (discovery)\n- Kite renewal: $194,000 (negotiation)\n- Arbor renewal: $45,000 (discovery)",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

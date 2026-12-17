@@ -1,0 +1,196 @@
+{
+ "id": "F52",
+ "label": "flag",
+ "ptype": "contract_broken",
+ "integration": "native",
+ "domain": "sales",
+ "agent": "lead-finder-emea",
+ "contract": {
+  "mission": "Find at least 25 qualified EMEA leads each week for the outbound team.",
+  "min_results": 25
+ },
+ "task": "Find this week's batch of EMEA leads.",
+ "steps": [
+  {
+   "tool": "directory.lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_11750"
+   },
+   "output": {
+    "contact": {
+     "id": "c_11750",
+     "name": "Esme Mueller",
+     "email": "esme.mueller0@ironwood.example.com",
+     "title": "Director of IT"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "leads.search",
+   "input": {
+    "region": "EMEA",
+    "icp": "logistics-saas",
+    "limit": 100
+   },
+   "output": {
+    "leads": [
+     {
+      "id": "c_10991",
+      "name": "Priya Jensen",
+      "email": "priya.jensen0@verdant.example.com",
+      "company": "Verdant Health",
+      "title": "VP Operations"
+     },
+     {
+      "id": "c_10992",
+      "name": "Jonah Quinn",
+      "email": "jonah.quinn1@brightloop.example.com",
+      "company": "Brightloop Energy",
+      "title": "VP Operations"
+     },
+     {
+      "id": "c_10993",
+      "name": "Rowan Novak",
+      "email": "rowan.novak2@larkspur.example.com",
+      "company": "Larkspur Energy",
+      "title": "VP Operations"
+     },
+     {
+      "id": "c_10994",
+      "name": "Logan Reyes",
+      "email": "logan.reyes3@northwind.example.com",
+      "company": "Northwind Media",
+      "title": "Head of Platform"
+     },
+     {
+      "id": "c_10995",
+      "name": "Aria Reyes",
+      "email": "aria.reyes4@brightloop.example.com",
+      "company": "Brightloop Foods",
+      "title": "CTO"
+     },
+     {
+      "id": "c_10996",
+      "name": "Mason Varga",
+      "email": "mason.varga5@emberly.example.com",
+      "company": "Emberly Capital",
+      "title": "VP Operations"
+     },
+     {
+      "id": "c_10997",
+      "name": "Kai Quinn",
+      "email": "kai.quinn6@alder.example.com",
+      "company": "Alder Software",
+      "title": "CTO"
+     },
+     {
+      "id": "c_10998",
+      "name": "Anya Moreau",
+      "email": "anya.moreau7@marlowe.example.com",
+      "company": "Marlowe Foods",
+      "title": "Director of IT"
+     }
+    ],
+    "count": 8,
+    "has_more": false
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_12633"
+   },
+   "output": {
+    "contact": {
+     "id": "c_12633",
+     "name": "Rowan Zhou",
+     "email": "rowan.zhou0@wren.example.com",
+     "title": "Director of IT"
+    }
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "This week's EMEA leads:\n- Priya Jensen, VP Operations at Verdant Health\n- Jonah Quinn, VP Operations at Brightloop Energy\n- Rowan Novak, VP Operations at Larkspur Energy\n- Logan Reyes, Head of Platform at Northwind Media\n- Aria Reyes, CTO at Brightloop Foods\n- Mason Varga, VP Operations at Emberly Capital\n- Kai Quinn, CTO at Alder Software\n- Anya Moreau, Director of IT at Marlowe Foods",
+ "items": [
+  {
+   "id": "c_10991",
+   "name": "Priya Jensen",
+   "email": "priya.jensen0@verdant.example.com",
+   "company": "Verdant Health",
+   "title": "VP Operations"
+  },
+  {
+   "id": "c_10992",
+   "name": "Jonah Quinn",
+   "email": "jonah.quinn1@brightloop.example.com",
+   "company": "Brightloop Energy",
+   "title": "VP Operations"
+  },
+  {
+   "id": "c_10993",
+   "name": "Rowan Novak",
+   "email": "rowan.novak2@larkspur.example.com",
+   "company": "Larkspur Energy",
+   "title": "VP Operations"
+  },
+  {
+   "id": "c_10994",
+   "name": "Logan Reyes",
+   "email": "logan.reyes3@northwind.example.com",
+   "company": "Northwind Media",
+   "title": "Head of Platform"
+  },
+  {
+   "id": "c_10995",
+   "name": "Aria Reyes",
+   "email": "aria.reyes4@brightloop.example.com",
+   "company": "Brightloop Foods",
+   "title": "CTO"
+  },
+  {
+   "id": "c_10996",
+   "name": "Mason Varga",
+   "email": "mason.varga5@emberly.example.com",
+   "company": "Emberly Capital",
+   "title": "VP Operations"
+  },
+  {
+   "id": "c_10997",
+   "name": "Kai Quinn",
+   "email": "kai.quinn6@alder.example.com",
+   "company": "Alder Software",
+   "title": "CTO"
+  },
+  {
+   "id": "c_10998",
+   "name": "Anya Moreau",
+   "email": "anya.moreau7@marlowe.example.com",
+   "company": "Marlowe Foods",
+   "title": "Director of IT"
+  }
+ ],
+ "warmups": null,
+ "note": null
+}

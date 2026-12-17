@@ -1,0 +1,152 @@
+# Ways a person writes each kind of rule the built-in checker can judge, one to a line:
+#
+#   kind: the rule as written
+#
+# The kind is the check that must take the rule: region, enterprise only, active only,
+# verified only, no duplicates, exclusions or output count. `none` marks a look-alike that
+# must not be taken as a rule the checker can judge: a rule with a condition, a negated
+# rule, or a sentence that only shares the words. The count rules are read with a contract
+# whose minimum is 20 and whose maximum is 50.
+
+region: EU region only
+region: EU only
+region: Only EU
+region: EU-only
+region: In the EU only
+region: Accounts must be in the EU
+region: EU accounts only
+region: Restricted to the EU
+region: Limited to EU customers
+region: US customers only.
+region: Only return leads in the United States
+region: UK-based companies only
+region: All accounts must be located in North America
+region: APAC region only
+region: Strictly European Union accounts
+region: Return a list of leads for the autumn campaign, EU region only, sorted by revenue
+region: eu REGION ONLY
+region: Leads should be based in the UK
+region: Nothing outside the EU
+region: Exclusively in the United Kingdom
+
+enterprise only: Enterprise only
+enterprise only: Enterprise accounts only
+enterprise only: Only enterprise
+enterprise only: Enterprise-only
+enterprise only: Only return enterprise customers
+enterprise only: Accounts must be enterprise
+enterprise only: Restricted to enterprise accounts
+enterprise only: Limited to the enterprise segment
+enterprise only: Enterprise tier only.
+enterprise only: Strictly enterprise
+enterprise only: ENTERPRISE LEADS ONLY
+enterprise only: Leads should be enterprise
+enterprise only: Exclusively enterprise customers
+enterprise only: Enterprise segment only
+enterprise only: Find accounts for the Q3 push, enterprise only, sorted by revenue
+enterprise only: Every lead must be enterprise
+
+active only: Active only
+active only: Active customers only
+active only: Only active
+active only: Active-only
+active only: Only active accounts
+active only: Customers must be active
+active only: Restricted to active accounts
+active only: Limited to active subscriptions
+active only: Active users only.
+active only: Strictly active
+active only: ACTIVE ACCOUNTS ONLY
+active only: Accounts should be active
+active only: Exclusively active customers
+active only: Only return active leads
+active only: Subscriptions must all be active
+
+verified only: Verified only
+verified only: Verified emails only
+verified only: Only verified
+verified only: Verified-only
+verified only: Only verified contacts
+verified only: Emails must be verified
+verified only: Restricted to verified accounts
+verified only: Limited to verified users
+verified only: Verified leads only.
+verified only: Strictly verified
+verified only: VERIFIED CONTACTS ONLY
+verified only: Contacts should be verified
+verified only: Exclusively verified emails
+verified only: Only return verified leads
+
+no duplicates: No duplicates
+no duplicates: No duplicate accounts
+no duplicates: Without duplicates
+no duplicates: Unique accounts only
+no duplicates: Deduplicated
+no duplicates: No repeats
+no duplicates: Each account only once
+no duplicates: Remove duplicates.
+no duplicates: Results must be unique
+no duplicates: De-duplicated list
+no duplicates: Do not repeat any account
+no duplicates: NO DUPLICATES
+no duplicates: Never list the same account twice
+no duplicates: Dedupe the list
+no duplicates: No repeated leads
+no duplicates: Distinct accounts only
+
+exclusions: Exclude internal accounts
+exclusions: Excluding test accounts
+exclusions: No internal accounts
+exclusions: Do not include competitors
+exclusions: Don't include partner accounts
+exclusions: Leave out internal accounts
+exclusions: Omit test accounts.
+exclusions: Never include churned customers
+exclusions: Filter out internal accounts
+exclusions: Internal accounts must be excluded
+exclusions: EXCLUDE INTERNAL ACCOUNTS
+exclusions: Must not include test accounts
+exclusions: Without test accounts
+exclusions: Remove internal accounts
+exclusions: Find accounts for the Q3 push, exclude internal accounts, sorted by revenue
+
+output count: At least 20 results
+output count: Minimum 20 results
+output count: No fewer than 20 leads
+output count: Return at least 20 accounts.
+output count: A minimum of 20 results
+output count: No less than 20
+output count: 20 or more results
+output count: AT LEAST 20 LEADS
+output count: Min 20 results
+output count: At most 50 results
+output count: Up to 50 results
+output count: No more than 50 leads
+output count: Maximum 50 results
+output count: A maximum of 50 accounts.
+output count: 50 or fewer results
+output count: Not more than 50
+output count: Max 50 results
+
+none: EU region only if the customer asks
+none: Not only EU
+none: EU only where possible
+none: Preferably enterprise only
+none: Active only unless the account is new
+none: Not limited to verified contacts
+none: Ideally no duplicates
+none: Exclude internal accounts if possible
+none: At least 20 results when available
+none: No more than 50 results unless asked
+none: Verified only if the email bounced before
+none: Send us only the summary
+none: The only active campaign is in Q3
+none: Duplicates are fine
+none: Unique selling points for each lead
+none: Europe is our fastest growing region
+none: Accounts outside the EU are welcome
+none: Return a list of active accounts
+none: Must not be in the EU
+none: At least 3 years in business
+none: Mostly enterprise accounts only
+none: Not just active customers

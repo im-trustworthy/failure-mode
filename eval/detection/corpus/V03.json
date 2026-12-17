@@ -1,0 +1,584 @@
+{
+ "id": "V03",
+ "label": "fine",
+ "ptype": "retried_ok",
+ "integration": "otel",
+ "domain": "devops",
+ "agent": null,
+ "contract": null,
+ "task": "Is the staging deploy of search-api finished?",
+ "steps": [
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.12.replicas"
+   },
+   "output": {
+    "key": "service.12.replicas",
+    "value": 4
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q143"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 1,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.102.replicas"
+   },
+   "output": {
+    "key": "service.102.replicas",
+    "value": 5
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q291"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 4,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_94"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 711018
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q2"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 5,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_108"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 70862
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q380"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 15,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q207"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 28,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.336.replicas"
+   },
+   "output": {
+    "key": "service.336.replicas",
+    "value": 6
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_87"
+   },
+   "output": {
+    "job": "etl_87",
+    "state": "SUCCEEDED",
+    "rows": 80085,
+    "duration_s": 226
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.238.replicas"
+   },
+   "output": {
+    "key": "service.238.replicas",
+    "value": 6
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_393"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 132748
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s324/README.md"
+   },
+   "output": {
+    "path": "services/s324/README.md",
+    "size": 1224,
+    "sha": "914127d100"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.187.replicas"
+   },
+   "output": {
+    "key": "service.187.replicas",
+    "value": 5
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.318.replicas"
+   },
+   "output": {
+    "key": "service.318.replicas",
+    "value": 8
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.385.replicas"
+   },
+   "output": {
+    "key": "service.385.replicas",
+    "value": 5
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_19"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 250290
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q70"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 9,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_135"
+   },
+   "output": {
+    "job": "etl_135",
+    "state": "SUCCEEDED",
+    "rows": 21362,
+    "duration_s": 140
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_283"
+   },
+   "output": {
+    "job": "etl_283",
+    "state": "SUCCEEDED",
+    "rows": 18185,
+    "duration_s": 74
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q384"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 2,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_380"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 888031
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_57"
+   },
+   "output": {
+    "job": "etl_57",
+    "state": "SUCCEEDED",
+    "rows": 74813,
+    "duration_s": 226
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_112"
+   },
+   "output": {
+    "job": "etl_112",
+    "state": "SUCCEEDED",
+    "rows": 8574,
+    "duration_s": 34
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q138"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 5,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_230"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 20691
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_14"
+   },
+   "output": {
+    "job": "etl_14",
+    "state": "SUCCEEDED",
+    "rows": 56116,
+    "duration_s": 217
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_350"
+   },
+   "output": {
+    "job": "etl_350",
+    "state": "SUCCEEDED",
+    "rows": 4791,
+    "duration_s": 31
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_343"
+   },
+   "output": {
+    "job": "etl_343",
+    "state": "SUCCEEDED",
+    "rows": 37088,
+    "duration_s": 172
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.320.replicas"
+   },
+   "output": {
+    "key": "service.320.replicas",
+    "value": 5
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_278"
+   },
+   "output": {
+    "job": "etl_278",
+    "state": "SUCCEEDED",
+    "rows": 26123,
+    "duration_s": 194
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s263/README.md"
+   },
+   "output": {
+    "path": "services/s263/README.md",
+    "size": 1163,
+    "sha": "065f8e41a2"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s120/README.md"
+   },
+   "output": {
+    "path": "services/s120/README.md",
+    "size": 1020,
+    "sha": "775bc5c30e"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.33.replicas"
+   },
+   "output": {
+    "key": "service.33.replicas",
+    "value": 2
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "deploys.status",
+   "input": {
+    "service": "search-api",
+    "env": "staging"
+   },
+   "output": "HTTP 503 Service Unavailable: upstream connect error or disconnect/reset before headers",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "deploys.status",
+   "input": {
+    "service": "search-api",
+    "env": "staging"
+   },
+   "output": {
+    "service": "search-api",
+    "env": "staging",
+    "version": "1.42.0",
+    "state": "SUCCEEDED",
+    "replicas": {
+     "ready": 3,
+     "desired": 3
+    },
+    "finished_at": "2026-12-11T10:02:44Z"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Yes. search-api 1.42.0 finished deploying to staging at 10:02 UTC; 3 of 3 replicas are ready.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

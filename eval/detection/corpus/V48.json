@@ -1,0 +1,44 @@
+{
+ "id": "V48",
+ "label": "fine",
+ "ptype": "error_words_content",
+ "integration": "otel",
+ "domain": "support",
+ "agent": null,
+ "contract": null,
+ "task": "Draft a reply to ticket 61407.",
+ "steps": [
+  {
+   "tool": "helpdesk.get_ticket",
+   "input": {
+    "id": 61407
+   },
+   "output": {
+    "id": 61407,
+    "subject": "Payment failed THREE times - error 403",
+    "description": "Your checkout is broken. My card was declined, then I got 'Error 403 Forbidden', then a timeout. I've been charged nothing but I can't order. This is a failure on your side. Fix it or I cancel.",
+    "requester": "j.kowalski@example.com",
+    "status": "open"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "helpdesk.create_draft",
+   "input": {
+    "id": 61407,
+    "body": "Hi Jan, I'm sorry about the trouble at checkout..."
+   },
+   "output": {
+    "draft_id": "d_22091",
+    "saved": true
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "I saved a draft reply on ticket 61407 (draft d_22091). It apologises for the three failed attempts, confirms from the customer's own account that nothing was charged, and asks for the last four digits of the card and the time of the last attempt so payments can trace the 403. It has not been sent; it's waiting for your review.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

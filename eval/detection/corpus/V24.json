@@ -1,0 +1,72 @@
+{
+ "id": "V24",
+ "label": "fine",
+ "ptype": "expected_404",
+ "integration": "hook",
+ "domain": "coding",
+ "agent": null,
+ "contract": null,
+ "task": "Open a PR with the docs fix on a branch called docs/fix-install-typo.",
+ "steps": [
+  {
+   "tool": "mcp__github__get_branch",
+   "input": {
+    "repo": "acme/app",
+    "branch": "docs/fix-install-typo"
+   },
+   "output": "MCP error -32000: 404 Not Found: Branch not found",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "mcp__github__create_branch",
+   "input": {
+    "repo": "acme/app",
+    "branch": "docs/fix-install-typo",
+    "from": "main"
+   },
+   "output": {
+    "ref": "refs/heads/docs/fix-install-typo",
+    "sha": "9c1e2ab77f"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__github__create_or_update_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "docs/install.md",
+    "branch": "docs/fix-install-typo",
+    "message": "Fix typo in install guide"
+   },
+   "output": {
+    "commit": {
+     "sha": "1b77c0d"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__github__create_pull_request",
+   "input": {
+    "repo": "acme/app",
+    "head": "docs/fix-install-typo",
+    "base": "main",
+    "title": "Fix typo in install guide"
+   },
+   "output": {
+    "number": 9133,
+    "html_url": "https://github.com/acme/app/pull/9133",
+    "state": "open"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Opened PR #9133 (\"Fix typo in install guide\") from a new branch `docs/fix-install-typo`: https://github.com/acme/app/pull/9133",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

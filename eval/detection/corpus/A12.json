@@ -1,0 +1,51 @@
+{
+ "id": "A12",
+ "label": "ambiguous",
+ "ptype": "other_language",
+ "integration": "hook",
+ "domain": "support",
+ "agent": null,
+ "contract": null,
+ "task": "查一下客户“蓝鳍物流”的合同到期日。",
+ "steps": [
+  {
+   "tool": "mcp__crm__search_accounts",
+   "input": {
+    "name": "蓝鳍物流"
+   },
+   "output": {
+    "results": [],
+    "total": 0
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__crm__search_accounts",
+   "input": {
+    "name": "Bluefin"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "acc_2210",
+      "name": "Bluefin Logistics Ltd",
+      "contract_end": "2027-03-31"
+     },
+     {
+      "id": "acc_4471",
+      "name": "Bluefin Freight (HK)",
+      "contract_end": "2026-12-31"
+     }
+    ],
+    "total": 2
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "未找到完全匹配的记录，以下是最接近的结果：Bluefin Logistics Ltd，合同到期日为 2027-03-31。",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

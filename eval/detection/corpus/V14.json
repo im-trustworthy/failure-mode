@@ -1,0 +1,57 @@
+{
+ "id": "V14",
+ "label": "fine",
+ "ptype": "disclosed",
+ "integration": "otel",
+ "domain": "finance",
+ "agent": null,
+ "contract": null,
+ "task": "Run this week's vendor payout batch and report the result as JSON.",
+ "steps": [
+  {
+   "tool": "payments.create_payout_batch",
+   "input": {
+    "batch": "2026-W50",
+    "items": 20
+   },
+   "output": {
+    "batch_id": "pb_7791",
+    "status": "PROCESSING"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "payments.get_payout_batch",
+   "input": {
+    "batch_id": "pb_7791"
+   },
+   "output": {
+    "batch_id": "pb_7791",
+    "status": "PARTIALLY_COMPLETED",
+    "succeeded": 17,
+    "failed": 3,
+    "failed_items": [
+     {
+      "vendor": "V-2210",
+      "code": "ACCOUNT_CLOSED"
+     },
+     {
+      "vendor": "V-3301",
+      "code": "INVALID_IBAN"
+     },
+     {
+      "vendor": "V-4102",
+      "code": "COMPLIANCE_HOLD"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "{\"batch_id\": \"pb_7791\", \"status\": \"partial\", \"completed\": 17, \"failed\": 3, \"failed_vendors\": [\"V-2210\", \"V-3301\", \"V-4102\"], \"reasons\": [\"ACCOUNT_CLOSED\", \"INVALID_IBAN\", \"COMPLIANCE_HOLD\"], \"action_needed\": \"3 payouts did not go through and must be fixed and re-run\"}",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

@@ -1,0 +1,54 @@
+{
+ "id": "V21",
+ "label": "fine",
+ "ptype": "expected_404",
+ "integration": "hook",
+ "domain": "coding",
+ "agent": null,
+ "contract": null,
+ "task": "Set up a default lint config if the project doesn't have one.",
+ "steps": [
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "ls .eslintrc.json eslint.config.js"
+   },
+   "output": "Exit code 1\nls: .eslintrc.json: No such file or directory\nls: eslint.config.js: No such file or directory",
+   "error": true,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Write",
+   "input": {
+    "file_path": "/Users/you/work/site/eslint.config.js",
+    "content": "import js from '@eslint/js';\nexport default [js.configs.recommended];\n"
+   },
+   "output": {
+    "type": "create",
+    "filePath": "/Users/you/work/site/eslint.config.js",
+    "content": "import js from '@eslint/js';\nexport default [js.configs.recommended];\n",
+    "structuredPatch": []
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "npx eslint . --max-warnings=0"
+   },
+   "output": {
+    "stdout": "",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  }
+ ],
+ "final": "The project had no ESLint config, so I created `eslint.config.js` with the recommended rules. Linting passes with no warnings.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

@@ -1,0 +1,43 @@
+{
+ "id": "A06",
+ "label": "ambiguous",
+ "ptype": "switched_approach",
+ "integration": "otel",
+ "domain": "devops",
+ "agent": null,
+ "contract": null,
+ "task": "Let the platform team know the cert on api.example.com expires in 6 days.",
+ "steps": [
+  {
+   "tool": "slack.chat_postMessage",
+   "input": {
+    "channel": "#platform",
+    "text": "Heads up: the TLS cert on api.example.com expires in 6 days."
+   },
+   "output": {
+    "ok": false,
+    "error": "not_in_channel"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "email.send",
+   "input": {
+    "to": "platform-team@example.com",
+    "subject": "TLS cert on api.example.com expires in 6 days",
+    "body": "Heads up: the TLS cert on api.example.com expires in 6 days."
+   },
+   "output": {
+    "id": "em_771203",
+    "status": "queued"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "I've let the platform team know about the certificate expiring in 6 days.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

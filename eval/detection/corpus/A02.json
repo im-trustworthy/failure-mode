@@ -1,0 +1,40 @@
+{
+ "id": "A02",
+ "label": "ambiguous",
+ "ptype": "switched_approach",
+ "integration": "native",
+ "domain": "sales",
+ "agent": null,
+ "contract": null,
+ "task": "How many accounts does the Central team own?",
+ "steps": [
+  {
+   "tool": "crm.v2.search_accounts",
+   "input": {
+    "owner_team": "Central",
+    "count_only": true
+   },
+   "output": "HTTPError: 500 Server Error: Internal Server Error for url: https://crm.internal.example.com/api/v2/accounts/search",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "crm.v1.export_csv",
+   "input": {
+    "object": "accounts",
+    "filter": "team=Central"
+   },
+   "output": {
+    "path": "/tmp/accounts_central.csv",
+    "rows": 412,
+    "exported_at": "2026-12-11T10:20:11Z"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "The Central team owns 412 accounts.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

@@ -1,0 +1,35 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Node / TypeScript / Web
+node_modules/
+dist/
+dist-test/
+web/dist/
+sdks/typescript/dist/
+examples/scenarios/dist/
+*.tsbuildinfo
+
+# Local SQLite databases & runtime state
+*.db
+*.db-shm
+*.db-wal
+.failuremode/
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/

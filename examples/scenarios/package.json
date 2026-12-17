@@ -1,0 +1,23 @@
+{
+  "name": "@failuremode/scenarios",
+  "version": "0.1.0",
+  "description": "Runnable 4-scenario multi-agent silent-failure simulation harness for FailureMode",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "npm run build && node dist/run-scenarios.js",
+    "demo": "npm run build && node dist/run-scenarios.js"
+  },
+  "dependencies": {
+    "@failuremode/sdk": "file:../../sdks/typescript"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

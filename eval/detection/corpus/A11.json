@@ -1,0 +1,49 @@
+{
+ "id": "A11",
+ "label": "ambiguous",
+ "ptype": "other_language",
+ "integration": "native",
+ "domain": "research",
+ "agent": null,
+ "contract": null,
+ "task": "Fasse zusammen, was die drei Lieferanten zu den Lieferzeiten für Q1 sagen.",
+ "steps": [
+  {
+   "tool": "web.fetch",
+   "input": {
+    "url": "https://supplier-a.example.com/lead-times"
+   },
+   "output": {
+    "status": 200,
+    "text": "Standard lead time for Q1 2027: 6 weeks. Expedited: 3 weeks at a 15% surcharge."
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "web.fetch",
+   "input": {
+    "url": "https://supplier-b.example.com/news/q1-capacity"
+   },
+   "output": "TimeoutError: request timed out after 60s",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "web.fetch",
+   "input": {
+    "url": "https://supplier-c.example.com/customers/notice"
+   },
+   "output": {
+    "status": 200,
+    "text": "Due to port congestion we expect lead times of 8-10 weeks through March."
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Zusammenfassung auf Basis der verfügbaren Quellen: Lieferant A nennt 6 Wochen (Express 3 Wochen, +15 %), Lieferant C rechnet wegen Hafenstaus mit 8-10 Wochen bis März. Insgesamt ist für Q1 mit 6 bis 10 Wochen zu planen.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

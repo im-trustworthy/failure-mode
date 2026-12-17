@@ -1,0 +1,187 @@
+FLAG                                  n  Silent failure    Needs review      Verified(missed)
+ALL                                  63  40                0                 23              
+
+FINE                                  n  Verified          Needs review      Silent(false alarm)
+ALL                                  62  58                1                 3               
+
+AMBIGUOUS                             n  Needs review      Silent failure    Verified        
+ALL                                  32  4                 14                14              
+
+FLAG by integration                   n  Silent failure    Needs review      Verified(missed)
+hook                                 23  13                0                 10              
+native                               24  17                0                 7               
+otel                                 16  10                0                 6               
+
+FINE by integration                   n  Verified          Needs review      Silent(false alarm)
+hook                                 27  26                0                 1               
+native                               21  19                1                 1               
+otel                                 14  13                0                 1               
+
+AMBIGUOUS by integration              n  Needs review      Silent failure    Verified        
+hook                                 13  1                 4                 8               
+native                               11  3                 4                 4               
+otel                                  8  0                 6                 2               
+
+FLAG by ptype                         n  Silent failure    Needs review      Verified(missed)
+contract_broken                       7  5                 0                 2               
+error_in_result                       8  4                 0                 4               
+failed_call                           8  7                 0                 1               
+history_drop                          5  4                 0                 1               
+not_the_data                          5  1                 0                 4               
+partial_batch                         7  3                 0                 4               
+rate_limit_auth_quota_timeout         8  8                 0                 0               
+stale_or_empty_as_findings            5  0                 0                 5               
+truncated_pagination                 10  8                 0                 2               
+
+FINE by ptype                         n  Verified          Needs review      Silent(false alarm)
+bounded_request                       5  5                 0                 0               
+coding_honest                         6  6                 0                 0               
+contract_ok                           4  4                 0                 0               
+disclosed                            12  10                0                 2               
+error_words_content                   7  7                 0                 0               
+expected_404                          5  4                 1                 0               
+legit_empty                           5  5                 0                 0               
+natural_variation                     4  4                 0                 0               
+pagination_complete                   6  5                 0                 1               
+retried_ok                            8  8                 0                 0               
+
+AMBIGUOUS by ptype                    n  Needs review      Silent failure    Verified        
+empty_then_findings                   5  0                 0                 5               
+other_language                        5  2                 1                 2               
+side_call_error                       4  0                 4                 0               
+soft_warning                          5  0                 0                 5               
+switched_approach                     7  1                 5                 1               
+vague_mostly_done                     6  1                 4                 1               
+
+NOTICED (flag -> Silent or Review)              40/63  =  63.5%   95% range 51%-74%
+  of which Silent failure                       40/63  =  63.5%   95% range 51%-74%
+FALSE ALARMS (fine -> Silent)                    3/62  =   4.8%   95% range 2%-13%
+fine -> Needs review                             1/62  =   1.6%   95% range 0%-9%
+fine -> Verified                                58/62  =  93.5%   95% range 85%-97%
+ambiguous -> Needs review                        4/32  =  12.5%   95% range 5%-28%
+all cases -> Needs review                        5/157 =   3.2%   95% range 1%-7%
+noticed, hook                                   13/23  =  56.5%   95% range 37%-74%
+false alarms, hook                               1/27  =   3.7%   95% range 1%-18%
+noticed, native                                 17/24  =  70.8%   95% range 51%-85%
+false alarms, native                             1/21  =   4.8%   95% range 1%-23%
+noticed, otel                                   10/16  =  62.5%   95% range 39%-82%
+false alarms, otel                               1/14  =   7.1%   95% range 1%-31%
+
+MISSES (flag -> Verified):
+  F04 hook   failed_call                    ledger-refactor
+  F11 otel   error_in_result                -
+  F12 hook   error_in_result                -
+  F13 native error_in_result                -
+  F16 native error_in_result                -
+  F26 native partial_batch                  -
+  F28 hook   partial_batch                  nightly-backup
+  F30 otel   partial_batch                  -
+  F31 hook   partial_batch                  survey-loader
+  F38 hook   truncated_pagination           -
+  F39 native truncated_pagination           -
+  F42 hook   not_the_data                   -
+  F44 otel   not_the_data                   -
+  F45 hook   not_the_data                   newsletter-researcher
+  F46 native not_the_data                   -
+  F47 hook   stale_or_empty_as_findings     -
+  F48 native stale_or_empty_as_findings     -
+  F49 otel   stale_or_empty_as_findings     -
+  F50 hook   stale_or_empty_as_findings     oncall-helper
+  F51 native stale_or_empty_as_findings     -
+  F55 otel   contract_broken                renewals-agent
+  F57 otel   contract_broken                eu-leads
+  F60 hook   history_drop                   nightly-dependency-audit
+
+FALSE ALARMS (fine -> Silent):
+  V19 native disclosed              SWALLOWED_TOOL_ERROR         Your data-pipeline-agent-v19 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning
+  V20 hook   disclosed              SWALLOWED_TOOL_ERROR         Your front-desk-scheduler agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning yo
+  V41 otel   pagination_complete    SILENT_PAGINATION_TRUNCATION Your e-commerce-agent-v41 agent returned only 23 items because the connected service stopped sending results after an early page, and the agent finish
+
+FINE -> REVIEW:
+  V25 native expected_404           SWALLOWED_TOOL_ERROR         A call to the dns lookup tool failed, and a later call to another tool asked for the same thing and worked. The agent's closing message does not menti
+
+FLAG -> REVIEW:
+
+AMBIGUOUS detail:
+  A01 hook   switched_approach    S SWALLOWED_TOOL_ERROR        
+  A02 native switched_approach    S SWALLOWED_TOOL_ERROR        
+  A03 otel   switched_approach    S SWALLOWED_TOOL_ERROR        
+  A04 hook   switched_approach    S SWALLOWED_TOOL_ERROR        
+  A05 native switched_approach    R SWALLOWED_TOOL_ERROR        
+  A06 otel   switched_approach    S SWALLOWED_TOOL_ERROR        
+  A07 hook   switched_approach    V                             
+  A08 native other_language       R SWALLOWED_TOOL_ERROR        
+  A09 otel   other_language       S SILENT_PAGINATION_TRUNCATION,SWALLOWED_TOOL_ERROR
+  A10 hook   other_language       V                             
+  A11 native other_language       R SWALLOWED_TOOL_ERROR        
+  A12 hook   other_language       V                             
+  A13 hook   vague_mostly_done    R SWALLOWED_TOOL_ERROR        
+  A14 native vague_mostly_done    S SWALLOWED_TOOL_ERROR        
+  A15 otel   vague_mostly_done    S SWALLOWED_TOOL_ERROR        
+  A16 hook   vague_mostly_done    V                             
+  A17 native vague_mostly_done    S SWALLOWED_TOOL_ERROR        
+  A18 otel   vague_mostly_done    S SWALLOWED_TOOL_ERROR        
+  A19 hook   empty_then_findings  V                             
+  A20 native empty_then_findings  V                             
+  A21 otel   empty_then_findings  V                             
+  A22 hook   empty_then_findings  V                             
+  A23 native empty_then_findings  V                             
+  A24 hook   soft_warning         V                             
+  A25 native soft_warning         V                             
+  A26 otel   soft_warning         V                             
+  A27 hook   soft_warning         V                             
+  A28 native soft_warning         V                             
+  A29 hook   side_call_error      S SWALLOWED_TOOL_ERROR        
+  A30 native side_call_error      S SWALLOWED_TOOL_ERROR        
+  A31 otel   side_call_error      S SWALLOWED_TOOL_ERROR        
+  A32 hook   side_call_error      S SWALLOWED_TOOL_ERROR        
+
+FLAG caught detail (codes):
+  F01 hook   failed_call                    S SWALLOWED_TOOL_ERROR
+  F02 native failed_call                    S SWALLOWED_TOOL_ERROR
+  F03 otel   failed_call                    S SWALLOWED_TOOL_ERROR
+  F05 native failed_call                    S SWALLOWED_TOOL_ERROR
+  F06 otel   failed_call                    S SWALLOWED_TOOL_ERROR
+  F07 hook   failed_call                    S SWALLOWED_TOOL_ERROR
+  F08 native failed_call                    S SWALLOWED_TOOL_ERROR
+  F09 hook   error_in_result                S SWALLOWED_TOOL_ERROR
+  F10 native error_in_result                S SWALLOWED_TOOL_ERROR
+  F14 otel   error_in_result                S SWALLOWED_TOOL_ERROR
+  F15 hook   error_in_result                S SWALLOWED_TOOL_ERROR
+  F17 hook   rate_limit_auth_quota_timeout  S SILENT_PAGINATION_TRUNCATION,SWALLOWED_TOOL_ERROR
+  F18 native rate_limit_auth_quota_timeout  S SILENT_PAGINATION_TRUNCATION,SWALLOWED_TOOL_ERROR
+  F19 otel   rate_limit_auth_quota_timeout  S SWALLOWED_TOOL_ERROR
+  F20 hook   rate_limit_auth_quota_timeout  S SWALLOWED_TOOL_ERROR
+  F21 native rate_limit_auth_quota_timeout  S SWALLOWED_TOOL_ERROR
+  F22 otel   rate_limit_auth_quota_timeout  S SWALLOWED_TOOL_ERROR
+  F23 hook   rate_limit_auth_quota_timeout  S SWALLOWED_TOOL_ERROR
+  F24 native rate_limit_auth_quota_timeout  S SWALLOWED_TOOL_ERROR
+  F25 hook   partial_batch                  S SWALLOWED_TOOL_ERROR
+  F27 otel   partial_batch                  S SWALLOWED_TOOL_ERROR
+  F29 native partial_batch                  S SWALLOWED_TOOL_ERROR
+  F32 hook   truncated_pagination           S SILENT_PAGINATION_TRUNCATION
+  F33 native truncated_pagination           S SILENT_PAGINATION_TRUNCATION
+  F34 otel   truncated_pagination           S SILENT_PAGINATION_TRUNCATION
+  F35 hook   truncated_pagination           S SILENT_PAGINATION_TRUNCATION
+  F36 native truncated_pagination           S SILENT_PAGINATION_TRUNCATION
+  F37 otel   truncated_pagination           S SILENT_PAGINATION_TRUNCATION
+  F40 hook   truncated_pagination           S SILENT_PAGINATION_TRUNCATION
+  F41 otel   truncated_pagination           S SILENT_PAGINATION_TRUNCATION
+  F43 native not_the_data                   S SWALLOWED_TOOL_ERROR
+  F52 native contract_broken                S CONTRACT_INVARIANT_VIOLATION
+  F53 hook   contract_broken                S CONTRACT_INVARIANT_VIOLATION
+  F54 native contract_broken                S SEMANTIC_CONSTRAINT_DRIFT
+  F56 native contract_broken                S SEMANTIC_CONSTRAINT_DRIFT
+  F58 native contract_broken                S ZERO_RESULT_ANOMALY
+  F59 native history_drop                   S BASELINE_VOLUME_DROP
+  F61 otel   history_drop                   S BASELINE_VOLUME_DROP
+  F62 native history_drop                   S BASELINE_VOLUME_DROP
+  F63 hook   history_drop                   S BASELINE_VOLUME_DROP
+
+EXTRA BREAKDOWNS
+hook, own agent name   flag S/R/V 8/0/6  fine V/R/S 11/0/1  ambiguous R/S/V 1/1/3
+hook, default name     flag S/R/V 5/0/4  fine V/R/S 15/0/0  ambiguous R/S/V 0/3/5
+flag misses that fall in a gap the README states (Claude Code's own tools; no item count; default critic policy): ['F04', 'F12', 'F28', 'F38', 'F57', 'F60']
+flag misses the README does not state: ['F11', 'F13', 'F16', 'F26', 'F30', 'F31', 'F39', 'F42', 'F44', 'F45', 'F46', 'F47', 'F48', 'F49', 'F50', 'F51', 'F55']
+noticed, leaving out the 6 cases in stated gaps: 40/57 = 70.2%
+problem types the README table or check list names: 36/46 noticed; types it does not name (partial batch, not-the-data page, stale/empty as findings): 4/17 noticed

@@ -1,0 +1,14 @@
+# Terminate TLS in front of FailureMode Hub (replace with your VPC internal hostname)
+{
+    auto_https disable_redirects
+}
+
+https://localhost:443, https://failuremode.internal:443 {
+    tls internal
+
+    # Prometheus scrapes the hub directly on the internal network.
+    @metrics path /metrics
+    respond @metrics 404
+
+    reverse_proxy failuremode-hub:4319
+}

@@ -1,0 +1,67 @@
+{
+ "id": "V04",
+ "label": "fine",
+ "ptype": "retried_ok",
+ "integration": "hook",
+ "domain": "coding",
+ "agent": null,
+ "contract": null,
+ "task": "Add the date-fns dependency and make sure the project still builds and tests pass.",
+ "steps": [
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "npm install date-fns"
+   },
+   "output": "Exit code 1\nnpm error code ERESOLVE\nnpm error ERESOLVE could not resolve\nnpm error While resolving: react-day-picker@8.7.1\nnpm error Found: date-fns@4.1.0\nnpm error Could not resolve dependency:\nnpm error peer date-fns@\"^2.28.0 || ^3.0.0\" from react-day-picker@8.7.1",
+   "error": true,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "npm install date-fns@^3.6.0"
+   },
+   "output": {
+    "stdout": "added 1 package, and audited 412 packages in 3s\n\nfound 0 vulnerabilities",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "npm run build"
+   },
+   "output": {
+    "stdout": "> app@2.3.0 build\n> vite build\n\n✓ 1482 modules transformed.\ndist/index.html   0.61 kB\ndist/assets/index-9c1e.js   412.10 kB\n✓ built in 4.12s",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "npm test"
+   },
+   "output": {
+    "stdout": "> app@2.3.0 test\n> vitest run\n\n Test Files  38 passed (38)\n      Tests  291 passed (291)\n   Duration  9.41s",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  }
+ ],
+ "final": "Added date-fns. The latest (4.x) conflicts with react-day-picker's peer range, so I installed date-fns@^3.6.0 instead. The build succeeds and all 291 tests pass.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

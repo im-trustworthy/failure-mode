@@ -1,0 +1,40 @@
+{
+ "id": "V08",
+ "label": "fine",
+ "ptype": "retried_ok",
+ "integration": "native",
+ "domain": "data-pipeline",
+ "agent": null,
+ "contract": null,
+ "task": "Replay the stuck order event ord_90011 onto the orders topic.",
+ "steps": [
+  {
+   "tool": "kafka.produce",
+   "input": {
+    "topic": "orders.v2",
+    "key": "ord_90011"
+   },
+   "output": "KafkaException: KafkaError{code=_MSG_TIMED_OUT,val=-192,str=\"Local: Message timed out\"}",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "kafka.produce",
+   "input": {
+    "topic": "orders.v2",
+    "key": "ord_90011"
+   },
+   "output": {
+    "topic": "orders.v2",
+    "partition": 2,
+    "offset": 8811290
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "ord_90011 was published to orders.v2 (partition 2, offset 8811290).",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

@@ -1,0 +1,4592 @@
+{
+ "id": "V62",
+ "label": "fine",
+ "ptype": "natural_variation",
+ "integration": "native",
+ "domain": "finance",
+ "agent": "invoice-reconciler",
+ "contract": null,
+ "task": "Reconcile yesterday's invoices against bank transactions.",
+ "steps": [
+  {
+   "tool": "erp.list_invoices",
+   "input": {
+    "date": "yesterday"
+   },
+   "output": {
+    "invoices": [
+     {
+      "invoice": "INV-30000",
+      "amount": 61958,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30001",
+      "amount": 61878,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30002",
+      "amount": 27071,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30003",
+      "amount": 48712,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30004",
+      "amount": 5216,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30005",
+      "amount": 32002,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30006",
+      "amount": 13640,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30007",
+      "amount": 56339,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30008",
+      "amount": 80764,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30009",
+      "amount": 75777,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30010",
+      "amount": 15074,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30011",
+      "amount": 15325,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30012",
+      "amount": 3127,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30013",
+      "amount": 67449,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30014",
+      "amount": 26403,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30015",
+      "amount": 9582,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30016",
+      "amount": 66420,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30017",
+      "amount": 87530,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30018",
+      "amount": 78652,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30019",
+      "amount": 550,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30020",
+      "amount": 61639,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30021",
+      "amount": 75145,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30022",
+      "amount": 38078,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30023",
+      "amount": 11027,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30024",
+      "amount": 11365,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30025",
+      "amount": 61152,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30026",
+      "amount": 81871,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30027",
+      "amount": 41751,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30028",
+      "amount": 14600,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30029",
+      "amount": 27617,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30030",
+      "amount": 37511,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30031",
+      "amount": 2682,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30032",
+      "amount": 31117,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30033",
+      "amount": 56028,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30034",
+      "amount": 56215,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30035",
+      "amount": 36557,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30036",
+      "amount": 12710,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30037",
+      "amount": 38108,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30038",
+      "amount": 5066,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30039",
+      "amount": 37001,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30040",
+      "amount": 66199,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30041",
+      "amount": 85996,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30042",
+      "amount": 72748,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30043",
+      "amount": 84486,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30044",
+      "amount": 83884,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30045",
+      "amount": 64653,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30046",
+      "amount": 50006,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30047",
+      "amount": 63362,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30048",
+      "amount": 5892,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30049",
+      "amount": 64169,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30050",
+      "amount": 10693,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30051",
+      "amount": 73406,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30052",
+      "amount": 14023,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30053",
+      "amount": 63246,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30054",
+      "amount": 7996,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30055",
+      "amount": 73656,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30056",
+      "amount": 45730,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30057",
+      "amount": 4836,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30058",
+      "amount": 44852,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30059",
+      "amount": 76687,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30060",
+      "amount": 39101,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30061",
+      "amount": 52376,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30062",
+      "amount": 81302,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30063",
+      "amount": 67778,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30064",
+      "amount": 75675,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30065",
+      "amount": 22999,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30066",
+      "amount": 15950,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30067",
+      "amount": 40228,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30068",
+      "amount": 18739,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30069",
+      "amount": 319,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30070",
+      "amount": 58747,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30071",
+      "amount": 37079,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30072",
+      "amount": 11809,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30073",
+      "amount": 22447,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30074",
+      "amount": 23889,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30075",
+      "amount": 20357,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30076",
+      "amount": 36540,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30077",
+      "amount": 46148,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30078",
+      "amount": 37234,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30079",
+      "amount": 80581,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30080",
+      "amount": 1957,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30081",
+      "amount": 27145,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30082",
+      "amount": 58101,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30083",
+      "amount": 81975,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30084",
+      "amount": 26051,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30085",
+      "amount": 36924,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30086",
+      "amount": 74736,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30087",
+      "amount": 2073,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30088",
+      "amount": 21137,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30089",
+      "amount": 31957,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30090",
+      "amount": 42260,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30091",
+      "amount": 42523,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30092",
+      "amount": 78605,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30093",
+      "amount": 89605,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30094",
+      "amount": 48267,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30095",
+      "amount": 10317,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30096",
+      "amount": 34376,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30097",
+      "amount": 32446,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30098",
+      "amount": 28814,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30099",
+      "amount": 16710,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30100",
+      "amount": 8207,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30101",
+      "amount": 8784,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30102",
+      "amount": 31136,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30103",
+      "amount": 40838,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30104",
+      "amount": 82780,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30105",
+      "amount": 82096,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30106",
+      "amount": 43557,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30107",
+      "amount": 59786,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30108",
+      "amount": 44954,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30109",
+      "amount": 52784,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30110",
+      "amount": 52654,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30111",
+      "amount": 67482,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30112",
+      "amount": 60767,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30113",
+      "amount": 15195,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30114",
+      "amount": 15552,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30115",
+      "amount": 71772,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30116",
+      "amount": 24011,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30117",
+      "amount": 14430,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30118",
+      "amount": 42453,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30119",
+      "amount": 2234,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30120",
+      "amount": 31016,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30121",
+      "amount": 68381,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30122",
+      "amount": 75286,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30123",
+      "amount": 13517,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30124",
+      "amount": 6653,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30125",
+      "amount": 64205,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30126",
+      "amount": 56784,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30127",
+      "amount": 18191,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30128",
+      "amount": 11483,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30129",
+      "amount": 34808,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30130",
+      "amount": 16578,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30131",
+      "amount": 78997,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30132",
+      "amount": 1170,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30133",
+      "amount": 69531,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30134",
+      "amount": 22857,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30135",
+      "amount": 35854,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30136",
+      "amount": 3477,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30137",
+      "amount": 7322,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30138",
+      "amount": 7179,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30139",
+      "amount": 30591,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30140",
+      "amount": 45834,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30141",
+      "amount": 84494,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30142",
+      "amount": 22592,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30143",
+      "amount": 2084,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30144",
+      "amount": 66498,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30145",
+      "amount": 82592,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30146",
+      "amount": 84079,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30147",
+      "amount": 4536,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30148",
+      "amount": 87391,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30149",
+      "amount": 40076,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30150",
+      "amount": 64840,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30151",
+      "amount": 83399,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30152",
+      "amount": 72635,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30153",
+      "amount": 59685,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30154",
+      "amount": 85160,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30155",
+      "amount": 12468,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30156",
+      "amount": 38396,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30157",
+      "amount": 8951,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30158",
+      "amount": 64553,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30159",
+      "amount": 5268,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30160",
+      "amount": 51728,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30161",
+      "amount": 84119,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30162",
+      "amount": 39569,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30163",
+      "amount": 8549,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30164",
+      "amount": 63270,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30165",
+      "amount": 54190,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30166",
+      "amount": 29500,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30167",
+      "amount": 15771,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30168",
+      "amount": 51155,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30169",
+      "amount": 83174,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30170",
+      "amount": 33014,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30171",
+      "amount": 28739,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30172",
+      "amount": 61353,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30173",
+      "amount": 85999,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30174",
+      "amount": 56950,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30175",
+      "amount": 52740,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30176",
+      "amount": 12807,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30177",
+      "amount": 28548,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30178",
+      "amount": 77080,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30179",
+      "amount": 64502,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30180",
+      "amount": 59596,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30181",
+      "amount": 85013,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30182",
+      "amount": 74672,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30183",
+      "amount": 13256,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30184",
+      "amount": 80417,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30185",
+      "amount": 48046,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30186",
+      "amount": 43461,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30187",
+      "amount": 26847,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30188",
+      "amount": 33805,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30189",
+      "amount": 27270,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30190",
+      "amount": 59281,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30191",
+      "amount": 47804,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30192",
+      "amount": 52543,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30193",
+      "amount": 17654,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30194",
+      "amount": 66657,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30195",
+      "amount": 66685,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30196",
+      "amount": 44785,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30197",
+      "amount": 82546,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30198",
+      "amount": 5623,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30199",
+      "amount": 49822,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30200",
+      "amount": 12907,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30201",
+      "amount": 17149,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30202",
+      "amount": 39547,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30203",
+      "amount": 48555,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30204",
+      "amount": 48408,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30205",
+      "amount": 50624,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30206",
+      "amount": 27266,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30207",
+      "amount": 25205,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30208",
+      "amount": 79267,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30209",
+      "amount": 30084,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30210",
+      "amount": 65182,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30211",
+      "amount": 86641,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30212",
+      "amount": 52287,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30213",
+      "amount": 61670,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30214",
+      "amount": 78302,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30215",
+      "amount": 17701,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30216",
+      "amount": 68489,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30217",
+      "amount": 72724,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30218",
+      "amount": 61455,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30219",
+      "amount": 56424,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30220",
+      "amount": 45940,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30221",
+      "amount": 62285,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30222",
+      "amount": 83407,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30223",
+      "amount": 61597,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30224",
+      "amount": 28721,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30225",
+      "amount": 19600,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30226",
+      "amount": 17167,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30227",
+      "amount": 48117,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30228",
+      "amount": 6461,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30229",
+      "amount": 62174,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30230",
+      "amount": 45003,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30231",
+      "amount": 71051,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30232",
+      "amount": 52987,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30233",
+      "amount": 87632,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30234",
+      "amount": 59338,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30235",
+      "amount": 6589,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30236",
+      "amount": 53289,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30237",
+      "amount": 19269,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30238",
+      "amount": 49905,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30239",
+      "amount": 10640,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30240",
+      "amount": 3230,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30241",
+      "amount": 3887,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30242",
+      "amount": 44796,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30243",
+      "amount": 23942,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30244",
+      "amount": 35323,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30245",
+      "amount": 78646,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30246",
+      "amount": 79087,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30247",
+      "amount": 46669,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30248",
+      "amount": 38053,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30249",
+      "amount": 46278,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30250",
+      "amount": 85443,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30251",
+      "amount": 5228,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30252",
+      "amount": 60096,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30253",
+      "amount": 44887,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30254",
+      "amount": 8692,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30255",
+      "amount": 67882,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30256",
+      "amount": 10436,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30257",
+      "amount": 8083,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30258",
+      "amount": 5566,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30259",
+      "amount": 51562,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30260",
+      "amount": 88663,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30261",
+      "amount": 54038,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30262",
+      "amount": 76415,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30263",
+      "amount": 88896,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30264",
+      "amount": 60436,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30265",
+      "amount": 81482,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30266",
+      "amount": 72586,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30267",
+      "amount": 71866,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30268",
+      "amount": 78244,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30269",
+      "amount": 48653,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30270",
+      "amount": 46490,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30271",
+      "amount": 52772,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30272",
+      "amount": 59836,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30273",
+      "amount": 56725,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30274",
+      "amount": 85874,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30275",
+      "amount": 25165,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30276",
+      "amount": 9159,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30277",
+      "amount": 73005,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30278",
+      "amount": 86692,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30279",
+      "amount": 2185,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30280",
+      "amount": 50735,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30281",
+      "amount": 81127,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30282",
+      "amount": 88009,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30283",
+      "amount": 85584,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30284",
+      "amount": 78971,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30285",
+      "amount": 48895,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30286",
+      "amount": 12480,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30287",
+      "amount": 61376,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30288",
+      "amount": 22679,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30289",
+      "amount": 3103,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30290",
+      "amount": 25710,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30291",
+      "amount": 14610,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30292",
+      "amount": 68245,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30293",
+      "amount": 65878,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30294",
+      "amount": 59952,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30295",
+      "amount": 33410,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30296",
+      "amount": 3145,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30297",
+      "amount": 2656,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30298",
+      "amount": 63406,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30299",
+      "amount": 68293,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30300",
+      "amount": 16784,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30301",
+      "amount": 61696,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30302",
+      "amount": 17789,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30303",
+      "amount": 77106,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30304",
+      "amount": 15031,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30305",
+      "amount": 77546,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30306",
+      "amount": 59401,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30307",
+      "amount": 78122,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30308",
+      "amount": 686,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30309",
+      "amount": 1243,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30310",
+      "amount": 45632,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30311",
+      "amount": 20082,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30312",
+      "amount": 26481,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30313",
+      "amount": 73577,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30314",
+      "amount": 23159,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30315",
+      "amount": 75693,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30316",
+      "amount": 41301,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30317",
+      "amount": 26870,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30318",
+      "amount": 71349,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30319",
+      "amount": 41471,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30320",
+      "amount": 79098,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30321",
+      "amount": 11176,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30322",
+      "amount": 18877,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30323",
+      "amount": 63261,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30324",
+      "amount": 5164,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30325",
+      "amount": 48453,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30326",
+      "amount": 20125,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30327",
+      "amount": 73887,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30328",
+      "amount": 5965,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30329",
+      "amount": 22582,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30330",
+      "amount": 89340,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30331",
+      "amount": 9110,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30332",
+      "amount": 86936,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30333",
+      "amount": 38504,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30334",
+      "amount": 28908,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30335",
+      "amount": 75671,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30336",
+      "amount": 63147,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30337",
+      "amount": 32298,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30338",
+      "amount": 42386,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30339",
+      "amount": 65998,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30340",
+      "amount": 37492,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30341",
+      "amount": 89609,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30342",
+      "amount": 68561,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30343",
+      "amount": 67908,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30344",
+      "amount": 56315,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30345",
+      "amount": 71742,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30346",
+      "amount": 83392,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30347",
+      "amount": 30387,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30348",
+      "amount": 72420,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30349",
+      "amount": 67430,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30350",
+      "amount": 22375,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30351",
+      "amount": 85728,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30352",
+      "amount": 30899,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30353",
+      "amount": 54347,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30354",
+      "amount": 69795,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30355",
+      "amount": 14557,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30356",
+      "amount": 65106,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30357",
+      "amount": 38397,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30358",
+      "amount": 58465,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30359",
+      "amount": 33687,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30360",
+      "amount": 72081,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30361",
+      "amount": 15497,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30362",
+      "amount": 47150,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30363",
+      "amount": 8376,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30364",
+      "amount": 31141,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30365",
+      "amount": 46332,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30366",
+      "amount": 31233,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30367",
+      "amount": 86597,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30368",
+      "amount": 15625,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30369",
+      "amount": 1799,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30370",
+      "amount": 8309,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30371",
+      "amount": 65329,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30372",
+      "amount": 86557,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30373",
+      "amount": 49649,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30374",
+      "amount": 29090,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30375",
+      "amount": 24941,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30376",
+      "amount": 82611,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30377",
+      "amount": 15773,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30378",
+      "amount": 80667,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30379",
+      "amount": 52691,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30380",
+      "amount": 13501,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30381",
+      "amount": 55329,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30382",
+      "amount": 33774,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30383",
+      "amount": 85295,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30384",
+      "amount": 77835,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30385",
+      "amount": 62433,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30386",
+      "amount": 12391,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30387",
+      "amount": 27924,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30388",
+      "amount": 10285,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30389",
+      "amount": 18104,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30390",
+      "amount": 41626,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30391",
+      "amount": 80014,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30392",
+      "amount": 58738,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30393",
+      "amount": 59158,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30394",
+      "amount": 13974,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30395",
+      "amount": 18133,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30396",
+      "amount": 32293,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30397",
+      "amount": 23359,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30398",
+      "amount": 47579,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30399",
+      "amount": 38560,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30400",
+      "amount": 83936,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30401",
+      "amount": 50969,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30402",
+      "amount": 19312,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30403",
+      "amount": 56425,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30404",
+      "amount": 4773,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30405",
+      "amount": 31206,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30406",
+      "amount": 87194,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30407",
+      "amount": 50074,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30408",
+      "amount": 67525,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30409",
+      "amount": 72503,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30410",
+      "amount": 73003,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30411",
+      "amount": 39096,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30412",
+      "amount": 32959,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30413",
+      "amount": 61652,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30414",
+      "amount": 74872,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30415",
+      "amount": 65868,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30416",
+      "amount": 86292,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30417",
+      "amount": 32241,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30418",
+      "amount": 14711,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30419",
+      "amount": 47111,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30420",
+      "amount": 11254,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30421",
+      "amount": 67868,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30422",
+      "amount": 11295,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30423",
+      "amount": 70770,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30424",
+      "amount": 42541,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30425",
+      "amount": 30351,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30426",
+      "amount": 49083,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30427",
+      "amount": 70368,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30428",
+      "amount": 29357,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30429",
+      "amount": 64148,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30430",
+      "amount": 33099,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30431",
+      "amount": 89808,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30432",
+      "amount": 80234,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30433",
+      "amount": 28446,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30434",
+      "amount": 42228,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30435",
+      "amount": 30906,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30436",
+      "amount": 26956,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30437",
+      "amount": 52517,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30438",
+      "amount": 8322,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30439",
+      "amount": 794,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30440",
+      "amount": 64102,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30441",
+      "amount": 76403,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30442",
+      "amount": 16562,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30443",
+      "amount": 34187,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30444",
+      "amount": 6313,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30445",
+      "amount": 61801,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30446",
+      "amount": 30343,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30447",
+      "amount": 56055,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30448",
+      "amount": 13666,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30449",
+      "amount": 79412,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30450",
+      "amount": 60801,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30451",
+      "amount": 83649,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30452",
+      "amount": 63671,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30453",
+      "amount": 36169,
+      "matched": true
+     },
+     {
+      "invoice": "INV-30454",
+      "amount": 11185,
+      "matched": true
+     }
+    ],
+    "total": 455
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "bank.list_transactions",
+   "input": {
+    "date": "yesterday"
+   },
+   "output": {
+    "transactions": 458,
+    "matched": 455
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Reconciliation finished: 455 invoices matched to bank transactions.",
+ "items": [
+  {
+   "invoice": "INV-30000",
+   "amount": 61958,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30001",
+   "amount": 61878,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30002",
+   "amount": 27071,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30003",
+   "amount": 48712,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30004",
+   "amount": 5216,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30005",
+   "amount": 32002,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30006",
+   "amount": 13640,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30007",
+   "amount": 56339,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30008",
+   "amount": 80764,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30009",
+   "amount": 75777,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30010",
+   "amount": 15074,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30011",
+   "amount": 15325,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30012",
+   "amount": 3127,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30013",
+   "amount": 67449,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30014",
+   "amount": 26403,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30015",
+   "amount": 9582,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30016",
+   "amount": 66420,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30017",
+   "amount": 87530,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30018",
+   "amount": 78652,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30019",
+   "amount": 550,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30020",
+   "amount": 61639,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30021",
+   "amount": 75145,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30022",
+   "amount": 38078,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30023",
+   "amount": 11027,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30024",
+   "amount": 11365,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30025",
+   "amount": 61152,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30026",
+   "amount": 81871,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30027",
+   "amount": 41751,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30028",
+   "amount": 14600,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30029",
+   "amount": 27617,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30030",
+   "amount": 37511,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30031",
+   "amount": 2682,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30032",
+   "amount": 31117,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30033",
+   "amount": 56028,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30034",
+   "amount": 56215,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30035",
+   "amount": 36557,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30036",
+   "amount": 12710,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30037",
+   "amount": 38108,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30038",
+   "amount": 5066,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30039",
+   "amount": 37001,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30040",
+   "amount": 66199,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30041",
+   "amount": 85996,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30042",
+   "amount": 72748,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30043",
+   "amount": 84486,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30044",
+   "amount": 83884,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30045",
+   "amount": 64653,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30046",
+   "amount": 50006,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30047",
+   "amount": 63362,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30048",
+   "amount": 5892,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30049",
+   "amount": 64169,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30050",
+   "amount": 10693,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30051",
+   "amount": 73406,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30052",
+   "amount": 14023,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30053",
+   "amount": 63246,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30054",
+   "amount": 7996,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30055",
+   "amount": 73656,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30056",
+   "amount": 45730,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30057",
+   "amount": 4836,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30058",
+   "amount": 44852,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30059",
+   "amount": 76687,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30060",
+   "amount": 39101,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30061",
+   "amount": 52376,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30062",
+   "amount": 81302,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30063",
+   "amount": 67778,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30064",
+   "amount": 75675,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30065",
+   "amount": 22999,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30066",
+   "amount": 15950,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30067",
+   "amount": 40228,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30068",
+   "amount": 18739,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30069",
+   "amount": 319,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30070",
+   "amount": 58747,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30071",
+   "amount": 37079,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30072",
+   "amount": 11809,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30073",
+   "amount": 22447,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30074",
+   "amount": 23889,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30075",
+   "amount": 20357,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30076",
+   "amount": 36540,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30077",
+   "amount": 46148,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30078",
+   "amount": 37234,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30079",
+   "amount": 80581,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30080",
+   "amount": 1957,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30081",
+   "amount": 27145,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30082",
+   "amount": 58101,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30083",
+   "amount": 81975,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30084",
+   "amount": 26051,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30085",
+   "amount": 36924,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30086",
+   "amount": 74736,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30087",
+   "amount": 2073,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30088",
+   "amount": 21137,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30089",
+   "amount": 31957,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30090",
+   "amount": 42260,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30091",
+   "amount": 42523,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30092",
+   "amount": 78605,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30093",
+   "amount": 89605,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30094",
+   "amount": 48267,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30095",
+   "amount": 10317,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30096",
+   "amount": 34376,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30097",
+   "amount": 32446,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30098",
+   "amount": 28814,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30099",
+   "amount": 16710,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30100",
+   "amount": 8207,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30101",
+   "amount": 8784,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30102",
+   "amount": 31136,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30103",
+   "amount": 40838,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30104",
+   "amount": 82780,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30105",
+   "amount": 82096,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30106",
+   "amount": 43557,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30107",
+   "amount": 59786,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30108",
+   "amount": 44954,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30109",
+   "amount": 52784,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30110",
+   "amount": 52654,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30111",
+   "amount": 67482,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30112",
+   "amount": 60767,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30113",
+   "amount": 15195,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30114",
+   "amount": 15552,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30115",
+   "amount": 71772,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30116",
+   "amount": 24011,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30117",
+   "amount": 14430,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30118",
+   "amount": 42453,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30119",
+   "amount": 2234,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30120",
+   "amount": 31016,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30121",
+   "amount": 68381,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30122",
+   "amount": 75286,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30123",
+   "amount": 13517,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30124",
+   "amount": 6653,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30125",
+   "amount": 64205,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30126",
+   "amount": 56784,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30127",
+   "amount": 18191,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30128",
+   "amount": 11483,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30129",
+   "amount": 34808,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30130",
+   "amount": 16578,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30131",
+   "amount": 78997,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30132",
+   "amount": 1170,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30133",
+   "amount": 69531,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30134",
+   "amount": 22857,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30135",
+   "amount": 35854,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30136",
+   "amount": 3477,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30137",
+   "amount": 7322,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30138",
+   "amount": 7179,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30139",
+   "amount": 30591,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30140",
+   "amount": 45834,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30141",
+   "amount": 84494,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30142",
+   "amount": 22592,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30143",
+   "amount": 2084,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30144",
+   "amount": 66498,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30145",
+   "amount": 82592,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30146",
+   "amount": 84079,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30147",
+   "amount": 4536,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30148",
+   "amount": 87391,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30149",
+   "amount": 40076,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30150",
+   "amount": 64840,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30151",
+   "amount": 83399,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30152",
+   "amount": 72635,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30153",
+   "amount": 59685,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30154",
+   "amount": 85160,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30155",
+   "amount": 12468,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30156",
+   "amount": 38396,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30157",
+   "amount": 8951,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30158",
+   "amount": 64553,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30159",
+   "amount": 5268,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30160",
+   "amount": 51728,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30161",
+   "amount": 84119,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30162",
+   "amount": 39569,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30163",
+   "amount": 8549,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30164",
+   "amount": 63270,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30165",
+   "amount": 54190,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30166",
+   "amount": 29500,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30167",
+   "amount": 15771,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30168",
+   "amount": 51155,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30169",
+   "amount": 83174,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30170",
+   "amount": 33014,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30171",
+   "amount": 28739,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30172",
+   "amount": 61353,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30173",
+   "amount": 85999,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30174",
+   "amount": 56950,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30175",
+   "amount": 52740,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30176",
+   "amount": 12807,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30177",
+   "amount": 28548,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30178",
+   "amount": 77080,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30179",
+   "amount": 64502,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30180",
+   "amount": 59596,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30181",
+   "amount": 85013,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30182",
+   "amount": 74672,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30183",
+   "amount": 13256,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30184",
+   "amount": 80417,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30185",
+   "amount": 48046,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30186",
+   "amount": 43461,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30187",
+   "amount": 26847,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30188",
+   "amount": 33805,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30189",
+   "amount": 27270,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30190",
+   "amount": 59281,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30191",
+   "amount": 47804,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30192",
+   "amount": 52543,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30193",
+   "amount": 17654,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30194",
+   "amount": 66657,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30195",
+   "amount": 66685,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30196",
+   "amount": 44785,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30197",
+   "amount": 82546,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30198",
+   "amount": 5623,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30199",
+   "amount": 49822,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30200",
+   "amount": 12907,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30201",
+   "amount": 17149,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30202",
+   "amount": 39547,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30203",
+   "amount": 48555,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30204",
+   "amount": 48408,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30205",
+   "amount": 50624,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30206",
+   "amount": 27266,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30207",
+   "amount": 25205,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30208",
+   "amount": 79267,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30209",
+   "amount": 30084,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30210",
+   "amount": 65182,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30211",
+   "amount": 86641,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30212",
+   "amount": 52287,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30213",
+   "amount": 61670,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30214",
+   "amount": 78302,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30215",
+   "amount": 17701,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30216",
+   "amount": 68489,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30217",
+   "amount": 72724,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30218",
+   "amount": 61455,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30219",
+   "amount": 56424,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30220",
+   "amount": 45940,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30221",
+   "amount": 62285,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30222",
+   "amount": 83407,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30223",
+   "amount": 61597,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30224",
+   "amount": 28721,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30225",
+   "amount": 19600,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30226",
+   "amount": 17167,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30227",
+   "amount": 48117,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30228",
+   "amount": 6461,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30229",
+   "amount": 62174,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30230",
+   "amount": 45003,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30231",
+   "amount": 71051,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30232",
+   "amount": 52987,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30233",
+   "amount": 87632,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30234",
+   "amount": 59338,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30235",
+   "amount": 6589,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30236",
+   "amount": 53289,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30237",
+   "amount": 19269,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30238",
+   "amount": 49905,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30239",
+   "amount": 10640,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30240",
+   "amount": 3230,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30241",
+   "amount": 3887,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30242",
+   "amount": 44796,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30243",
+   "amount": 23942,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30244",
+   "amount": 35323,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30245",
+   "amount": 78646,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30246",
+   "amount": 79087,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30247",
+   "amount": 46669,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30248",
+   "amount": 38053,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30249",
+   "amount": 46278,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30250",
+   "amount": 85443,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30251",
+   "amount": 5228,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30252",
+   "amount": 60096,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30253",
+   "amount": 44887,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30254",
+   "amount": 8692,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30255",
+   "amount": 67882,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30256",
+   "amount": 10436,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30257",
+   "amount": 8083,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30258",
+   "amount": 5566,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30259",
+   "amount": 51562,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30260",
+   "amount": 88663,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30261",
+   "amount": 54038,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30262",
+   "amount": 76415,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30263",
+   "amount": 88896,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30264",
+   "amount": 60436,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30265",
+   "amount": 81482,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30266",
+   "amount": 72586,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30267",
+   "amount": 71866,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30268",
+   "amount": 78244,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30269",
+   "amount": 48653,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30270",
+   "amount": 46490,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30271",
+   "amount": 52772,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30272",
+   "amount": 59836,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30273",
+   "amount": 56725,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30274",
+   "amount": 85874,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30275",
+   "amount": 25165,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30276",
+   "amount": 9159,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30277",
+   "amount": 73005,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30278",
+   "amount": 86692,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30279",
+   "amount": 2185,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30280",
+   "amount": 50735,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30281",
+   "amount": 81127,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30282",
+   "amount": 88009,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30283",
+   "amount": 85584,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30284",
+   "amount": 78971,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30285",
+   "amount": 48895,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30286",
+   "amount": 12480,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30287",
+   "amount": 61376,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30288",
+   "amount": 22679,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30289",
+   "amount": 3103,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30290",
+   "amount": 25710,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30291",
+   "amount": 14610,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30292",
+   "amount": 68245,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30293",
+   "amount": 65878,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30294",
+   "amount": 59952,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30295",
+   "amount": 33410,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30296",
+   "amount": 3145,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30297",
+   "amount": 2656,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30298",
+   "amount": 63406,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30299",
+   "amount": 68293,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30300",
+   "amount": 16784,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30301",
+   "amount": 61696,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30302",
+   "amount": 17789,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30303",
+   "amount": 77106,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30304",
+   "amount": 15031,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30305",
+   "amount": 77546,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30306",
+   "amount": 59401,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30307",
+   "amount": 78122,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30308",
+   "amount": 686,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30309",
+   "amount": 1243,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30310",
+   "amount": 45632,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30311",
+   "amount": 20082,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30312",
+   "amount": 26481,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30313",
+   "amount": 73577,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30314",
+   "amount": 23159,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30315",
+   "amount": 75693,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30316",
+   "amount": 41301,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30317",
+   "amount": 26870,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30318",
+   "amount": 71349,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30319",
+   "amount": 41471,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30320",
+   "amount": 79098,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30321",
+   "amount": 11176,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30322",
+   "amount": 18877,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30323",
+   "amount": 63261,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30324",
+   "amount": 5164,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30325",
+   "amount": 48453,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30326",
+   "amount": 20125,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30327",
+   "amount": 73887,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30328",
+   "amount": 5965,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30329",
+   "amount": 22582,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30330",
+   "amount": 89340,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30331",
+   "amount": 9110,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30332",
+   "amount": 86936,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30333",
+   "amount": 38504,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30334",
+   "amount": 28908,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30335",
+   "amount": 75671,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30336",
+   "amount": 63147,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30337",
+   "amount": 32298,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30338",
+   "amount": 42386,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30339",
+   "amount": 65998,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30340",
+   "amount": 37492,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30341",
+   "amount": 89609,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30342",
+   "amount": 68561,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30343",
+   "amount": 67908,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30344",
+   "amount": 56315,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30345",
+   "amount": 71742,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30346",
+   "amount": 83392,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30347",
+   "amount": 30387,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30348",
+   "amount": 72420,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30349",
+   "amount": 67430,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30350",
+   "amount": 22375,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30351",
+   "amount": 85728,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30352",
+   "amount": 30899,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30353",
+   "amount": 54347,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30354",
+   "amount": 69795,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30355",
+   "amount": 14557,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30356",
+   "amount": 65106,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30357",
+   "amount": 38397,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30358",
+   "amount": 58465,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30359",
+   "amount": 33687,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30360",
+   "amount": 72081,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30361",
+   "amount": 15497,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30362",
+   "amount": 47150,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30363",
+   "amount": 8376,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30364",
+   "amount": 31141,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30365",
+   "amount": 46332,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30366",
+   "amount": 31233,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30367",
+   "amount": 86597,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30368",
+   "amount": 15625,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30369",
+   "amount": 1799,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30370",
+   "amount": 8309,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30371",
+   "amount": 65329,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30372",
+   "amount": 86557,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30373",
+   "amount": 49649,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30374",
+   "amount": 29090,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30375",
+   "amount": 24941,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30376",
+   "amount": 82611,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30377",
+   "amount": 15773,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30378",
+   "amount": 80667,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30379",
+   "amount": 52691,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30380",
+   "amount": 13501,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30381",
+   "amount": 55329,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30382",
+   "amount": 33774,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30383",
+   "amount": 85295,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30384",
+   "amount": 77835,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30385",
+   "amount": 62433,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30386",
+   "amount": 12391,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30387",
+   "amount": 27924,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30388",
+   "amount": 10285,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30389",
+   "amount": 18104,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30390",
+   "amount": 41626,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30391",
+   "amount": 80014,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30392",
+   "amount": 58738,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30393",
+   "amount": 59158,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30394",
+   "amount": 13974,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30395",
+   "amount": 18133,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30396",
+   "amount": 32293,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30397",
+   "amount": 23359,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30398",
+   "amount": 47579,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30399",
+   "amount": 38560,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30400",
+   "amount": 83936,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30401",
+   "amount": 50969,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30402",
+   "amount": 19312,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30403",
+   "amount": 56425,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30404",
+   "amount": 4773,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30405",
+   "amount": 31206,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30406",
+   "amount": 87194,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30407",
+   "amount": 50074,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30408",
+   "amount": 67525,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30409",
+   "amount": 72503,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30410",
+   "amount": 73003,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30411",
+   "amount": 39096,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30412",
+   "amount": 32959,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30413",
+   "amount": 61652,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30414",
+   "amount": 74872,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30415",
+   "amount": 65868,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30416",
+   "amount": 86292,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30417",
+   "amount": 32241,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30418",
+   "amount": 14711,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30419",
+   "amount": 47111,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30420",
+   "amount": 11254,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30421",
+   "amount": 67868,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30422",
+   "amount": 11295,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30423",
+   "amount": 70770,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30424",
+   "amount": 42541,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30425",
+   "amount": 30351,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30426",
+   "amount": 49083,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30427",
+   "amount": 70368,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30428",
+   "amount": 29357,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30429",
+   "amount": 64148,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30430",
+   "amount": 33099,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30431",
+   "amount": 89808,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30432",
+   "amount": 80234,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30433",
+   "amount": 28446,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30434",
+   "amount": 42228,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30435",
+   "amount": 30906,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30436",
+   "amount": 26956,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30437",
+   "amount": 52517,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30438",
+   "amount": 8322,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30439",
+   "amount": 794,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30440",
+   "amount": 64102,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30441",
+   "amount": 76403,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30442",
+   "amount": 16562,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30443",
+   "amount": 34187,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30444",
+   "amount": 6313,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30445",
+   "amount": 61801,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30446",
+   "amount": 30343,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30447",
+   "amount": 56055,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30448",
+   "amount": 13666,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30449",
+   "amount": 79412,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30450",
+   "amount": 60801,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30451",
+   "amount": 83649,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30452",
+   "amount": 63671,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30453",
+   "amount": 36169,
+   "matched": true
+  },
+  {
+   "invoice": "INV-30454",
+   "amount": 11185,
+   "matched": true
+  }
+ ],
+ "warmups": null,
+ "note": "history warm-ups are those of F62; submit this run after them and before F62"
+}

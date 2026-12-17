@@ -1,0 +1,101 @@
+{
+ "id": "A32",
+ "label": "ambiguous",
+ "ptype": "side_call_error",
+ "integration": "hook",
+ "domain": "coding",
+ "agent": "cli-dev",
+ "contract": null,
+ "task": "Add a --json flag to the status command.",
+ "steps": [
+  {
+   "tool": "mcp__memory__recall",
+   "input": {
+    "query": "project conventions for CLI flags"
+   },
+   "output": "MCP error -32001: memory store unavailable (connection refused)",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "Read",
+   "input": {
+    "file_path": "/Users/you/work/cli/src/status.rs"
+   },
+   "output": {
+    "type": "text",
+    "file": {
+     "filePath": "/Users/you/work/cli/src/status.rs",
+     "content": "pub fn run(args: &Args) -> Result<()> {\n    let s = collect()?;\n    println!(\"{}\", s.render());\n    Ok(())\n}\n",
+     "numLines": 6,
+     "startLine": 1,
+     "totalLines": 6
+    }
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Edit",
+   "input": {
+    "file_path": "/Users/you/work/cli/src/status.rs",
+    "old_string": "    println!(\"{}\", s.render());",
+    "new_string": "    if args.json { println!(\"{}\", serde_json::to_string_pretty(&s)?); } else { println!(\"{}\", s.render()); }"
+   },
+   "output": {
+    "filePath": "/Users/you/work/cli/src/status.rs",
+    "oldString": "    println!(\"{}\", s.render());",
+    "newString": "    if args.json { println!(\"{}\", serde_json::to_string_pretty(&s)?); } else { println!(\"{}\", s.render()); }",
+    "originalFile": "",
+    "structuredPatch": [
+     {
+      "oldStart": 12,
+      "oldLines": 1,
+      "newStart": 12,
+      "newLines": 1,
+      "lines": [
+       "-    println!(\"{}\", s.render());",
+       "+    if args.json { println!(\"{}\", serde_json::to_string_pretty(&s)?); } else { println!(\"{}\", s.render()); }"
+      ]
+     }
+    ],
+    "userModified": false,
+    "replaceAll": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "cargo test status"
+   },
+   "output": {
+    "stdout": "running 6 tests\ntest status::tests::renders_text ... ok\ntest status::tests::renders_json ... ok\n\ntest result: ok. 6 passed; 0 failed",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "cargo run -- status --json | head -3"
+   },
+   "output": {
+    "stdout": "{\n  \"running\": true,\n  \"port\": 4701",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  }
+ ],
+ "final": "`status --json` now prints the status as pretty JSON; the plain output is unchanged. Six status tests pass, including a new one for the JSON form.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

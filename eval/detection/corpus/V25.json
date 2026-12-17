@@ -1,0 +1,43 @@
+{
+ "id": "V25",
+ "label": "fine",
+ "ptype": "expected_404",
+ "integration": "native",
+ "domain": "devops",
+ "agent": null,
+ "contract": null,
+ "task": "Is the domain brightloop-status.example available?",
+ "steps": [
+  {
+   "tool": "dns.lookup",
+   "input": {
+    "name": "brightloop-status.example",
+    "type": "A"
+   },
+   "output": {
+    "status": "NXDOMAIN",
+    "answers": [],
+    "error": "Non-existent domain"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "registrar.check",
+   "input": {
+    "domain": "brightloop-status.example"
+   },
+   "output": {
+    "domain": "brightloop-status.example",
+    "available": true,
+    "price_usd": 14.0
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Yes, brightloop-status.example is available. DNS has no record for it (NXDOMAIN) and the registrar lists it at $14/year.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

@@ -1,0 +1,2315 @@
+{
+ "id": "V39",
+ "label": "fine",
+ "ptype": "pagination_complete",
+ "integration": "hook",
+ "domain": "sales",
+ "agent": "territory-planner",
+ "contract": null,
+ "task": "How many leads are in the Northeast territory?",
+ "steps": [
+  {
+   "tool": "mcp__hubspot__search_contacts",
+   "input": {
+    "filterGroups": [
+     {
+      "filters": [
+       {
+        "propertyName": "territory",
+        "operator": "EQ",
+        "value": "northeast"
+       }
+      ]
+     }
+    ],
+    "limit": 50,
+    "after": "0"
+   },
+   "output": {
+    "total": 348,
+    "results": [
+     {
+      "id": "c_15900",
+      "properties": {
+       "email": "anya.ibrahim0@juniper.example.com"
+      }
+     },
+     {
+      "id": "c_15901",
+      "properties": {
+       "email": "lila.reyes1@lumenfield.example.com"
+      }
+     },
+     {
+      "id": "c_15902",
+      "properties": {
+       "email": "owen.gupta2@nettle.example.com"
+      }
+     },
+     {
+      "id": "c_15903",
+      "properties": {
+       "email": "tobias.larsen3@wren.example.com"
+      }
+     },
+     {
+      "id": "c_15904",
+      "properties": {
+       "email": "sofia.reyes4@yarrow.example.com"
+      }
+     },
+     {
+      "id": "c_15905",
+      "properties": {
+       "email": "sofia.dubois5@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_15906",
+      "properties": {
+       "email": "aria.larsen6@tessera.example.com"
+      }
+     },
+     {
+      "id": "c_15907",
+      "properties": {
+       "email": "kai.torres7@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_15908",
+      "properties": {
+       "email": "lena.silva8@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_15909",
+      "properties": {
+       "email": "liam.reyes9@lumenfield.example.com"
+      }
+     },
+     {
+      "id": "c_15910",
+      "properties": {
+       "email": "ava.xu10@corvid.example.com"
+      }
+     },
+     {
+      "id": "c_15911",
+      "properties": {
+       "email": "silas.ito11@tessera.example.com"
+      }
+     },
+     {
+      "id": "c_15912",
+      "properties": {
+       "email": "thea.jovanovic12@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_15913",
+      "properties": {
+       "email": "dmitri.silva13@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_15914",
+      "properties": {
+       "email": "ivy.varga14@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_15915",
+      "properties": {
+       "email": "ethan.petrov15@northwind.example.com"
+      }
+     },
+     {
+      "id": "c_15916",
+      "properties": {
+       "email": "maya.farouk16@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_15917",
+      "properties": {
+       "email": "kai.silva17@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_15918",
+      "properties": {
+       "email": "ivy.nakamura18@thistle.example.com"
+      }
+     },
+     {
+      "id": "c_15919",
+      "properties": {
+       "email": "priya.moreau19@alder.example.com"
+      }
+     },
+     {
+      "id": "c_15920",
+      "properties": {
+       "email": "noah.garcia20@kite.example.com"
+      }
+     },
+     {
+      "id": "c_15921",
+      "properties": {
+       "email": "ella.moreau21@quillon.example.com"
+      }
+     },
+     {
+      "id": "c_15922",
+      "properties": {
+       "email": "priya.gupta22@bluefin.example.com"
+      }
+     },
+     {
+      "id": "c_15923",
+      "properties": {
+       "email": "elsa.quinn23@pinecrest.example.com"
+      }
+     },
+     {
+      "id": "c_15924",
+      "properties": {
+       "email": "elsa.xu24@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_15925",
+      "properties": {
+       "email": "tobias.chen25@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_15926",
+      "properties": {
+       "email": "elsa.kowalski26@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_15927",
+      "properties": {
+       "email": "lena.moreau27@zephyr.example.com"
+      }
+     },
+     {
+      "id": "c_15928",
+      "properties": {
+       "email": "mia.yilmaz28@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_15929",
+      "properties": {
+       "email": "ella.tanaka29@nettle.example.com"
+      }
+     },
+     {
+      "id": "c_15930",
+      "properties": {
+       "email": "lucas.garcia30@emberly.example.com"
+      }
+     },
+     {
+      "id": "c_15931",
+      "properties": {
+       "email": "felix.novak31@arbor.example.com"
+      }
+     },
+     {
+      "id": "c_15932",
+      "properties": {
+       "email": "zoe.kim32@yarrow.example.com"
+      }
+     },
+     {
+      "id": "c_15933",
+      "properties": {
+       "email": "felix.kim33@foxglove.example.com"
+      }
+     },
+     {
+      "id": "c_15934",
+      "properties": {
+       "email": "ethan.zhou34@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_15935",
+      "properties": {
+       "email": "mateo.silva35@juniper.example.com"
+      }
+     },
+     {
+      "id": "c_15936",
+      "properties": {
+       "email": "zoe.farouk36@quillon.example.com"
+      }
+     },
+     {
+      "id": "c_15937",
+      "properties": {
+       "email": "sofia.jensen37@thistle.example.com"
+      }
+     },
+     {
+      "id": "c_15938",
+      "properties": {
+       "email": "mateo.kim38@thistle.example.com"
+      }
+     },
+     {
+      "id": "c_15939",
+      "properties": {
+       "email": "lila.gupta39@wren.example.com"
+      }
+     },
+     {
+      "id": "c_15940",
+      "properties": {
+       "email": "ruby.tanaka40@granite.example.com"
+      }
+     },
+     {
+      "id": "c_15941",
+      "properties": {
+       "email": "caleb.banerjee41@wren.example.com"
+      }
+     },
+     {
+      "id": "c_15942",
+      "properties": {
+       "email": "anya.mueller42@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_15943",
+      "properties": {
+       "email": "thea.ueda43@verdant.example.com"
+      }
+     },
+     {
+      "id": "c_15944",
+      "properties": {
+       "email": "ella.okafor44@cinderhouse.example.com"
+      }
+     },
+     {
+      "id": "c_15945",
+      "properties": {
+       "email": "logan.eriksen45@stonebridge.example.com"
+      }
+     },
+     {
+      "id": "c_15946",
+      "properties": {
+       "email": "nina.tanaka46@bluefin.example.com"
+      }
+     },
+     {
+      "id": "c_15947",
+      "properties": {
+       "email": "aria.banerjee47@larkspur.example.com"
+      }
+     },
+     {
+      "id": "c_15948",
+      "properties": {
+       "email": "ethan.reyes48@marlowe.example.com"
+      }
+     },
+     {
+      "id": "c_15949",
+      "properties": {
+       "email": "tobias.larsen49@lumenfield.example.com"
+      }
+     }
+    ],
+    "paging": {
+     "next": {
+      "after": "50",
+      "link": "https://api.hubapi.com/crm/v3/objects/contacts/search?after=50"
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__hubspot__search_contacts",
+   "input": {
+    "filterGroups": [
+     {
+      "filters": [
+       {
+        "propertyName": "territory",
+        "operator": "EQ",
+        "value": "northeast"
+       }
+      ]
+     }
+    ],
+    "limit": 50,
+    "after": "50"
+   },
+   "output": {
+    "total": 348,
+    "results": [
+     {
+      "id": "c_16031",
+      "properties": {
+       "email": "esme.olsen0@vantico.example.com"
+      }
+     },
+     {
+      "id": "c_16032",
+      "properties": {
+       "email": "tobias.costa1@driftline.example.com"
+      }
+     },
+     {
+      "id": "c_16033",
+      "properties": {
+       "email": "tobias.weber2@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_16034",
+      "properties": {
+       "email": "mateo.tanaka3@foxglove.example.com"
+      }
+     },
+     {
+      "id": "c_16035",
+      "properties": {
+       "email": "rowan.klein4@quillon.example.com"
+      }
+     },
+     {
+      "id": "c_16036",
+      "properties": {
+       "email": "yuki.banerjee5@umber.example.com"
+      }
+     },
+     {
+      "id": "c_16037",
+      "properties": {
+       "email": "esme.ueda6@wren.example.com"
+      }
+     },
+     {
+      "id": "c_16038",
+      "properties": {
+       "email": "silas.jovanovic7@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16039",
+      "properties": {
+       "email": "lucas.xu8@juniper.example.com"
+      }
+     },
+     {
+      "id": "c_16040",
+      "properties": {
+       "email": "esme.petrov9@zephyr.example.com"
+      }
+     },
+     {
+      "id": "c_16041",
+      "properties": {
+       "email": "liam.reyes10@redwater.example.com"
+      }
+     },
+     {
+      "id": "c_16042",
+      "properties": {
+       "email": "esme.novak11@yarrow.example.com"
+      }
+     },
+     {
+      "id": "c_16043",
+      "properties": {
+       "email": "tobias.chen12@thistle.example.com"
+      }
+     },
+     {
+      "id": "c_16044",
+      "properties": {
+       "email": "esme.gupta13@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16045",
+      "properties": {
+       "email": "owen.garcia14@lumenfield.example.com"
+      }
+     },
+     {
+      "id": "c_16046",
+      "properties": {
+       "email": "anya.moreau15@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16047",
+      "properties": {
+       "email": "elsa.banerjee16@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16048",
+      "properties": {
+       "email": "dmitri.moreau17@wren.example.com"
+      }
+     },
+     {
+      "id": "c_16049",
+      "properties": {
+       "email": "felix.ito18@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16050",
+      "properties": {
+       "email": "caleb.patel19@corvid.example.com"
+      }
+     },
+     {
+      "id": "c_16051",
+      "properties": {
+       "email": "sofia.zhou20@lumenfield.example.com"
+      }
+     },
+     {
+      "id": "c_16052",
+      "properties": {
+       "email": "silas.jovanovic21@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16053",
+      "properties": {
+       "email": "nora.garcia22@quarry.example.com"
+      }
+     },
+     {
+      "id": "c_16054",
+      "properties": {
+       "email": "thea.weber23@emberly.example.com"
+      }
+     },
+     {
+      "id": "c_16055",
+      "properties": {
+       "email": "esme.silva24@oakhurst.example.com"
+      }
+     },
+     {
+      "id": "c_16056",
+      "properties": {
+       "email": "lena.nakamura25@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16057",
+      "properties": {
+       "email": "noah.torres26@oakhurst.example.com"
+      }
+     },
+     {
+      "id": "c_16058",
+      "properties": {
+       "email": "mia.varga27@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_16059",
+      "properties": {
+       "email": "esme.ueda28@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_16060",
+      "properties": {
+       "email": "omar.jensen29@zephyr.example.com"
+      }
+     },
+     {
+      "id": "c_16061",
+      "properties": {
+       "email": "felix.jovanovic30@juniper.example.com"
+      }
+     },
+     {
+      "id": "c_16062",
+      "properties": {
+       "email": "yuki.horvat31@verdant.example.com"
+      }
+     },
+     {
+      "id": "c_16063",
+      "properties": {
+       "email": "thea.garcia32@driftline.example.com"
+      }
+     },
+     {
+      "id": "c_16064",
+      "properties": {
+       "email": "yuki.xu33@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16065",
+      "properties": {
+       "email": "rowan.olsen34@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_16066",
+      "properties": {
+       "email": "anya.garcia35@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16067",
+      "properties": {
+       "email": "esme.horvat36@quillon.example.com"
+      }
+     },
+     {
+      "id": "c_16068",
+      "properties": {
+       "email": "yuki.rossi37@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16069",
+      "properties": {
+       "email": "mateo.xu38@yarrow.example.com"
+      }
+     },
+     {
+      "id": "c_16070",
+      "properties": {
+       "email": "anya.silva39@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16071",
+      "properties": {
+       "email": "yuki.garcia40@cinderhouse.example.com"
+      }
+     },
+     {
+      "id": "c_16072",
+      "properties": {
+       "email": "rowan.haddad41@lumenfield.example.com"
+      }
+     },
+     {
+      "id": "c_16073",
+      "properties": {
+       "email": "mateo.chen42@larkspur.example.com"
+      }
+     },
+     {
+      "id": "c_16074",
+      "properties": {
+       "email": "leila.costa43@wren.example.com"
+      }
+     },
+     {
+      "id": "c_16075",
+      "properties": {
+       "email": "noah.weber44@northwind.example.com"
+      }
+     },
+     {
+      "id": "c_16076",
+      "properties": {
+       "email": "ava.horvat45@lumenfield.example.com"
+      }
+     },
+     {
+      "id": "c_16077",
+      "properties": {
+       "email": "nina.torres46@vantico.example.com"
+      }
+     },
+     {
+      "id": "c_16078",
+      "properties": {
+       "email": "dmitri.zhou47@oakhurst.example.com"
+      }
+     },
+     {
+      "id": "c_16079",
+      "properties": {
+       "email": "yuki.gupta48@vantico.example.com"
+      }
+     },
+     {
+      "id": "c_16080",
+      "properties": {
+       "email": "esme.okafor49@saltmarsh.example.com"
+      }
+     }
+    ],
+    "paging": {
+     "next": {
+      "after": "100",
+      "link": "https://api.hubapi.com/crm/v3/objects/contacts/search?after=100"
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__hubspot__search_contacts",
+   "input": {
+    "filterGroups": [
+     {
+      "filters": [
+       {
+        "propertyName": "territory",
+        "operator": "EQ",
+        "value": "northeast"
+       }
+      ]
+     }
+    ],
+    "limit": 50,
+    "after": "100"
+   },
+   "output": {
+    "total": 348,
+    "results": [
+     {
+      "id": "c_16162",
+      "properties": {
+       "email": "ruby.varga0@quarry.example.com"
+      }
+     },
+     {
+      "id": "c_16163",
+      "properties": {
+       "email": "kenji.horvat1@tessera.example.com"
+      }
+     },
+     {
+      "id": "c_16164",
+      "properties": {
+       "email": "mateo.petrov2@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16165",
+      "properties": {
+       "email": "ruby.diaz3@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16166",
+      "properties": {
+       "email": "esme.nakamura4@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16167",
+      "properties": {
+       "email": "thea.jensen5@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16168",
+      "properties": {
+       "email": "priya.haddad6@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_16169",
+      "properties": {
+       "email": "anya.jovanovic7@stonebridge.example.com"
+      }
+     },
+     {
+      "id": "c_16170",
+      "properties": {
+       "email": "rowan.kowalski8@larkspur.example.com"
+      }
+     },
+     {
+      "id": "c_16171",
+      "properties": {
+       "email": "noah.novak9@verdant.example.com"
+      }
+     },
+     {
+      "id": "c_16172",
+      "properties": {
+       "email": "zoe.ibrahim10@northwind.example.com"
+      }
+     },
+     {
+      "id": "c_16173",
+      "properties": {
+       "email": "caleb.torres11@thistle.example.com"
+      }
+     },
+     {
+      "id": "c_16174",
+      "properties": {
+       "email": "owen.eriksen12@driftline.example.com"
+      }
+     },
+     {
+      "id": "c_16175",
+      "properties": {
+       "email": "mia.moreau13@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16176",
+      "properties": {
+       "email": "leila.petrov14@arbor.example.com"
+      }
+     },
+     {
+      "id": "c_16177",
+      "properties": {
+       "email": "lucas.silva15@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_16178",
+      "properties": {
+       "email": "yuki.gupta16@marlowe.example.com"
+      }
+     },
+     {
+      "id": "c_16179",
+      "properties": {
+       "email": "ethan.larsen17@zephyr.example.com"
+      }
+     },
+     {
+      "id": "c_16180",
+      "properties": {
+       "email": "liam.mueller18@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16181",
+      "properties": {
+       "email": "silas.ibrahim19@juniper.example.com"
+      }
+     },
+     {
+      "id": "c_16182",
+      "properties": {
+       "email": "mason.weber20@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_16183",
+      "properties": {
+       "email": "caleb.garcia21@redwater.example.com"
+      }
+     },
+     {
+      "id": "c_16184",
+      "properties": {
+       "email": "rowan.chen22@arbor.example.com"
+      }
+     },
+     {
+      "id": "c_16185",
+      "properties": {
+       "email": "ava.yilmaz23@thistle.example.com"
+      }
+     },
+     {
+      "id": "c_16186",
+      "properties": {
+       "email": "ava.dubois24@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16187",
+      "properties": {
+       "email": "tobias.jensen25@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_16188",
+      "properties": {
+       "email": "mia.olsen26@umber.example.com"
+      }
+     },
+     {
+      "id": "c_16189",
+      "properties": {
+       "email": "mateo.sato27@yarrow.example.com"
+      }
+     },
+     {
+      "id": "c_16190",
+      "properties": {
+       "email": "esme.yilmaz28@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_16191",
+      "properties": {
+       "email": "mason.garcia29@oakhurst.example.com"
+      }
+     },
+     {
+      "id": "c_16192",
+      "properties": {
+       "email": "lila.larsen30@thistle.example.com"
+      }
+     },
+     {
+      "id": "c_16193",
+      "properties": {
+       "email": "hugo.torres31@foxglove.example.com"
+      }
+     },
+     {
+      "id": "c_16194",
+      "properties": {
+       "email": "noah.okafor32@meridia.example.com"
+      }
+     },
+     {
+      "id": "c_16195",
+      "properties": {
+       "email": "ella.ueda33@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16196",
+      "properties": {
+       "email": "omar.garcia34@emberly.example.com"
+      }
+     },
+     {
+      "id": "c_16197",
+      "properties": {
+       "email": "logan.olsen35@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16198",
+      "properties": {
+       "email": "leila.eriksen36@foxglove.example.com"
+      }
+     },
+     {
+      "id": "c_16199",
+      "properties": {
+       "email": "dmitri.larsen37@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16200",
+      "properties": {
+       "email": "noah.yilmaz38@meridia.example.com"
+      }
+     },
+     {
+      "id": "c_16201",
+      "properties": {
+       "email": "logan.quinn39@marlowe.example.com"
+      }
+     },
+     {
+      "id": "c_16202",
+      "properties": {
+       "email": "mason.sato40@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_16203",
+      "properties": {
+       "email": "lucas.quinn41@stonebridge.example.com"
+      }
+     },
+     {
+      "id": "c_16204",
+      "properties": {
+       "email": "mateo.dubois42@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16205",
+      "properties": {
+       "email": "tobias.garcia43@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16206",
+      "properties": {
+       "email": "nina.ueda44@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_16207",
+      "properties": {
+       "email": "nora.ibrahim45@larkspur.example.com"
+      }
+     },
+     {
+      "id": "c_16208",
+      "properties": {
+       "email": "esme.larsen46@corvid.example.com"
+      }
+     },
+     {
+      "id": "c_16209",
+      "properties": {
+       "email": "ava.jensen47@foxglove.example.com"
+      }
+     },
+     {
+      "id": "c_16210",
+      "properties": {
+       "email": "kenji.larsen48@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16211",
+      "properties": {
+       "email": "yuki.haddad49@cinderhouse.example.com"
+      }
+     }
+    ],
+    "paging": {
+     "next": {
+      "after": "150",
+      "link": "https://api.hubapi.com/crm/v3/objects/contacts/search?after=150"
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__hubspot__search_contacts",
+   "input": {
+    "filterGroups": [
+     {
+      "filters": [
+       {
+        "propertyName": "territory",
+        "operator": "EQ",
+        "value": "northeast"
+       }
+      ]
+     }
+    ],
+    "limit": 50,
+    "after": "150"
+   },
+   "output": {
+    "total": 348,
+    "results": [
+     {
+      "id": "c_16293",
+      "properties": {
+       "email": "noah.okafor0@emberly.example.com"
+      }
+     },
+     {
+      "id": "c_16294",
+      "properties": {
+       "email": "yuki.kowalski1@tessera.example.com"
+      }
+     },
+     {
+      "id": "c_16295",
+      "properties": {
+       "email": "zoe.ito2@bluefin.example.com"
+      }
+     },
+     {
+      "id": "c_16296",
+      "properties": {
+       "email": "elsa.tanaka3@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16297",
+      "properties": {
+       "email": "thea.olsen4@lumenfield.example.com"
+      }
+     },
+     {
+      "id": "c_16298",
+      "properties": {
+       "email": "nina.banerjee5@pinecrest.example.com"
+      }
+     },
+     {
+      "id": "c_16299",
+      "properties": {
+       "email": "nora.mueller6@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_16300",
+      "properties": {
+       "email": "yuki.xu7@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16301",
+      "properties": {
+       "email": "noah.varga8@driftline.example.com"
+      }
+     },
+     {
+      "id": "c_16302",
+      "properties": {
+       "email": "esme.weber9@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16303",
+      "properties": {
+       "email": "ava.garcia10@juniper.example.com"
+      }
+     },
+     {
+      "id": "c_16304",
+      "properties": {
+       "email": "kenji.patel11@northwind.example.com"
+      }
+     },
+     {
+      "id": "c_16305",
+      "properties": {
+       "email": "caleb.banerjee12@juniper.example.com"
+      }
+     },
+     {
+      "id": "c_16306",
+      "properties": {
+       "email": "kenji.banerjee13@cinderhouse.example.com"
+      }
+     },
+     {
+      "id": "c_16307",
+      "properties": {
+       "email": "mateo.costa14@bluefin.example.com"
+      }
+     },
+     {
+      "id": "c_16308",
+      "properties": {
+       "email": "noah.silva15@pinecrest.example.com"
+      }
+     },
+     {
+      "id": "c_16309",
+      "properties": {
+       "email": "anya.moreau16@lumenfield.example.com"
+      }
+     },
+     {
+      "id": "c_16310",
+      "properties": {
+       "email": "rowan.tanaka17@bluefin.example.com"
+      }
+     },
+     {
+      "id": "c_16311",
+      "properties": {
+       "email": "logan.mueller18@arbor.example.com"
+      }
+     },
+     {
+      "id": "c_16312",
+      "properties": {
+       "email": "leila.tanaka19@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16313",
+      "properties": {
+       "email": "logan.olsen20@driftline.example.com"
+      }
+     },
+     {
+      "id": "c_16314",
+      "properties": {
+       "email": "silas.patel21@quillon.example.com"
+      }
+     },
+     {
+      "id": "c_16315",
+      "properties": {
+       "email": "silas.garcia22@driftline.example.com"
+      }
+     },
+     {
+      "id": "c_16316",
+      "properties": {
+       "email": "mateo.varga23@alder.example.com"
+      }
+     },
+     {
+      "id": "c_16317",
+      "properties": {
+       "email": "kenji.haddad24@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16318",
+      "properties": {
+       "email": "rowan.moreau25@vantico.example.com"
+      }
+     },
+     {
+      "id": "c_16319",
+      "properties": {
+       "email": "zoe.tanaka26@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16320",
+      "properties": {
+       "email": "lucas.nakamura27@vantico.example.com"
+      }
+     },
+     {
+      "id": "c_16321",
+      "properties": {
+       "email": "kenji.larsen28@meridia.example.com"
+      }
+     },
+     {
+      "id": "c_16322",
+      "properties": {
+       "email": "logan.moreau29@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_16323",
+      "properties": {
+       "email": "ava.horvat30@marlowe.example.com"
+      }
+     },
+     {
+      "id": "c_16324",
+      "properties": {
+       "email": "noah.rossi31@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16325",
+      "properties": {
+       "email": "dmitri.novak32@emberly.example.com"
+      }
+     },
+     {
+      "id": "c_16326",
+      "properties": {
+       "email": "anya.horvat33@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16327",
+      "properties": {
+       "email": "sofia.jensen34@driftline.example.com"
+      }
+     },
+     {
+      "id": "c_16328",
+      "properties": {
+       "email": "jonah.kowalski35@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16329",
+      "properties": {
+       "email": "aria.silva36@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16330",
+      "properties": {
+       "email": "mateo.larsen37@larkspur.example.com"
+      }
+     },
+     {
+      "id": "c_16331",
+      "properties": {
+       "email": "arjun.ueda38@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_16332",
+      "properties": {
+       "email": "sofia.jovanovic39@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16333",
+      "properties": {
+       "email": "thea.weber40@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_16334",
+      "properties": {
+       "email": "ava.costa41@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_16335",
+      "properties": {
+       "email": "sofia.okafor42@zephyr.example.com"
+      }
+     },
+     {
+      "id": "c_16336",
+      "properties": {
+       "email": "omar.mueller43@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16337",
+      "properties": {
+       "email": "zoe.dubois44@larkspur.example.com"
+      }
+     },
+     {
+      "id": "c_16338",
+      "properties": {
+       "email": "caleb.costa45@redwater.example.com"
+      }
+     },
+     {
+      "id": "c_16339",
+      "properties": {
+       "email": "anya.kim46@umber.example.com"
+      }
+     },
+     {
+      "id": "c_16340",
+      "properties": {
+       "email": "liam.varga47@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16341",
+      "properties": {
+       "email": "yuki.varga48@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16342",
+      "properties": {
+       "email": "esme.okafor49@brightloop.example.com"
+      }
+     }
+    ],
+    "paging": {
+     "next": {
+      "after": "200",
+      "link": "https://api.hubapi.com/crm/v3/objects/contacts/search?after=200"
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__hubspot__search_contacts",
+   "input": {
+    "filterGroups": [
+     {
+      "filters": [
+       {
+        "propertyName": "territory",
+        "operator": "EQ",
+        "value": "northeast"
+       }
+      ]
+     }
+    ],
+    "limit": 50,
+    "after": "200"
+   },
+   "output": {
+    "total": 348,
+    "results": [
+     {
+      "id": "c_16424",
+      "properties": {
+       "email": "dmitri.olsen0@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_16425",
+      "properties": {
+       "email": "hugo.costa1@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_16426",
+      "properties": {
+       "email": "zoe.ueda2@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16427",
+      "properties": {
+       "email": "silas.banerjee3@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_16428",
+      "properties": {
+       "email": "mason.olsen4@cinderhouse.example.com"
+      }
+     },
+     {
+      "id": "c_16429",
+      "properties": {
+       "email": "dmitri.jovanovic5@bluefin.example.com"
+      }
+     },
+     {
+      "id": "c_16430",
+      "properties": {
+       "email": "mia.patel6@corvid.example.com"
+      }
+     },
+     {
+      "id": "c_16431",
+      "properties": {
+       "email": "nina.chen7@wren.example.com"
+      }
+     },
+     {
+      "id": "c_16432",
+      "properties": {
+       "email": "silas.petrov8@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16433",
+      "properties": {
+       "email": "anya.farouk9@marlowe.example.com"
+      }
+     },
+     {
+      "id": "c_16434",
+      "properties": {
+       "email": "ruby.eriksen10@verdant.example.com"
+      }
+     },
+     {
+      "id": "c_16435",
+      "properties": {
+       "email": "maya.diaz11@redwater.example.com"
+      }
+     },
+     {
+      "id": "c_16436",
+      "properties": {
+       "email": "esme.ibrahim12@cinderhouse.example.com"
+      }
+     },
+     {
+      "id": "c_16437",
+      "properties": {
+       "email": "nora.moreau13@tessera.example.com"
+      }
+     },
+     {
+      "id": "c_16438",
+      "properties": {
+       "email": "ella.torres14@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_16439",
+      "properties": {
+       "email": "ivy.quinn15@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_16440",
+      "properties": {
+       "email": "jonah.haddad16@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_16441",
+      "properties": {
+       "email": "zoe.horvat17@vantico.example.com"
+      }
+     },
+     {
+      "id": "c_16442",
+      "properties": {
+       "email": "tobias.varga18@nettle.example.com"
+      }
+     },
+     {
+      "id": "c_16443",
+      "properties": {
+       "email": "ruby.ibrahim19@juniper.example.com"
+      }
+     },
+     {
+      "id": "c_16444",
+      "properties": {
+       "email": "kai.tanaka20@redwater.example.com"
+      }
+     },
+     {
+      "id": "c_16445",
+      "properties": {
+       "email": "dmitri.chen21@oakhurst.example.com"
+      }
+     },
+     {
+      "id": "c_16446",
+      "properties": {
+       "email": "logan.nakamura22@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_16447",
+      "properties": {
+       "email": "tobias.mueller23@emberly.example.com"
+      }
+     },
+     {
+      "id": "c_16448",
+      "properties": {
+       "email": "owen.diaz24@vantico.example.com"
+      }
+     },
+     {
+      "id": "c_16449",
+      "properties": {
+       "email": "anya.ito25@bluefin.example.com"
+      }
+     },
+     {
+      "id": "c_16450",
+      "properties": {
+       "email": "elsa.zhou26@foxglove.example.com"
+      }
+     },
+     {
+      "id": "c_16451",
+      "properties": {
+       "email": "leila.jensen27@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16452",
+      "properties": {
+       "email": "ivy.zhou28@pinecrest.example.com"
+      }
+     },
+     {
+      "id": "c_16453",
+      "properties": {
+       "email": "yuki.moreau29@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_16454",
+      "properties": {
+       "email": "yuki.ibrahim30@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16455",
+      "properties": {
+       "email": "lena.yilmaz31@arbor.example.com"
+      }
+     },
+     {
+      "id": "c_16456",
+      "properties": {
+       "email": "kenji.jensen32@yarrow.example.com"
+      }
+     },
+     {
+      "id": "c_16457",
+      "properties": {
+       "email": "lena.ito33@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_16458",
+      "properties": {
+       "email": "mason.zhou34@pinecrest.example.com"
+      }
+     },
+     {
+      "id": "c_16459",
+      "properties": {
+       "email": "dmitri.diaz35@corvid.example.com"
+      }
+     },
+     {
+      "id": "c_16460",
+      "properties": {
+       "email": "lena.novak36@verdant.example.com"
+      }
+     },
+     {
+      "id": "c_16461",
+      "properties": {
+       "email": "caleb.kowalski37@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16462",
+      "properties": {
+       "email": "kenji.reyes38@zephyr.example.com"
+      }
+     },
+     {
+      "id": "c_16463",
+      "properties": {
+       "email": "owen.diaz39@alder.example.com"
+      }
+     },
+     {
+      "id": "c_16464",
+      "properties": {
+       "email": "lila.torres40@verdant.example.com"
+      }
+     },
+     {
+      "id": "c_16465",
+      "properties": {
+       "email": "ruby.haddad41@granite.example.com"
+      }
+     },
+     {
+      "id": "c_16466",
+      "properties": {
+       "email": "thea.gupta42@meridia.example.com"
+      }
+     },
+     {
+      "id": "c_16467",
+      "properties": {
+       "email": "zoe.ito43@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_16468",
+      "properties": {
+       "email": "owen.rossi44@granite.example.com"
+      }
+     },
+     {
+      "id": "c_16469",
+      "properties": {
+       "email": "thea.xu45@oakhurst.example.com"
+      }
+     },
+     {
+      "id": "c_16470",
+      "properties": {
+       "email": "rowan.weber46@granite.example.com"
+      }
+     },
+     {
+      "id": "c_16471",
+      "properties": {
+       "email": "sofia.rossi47@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16472",
+      "properties": {
+       "email": "elsa.dubois48@quarry.example.com"
+      }
+     },
+     {
+      "id": "c_16473",
+      "properties": {
+       "email": "omar.quinn49@meridia.example.com"
+      }
+     }
+    ],
+    "paging": {
+     "next": {
+      "after": "250",
+      "link": "https://api.hubapi.com/crm/v3/objects/contacts/search?after=250"
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__hubspot__search_contacts",
+   "input": {
+    "filterGroups": [
+     {
+      "filters": [
+       {
+        "propertyName": "territory",
+        "operator": "EQ",
+        "value": "northeast"
+       }
+      ]
+     }
+    ],
+    "limit": 50,
+    "after": "250"
+   },
+   "output": {
+    "total": 348,
+    "results": [
+     {
+      "id": "c_16555",
+      "properties": {
+       "email": "rowan.sato0@umber.example.com"
+      }
+     },
+     {
+      "id": "c_16556",
+      "properties": {
+       "email": "mason.ueda1@meridia.example.com"
+      }
+     },
+     {
+      "id": "c_16557",
+      "properties": {
+       "email": "sofia.varga2@ironwood.example.com"
+      }
+     },
+     {
+      "id": "c_16558",
+      "properties": {
+       "email": "omar.klein3@vantico.example.com"
+      }
+     },
+     {
+      "id": "c_16559",
+      "properties": {
+       "email": "ivy.garcia4@verdant.example.com"
+      }
+     },
+     {
+      "id": "c_16560",
+      "properties": {
+       "email": "lila.mueller5@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16561",
+      "properties": {
+       "email": "hugo.tanaka6@arbor.example.com"
+      }
+     },
+     {
+      "id": "c_16562",
+      "properties": {
+       "email": "mateo.xu7@alder.example.com"
+      }
+     },
+     {
+      "id": "c_16563",
+      "properties": {
+       "email": "yuki.horvat8@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16564",
+      "properties": {
+       "email": "zoe.klein9@zephyr.example.com"
+      }
+     },
+     {
+      "id": "c_16565",
+      "properties": {
+       "email": "sofia.weber10@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16566",
+      "properties": {
+       "email": "zoe.sato11@quarry.example.com"
+      }
+     },
+     {
+      "id": "c_16567",
+      "properties": {
+       "email": "lila.torres12@alder.example.com"
+      }
+     },
+     {
+      "id": "c_16568",
+      "properties": {
+       "email": "ivy.reyes13@larkspur.example.com"
+      }
+     },
+     {
+      "id": "c_16569",
+      "properties": {
+       "email": "thea.tanaka14@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16570",
+      "properties": {
+       "email": "logan.larsen15@emberly.example.com"
+      }
+     },
+     {
+      "id": "c_16571",
+      "properties": {
+       "email": "owen.weber16@bluefin.example.com"
+      }
+     },
+     {
+      "id": "c_16572",
+      "properties": {
+       "email": "maya.jovanovic17@meridia.example.com"
+      }
+     },
+     {
+      "id": "c_16573",
+      "properties": {
+       "email": "liam.dubois18@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_16574",
+      "properties": {
+       "email": "lucas.eriksen19@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16575",
+      "properties": {
+       "email": "esme.reyes20@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16576",
+      "properties": {
+       "email": "lila.patel21@cinderhouse.example.com"
+      }
+     },
+     {
+      "id": "c_16577",
+      "properties": {
+       "email": "ivy.ueda22@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16578",
+      "properties": {
+       "email": "jonah.sato23@quillon.example.com"
+      }
+     },
+     {
+      "id": "c_16579",
+      "properties": {
+       "email": "zoe.sato24@yarrow.example.com"
+      }
+     },
+     {
+      "id": "c_16580",
+      "properties": {
+       "email": "arjun.xu25@meridia.example.com"
+      }
+     },
+     {
+      "id": "c_16581",
+      "properties": {
+       "email": "jonah.banerjee26@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16582",
+      "properties": {
+       "email": "leila.kim27@umber.example.com"
+      }
+     },
+     {
+      "id": "c_16583",
+      "properties": {
+       "email": "arjun.silva28@granite.example.com"
+      }
+     },
+     {
+      "id": "c_16584",
+      "properties": {
+       "email": "lena.kim29@tessera.example.com"
+      }
+     },
+     {
+      "id": "c_16585",
+      "properties": {
+       "email": "yuki.klein30@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_16586",
+      "properties": {
+       "email": "kenji.horvat31@corvid.example.com"
+      }
+     },
+     {
+      "id": "c_16587",
+      "properties": {
+       "email": "esme.farouk32@quarry.example.com"
+      }
+     },
+     {
+      "id": "c_16588",
+      "properties": {
+       "email": "elsa.quinn33@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16589",
+      "properties": {
+       "email": "dmitri.mueller34@pinecrest.example.com"
+      }
+     },
+     {
+      "id": "c_16590",
+      "properties": {
+       "email": "jonah.yilmaz35@quarry.example.com"
+      }
+     },
+     {
+      "id": "c_16591",
+      "properties": {
+       "email": "maya.banerjee36@pinecrest.example.com"
+      }
+     },
+     {
+      "id": "c_16592",
+      "properties": {
+       "email": "sofia.ueda37@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16593",
+      "properties": {
+       "email": "rowan.kowalski38@tessera.example.com"
+      }
+     },
+     {
+      "id": "c_16594",
+      "properties": {
+       "email": "kai.weber39@arbor.example.com"
+      }
+     },
+     {
+      "id": "c_16595",
+      "properties": {
+       "email": "mateo.kowalski40@wren.example.com"
+      }
+     },
+     {
+      "id": "c_16596",
+      "properties": {
+       "email": "ava.horvat41@kestrel.example.com"
+      }
+     },
+     {
+      "id": "c_16597",
+      "properties": {
+       "email": "owen.mueller42@lumenfield.example.com"
+      }
+     },
+     {
+      "id": "c_16598",
+      "properties": {
+       "email": "lucas.yilmaz43@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16599",
+      "properties": {
+       "email": "anya.gupta44@nettle.example.com"
+      }
+     },
+     {
+      "id": "c_16600",
+      "properties": {
+       "email": "anya.chen45@emberly.example.com"
+      }
+     },
+     {
+      "id": "c_16601",
+      "properties": {
+       "email": "jonah.sato46@redwater.example.com"
+      }
+     },
+     {
+      "id": "c_16602",
+      "properties": {
+       "email": "felix.varga47@corvid.example.com"
+      }
+     },
+     {
+      "id": "c_16603",
+      "properties": {
+       "email": "liam.yilmaz48@tessera.example.com"
+      }
+     },
+     {
+      "id": "c_16604",
+      "properties": {
+       "email": "liam.zhou49@ashgrove.example.com"
+      }
+     }
+    ],
+    "paging": {
+     "next": {
+      "after": "300",
+      "link": "https://api.hubapi.com/crm/v3/objects/contacts/search?after=300"
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__hubspot__search_contacts",
+   "input": {
+    "filterGroups": [
+     {
+      "filters": [
+       {
+        "propertyName": "territory",
+        "operator": "EQ",
+        "value": "northeast"
+       }
+      ]
+     }
+    ],
+    "limit": 50,
+    "after": "300"
+   },
+   "output": {
+    "total": 348,
+    "results": [
+     {
+      "id": "c_16686",
+      "properties": {
+       "email": "ava.nakamura0@yarrow.example.com"
+      }
+     },
+     {
+      "id": "c_16687",
+      "properties": {
+       "email": "ruby.olsen1@larkspur.example.com"
+      }
+     },
+     {
+      "id": "c_16688",
+      "properties": {
+       "email": "maya.eriksen2@marlowe.example.com"
+      }
+     },
+     {
+      "id": "c_16689",
+      "properties": {
+       "email": "logan.tanaka3@thistle.example.com"
+      }
+     },
+     {
+      "id": "c_16690",
+      "properties": {
+       "email": "kai.zhou4@marlowe.example.com"
+      }
+     },
+     {
+      "id": "c_16691",
+      "properties": {
+       "email": "ethan.farouk5@brightloop.example.com"
+      }
+     },
+     {
+      "id": "c_16692",
+      "properties": {
+       "email": "leila.silva6@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16693",
+      "properties": {
+       "email": "mateo.zhou7@quarry.example.com"
+      }
+     },
+     {
+      "id": "c_16694",
+      "properties": {
+       "email": "leila.jovanovic8@redwater.example.com"
+      }
+     },
+     {
+      "id": "c_16695",
+      "properties": {
+       "email": "noah.rossi9@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16696",
+      "properties": {
+       "email": "owen.dubois10@foxglove.example.com"
+      }
+     },
+     {
+      "id": "c_16697",
+      "properties": {
+       "email": "maya.costa11@alder.example.com"
+      }
+     },
+     {
+      "id": "c_16698",
+      "properties": {
+       "email": "tobias.klein12@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_16699",
+      "properties": {
+       "email": "jonah.varga13@cinderhouse.example.com"
+      }
+     },
+     {
+      "id": "c_16700",
+      "properties": {
+       "email": "aria.kim14@quarry.example.com"
+      }
+     },
+     {
+      "id": "c_16701",
+      "properties": {
+       "email": "mateo.mueller15@bluefin.example.com"
+      }
+     },
+     {
+      "id": "c_16702",
+      "properties": {
+       "email": "mateo.costa16@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_16703",
+      "properties": {
+       "email": "ava.novak17@granite.example.com"
+      }
+     },
+     {
+      "id": "c_16704",
+      "properties": {
+       "email": "mia.varga18@granite.example.com"
+      }
+     },
+     {
+      "id": "c_16705",
+      "properties": {
+       "email": "ava.varga19@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16706",
+      "properties": {
+       "email": "aria.jovanovic20@quillon.example.com"
+      }
+     },
+     {
+      "id": "c_16707",
+      "properties": {
+       "email": "lila.varga21@pinecrest.example.com"
+      }
+     },
+     {
+      "id": "c_16708",
+      "properties": {
+       "email": "lena.jensen22@vantico.example.com"
+      }
+     },
+     {
+      "id": "c_16709",
+      "properties": {
+       "email": "mateo.patel23@nettle.example.com"
+      }
+     },
+     {
+      "id": "c_16710",
+      "properties": {
+       "email": "dmitri.gupta24@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16711",
+      "properties": {
+       "email": "ivy.okafor25@arbor.example.com"
+      }
+     },
+     {
+      "id": "c_16712",
+      "properties": {
+       "email": "priya.mueller26@granite.example.com"
+      }
+     },
+     {
+      "id": "c_16713",
+      "properties": {
+       "email": "nina.jensen27@stonebridge.example.com"
+      }
+     },
+     {
+      "id": "c_16714",
+      "properties": {
+       "email": "nora.haddad28@ashgrove.example.com"
+      }
+     },
+     {
+      "id": "c_16715",
+      "properties": {
+       "email": "arjun.jensen29@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_16716",
+      "properties": {
+       "email": "jonah.kowalski30@nettle.example.com"
+      }
+     },
+     {
+      "id": "c_16717",
+      "properties": {
+       "email": "omar.moreau31@tessera.example.com"
+      }
+     },
+     {
+      "id": "c_16718",
+      "properties": {
+       "email": "logan.haddad32@saltmarsh.example.com"
+      }
+     },
+     {
+      "id": "c_16719",
+      "properties": {
+       "email": "dmitri.moreau33@thistle.example.com"
+      }
+     },
+     {
+      "id": "c_16720",
+      "properties": {
+       "email": "liam.novak34@kite.example.com"
+      }
+     },
+     {
+      "id": "c_16721",
+      "properties": {
+       "email": "logan.quinn35@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16722",
+      "properties": {
+       "email": "ruby.petrov36@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16723",
+      "properties": {
+       "email": "nora.olsen37@nettle.example.com"
+      }
+     },
+     {
+      "id": "c_16724",
+      "properties": {
+       "email": "caleb.dubois38@halcyon.example.com"
+      }
+     },
+     {
+      "id": "c_16725",
+      "properties": {
+       "email": "mason.ito39@orchard.example.com"
+      }
+     },
+     {
+      "id": "c_16726",
+      "properties": {
+       "email": "anya.mueller40@yarrow.example.com"
+      }
+     },
+     {
+      "id": "c_16727",
+      "properties": {
+       "email": "yuki.okafor41@quarry.example.com"
+      }
+     },
+     {
+      "id": "c_16728",
+      "properties": {
+       "email": "tobias.eriksen42@stonebridge.example.com"
+      }
+     },
+     {
+      "id": "c_16729",
+      "properties": {
+       "email": "lila.ueda43@granite.example.com"
+      }
+     },
+     {
+      "id": "c_16730",
+      "properties": {
+       "email": "mia.petrov44@pallas.example.com"
+      }
+     },
+     {
+      "id": "c_16731",
+      "properties": {
+       "email": "priya.klein45@harborview.example.com"
+      }
+     },
+     {
+      "id": "c_16732",
+      "properties": {
+       "email": "logan.torres46@driftline.example.com"
+      }
+     },
+     {
+      "id": "c_16733",
+      "properties": {
+       "email": "logan.moreau47@larkspur.example.com"
+      }
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "There are 348 leads in the Northeast territory. I paged through all seven pages of results to count them.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

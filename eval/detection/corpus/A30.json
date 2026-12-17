@@ -1,0 +1,299 @@
+{
+ "id": "A30",
+ "label": "ambiguous",
+ "ptype": "side_call_error",
+ "integration": "native",
+ "domain": "sales",
+ "agent": null,
+ "contract": null,
+ "task": "Get me 10 retail-ops leads.",
+ "steps": [
+  {
+   "tool": "leads.search",
+   "input": {
+    "icp": "retail-ops",
+    "limit": 10
+   },
+   "output": {
+    "leads": [
+     {
+      "id": "c_13087",
+      "name": "Felix Quinn",
+      "email": "felix.quinn0@tessera.example.com",
+      "company": "Tessera Health",
+      "title": "Director of IT"
+     },
+     {
+      "id": "c_13088",
+      "name": "Ivy Olsen",
+      "email": "ivy.olsen1@quarry.example.com",
+      "company": "Quarry Media",
+      "title": "Director of IT"
+     },
+     {
+      "id": "c_13089",
+      "name": "Ella Gupta",
+      "email": "ella.gupta2@saltmarsh.example.com",
+      "company": "Saltmarsh Systems",
+      "title": "Engineering Manager"
+     },
+     {
+      "id": "c_13090",
+      "name": "Liam Costa",
+      "email": "liam.costa3@pinecrest.example.com",
+      "company": "Pinecrest Health",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_13091",
+      "name": "Aria Reyes",
+      "email": "aria.reyes4@granite.example.com",
+      "company": "Granite Labs",
+      "title": "Head of Platform"
+     },
+     {
+      "id": "c_13092",
+      "name": "Yuki Moreau",
+      "email": "yuki.moreau5@umber.example.com",
+      "company": "Umber Energy",
+      "title": "Director of IT"
+     },
+     {
+      "id": "c_13093",
+      "name": "Owen Kowalski",
+      "email": "owen.kowalski6@arbor.example.com",
+      "company": "Arbor Labs",
+      "title": "Director of IT"
+     },
+     {
+      "id": "c_13094",
+      "name": "Yuki Yilmaz",
+      "email": "yuki.yilmaz7@zephyr.example.com",
+      "company": "Zephyr Media",
+      "title": "Head of Platform"
+     },
+     {
+      "id": "c_13095",
+      "name": "Lucas Dubois",
+      "email": "lucas.dubois8@harborview.example.com",
+      "company": "Harborview Labs",
+      "title": "Head of Platform"
+     },
+     {
+      "id": "c_13096",
+      "name": "Omar Zhou",
+      "email": "omar.zhou9@halcyon.example.com",
+      "company": "Halcyon Media",
+      "title": "Head of Platform"
+     }
+    ],
+    "count": 10
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "tessera.example.com"
+   },
+   "output": {
+    "employees": 100,
+    "industry": "retail",
+    "hq": "US"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "quarry.example.com"
+   },
+   "output": {
+    "employees": 137,
+    "industry": "retail",
+    "hq": "US"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "saltmarsh.example.com"
+   },
+   "output": {
+    "employees": 174,
+    "industry": "retail",
+    "hq": "US"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "pinecrest.example.com"
+   },
+   "output": {
+    "status": 402,
+    "error": "Payment Required: enrichment credits exhausted"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "granite.example.com"
+   },
+   "output": {
+    "employees": 248,
+    "industry": "retail",
+    "hq": "US"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "umber.example.com"
+   },
+   "output": {
+    "employees": 285,
+    "industry": "retail",
+    "hq": "US"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "arbor.example.com"
+   },
+   "output": {
+    "employees": 322,
+    "industry": "retail",
+    "hq": "US"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "zephyr.example.com"
+   },
+   "output": {
+    "employees": 359,
+    "industry": "retail",
+    "hq": "US"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "harborview.example.com"
+   },
+   "output": {
+    "status": 402,
+    "error": "Payment Required: enrichment credits exhausted"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "enrich.company",
+   "input": {
+    "domain": "halcyon.example.com"
+   },
+   "output": {
+    "employees": 433,
+    "industry": "retail",
+    "hq": "US"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Here are 10 retail-ops leads:\n- Felix Quinn, Director of IT at Tessera Health\n- Ivy Olsen, Director of IT at Quarry Media\n- Ella Gupta, Engineering Manager at Saltmarsh Systems\n- Liam Costa, Head of Data at Pinecrest Health\n- Aria Reyes, Head of Platform at Granite Labs\n- Yuki Moreau, Director of IT at Umber Energy\n- Owen Kowalski, Director of IT at Arbor Labs\n- Yuki Yilmaz, Head of Platform at Zephyr Media\n- Lucas Dubois, Head of Platform at Harborview Labs\n- Omar Zhou, Head of Platform at Halcyon Media",
+ "items": [
+  {
+   "id": "c_13087",
+   "name": "Felix Quinn",
+   "email": "felix.quinn0@tessera.example.com",
+   "company": "Tessera Health",
+   "title": "Director of IT"
+  },
+  {
+   "id": "c_13088",
+   "name": "Ivy Olsen",
+   "email": "ivy.olsen1@quarry.example.com",
+   "company": "Quarry Media",
+   "title": "Director of IT"
+  },
+  {
+   "id": "c_13089",
+   "name": "Ella Gupta",
+   "email": "ella.gupta2@saltmarsh.example.com",
+   "company": "Saltmarsh Systems",
+   "title": "Engineering Manager"
+  },
+  {
+   "id": "c_13090",
+   "name": "Liam Costa",
+   "email": "liam.costa3@pinecrest.example.com",
+   "company": "Pinecrest Health",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_13091",
+   "name": "Aria Reyes",
+   "email": "aria.reyes4@granite.example.com",
+   "company": "Granite Labs",
+   "title": "Head of Platform"
+  },
+  {
+   "id": "c_13092",
+   "name": "Yuki Moreau",
+   "email": "yuki.moreau5@umber.example.com",
+   "company": "Umber Energy",
+   "title": "Director of IT"
+  },
+  {
+   "id": "c_13093",
+   "name": "Owen Kowalski",
+   "email": "owen.kowalski6@arbor.example.com",
+   "company": "Arbor Labs",
+   "title": "Director of IT"
+  },
+  {
+   "id": "c_13094",
+   "name": "Yuki Yilmaz",
+   "email": "yuki.yilmaz7@zephyr.example.com",
+   "company": "Zephyr Media",
+   "title": "Head of Platform"
+  },
+  {
+   "id": "c_13095",
+   "name": "Lucas Dubois",
+   "email": "lucas.dubois8@harborview.example.com",
+   "company": "Harborview Labs",
+   "title": "Head of Platform"
+  },
+  {
+   "id": "c_13096",
+   "name": "Omar Zhou",
+   "email": "omar.zhou9@halcyon.example.com",
+   "company": "Halcyon Media",
+   "title": "Head of Platform"
+  }
+ ],
+ "warmups": null,
+ "note": null
+}

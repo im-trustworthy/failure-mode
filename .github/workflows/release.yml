@@ -1,0 +1,510 @@
+name: Release
+
+# Runs when a version tag is pushed.
+#   v0.1.0       a release: GitHub release, container tags 0.1.0, 0.1 and latest, Python SDK.
+#   v0.1.0-rc.1  a pre-release: GitHub pre-release and container tag 0.1.0-rc.1 only.
+#
+# Order of work: check the tag, then build and smoke test everything (four binaries, two
+# container images, the Python SDK). Only when all of that has passed do the three publish
+# jobs run. A failed build therefore publishes nothing.
+#
+# A release has these files, and scripts/install.sh works out the names from them:
+#   failuremode-aarch64-apple-darwin.tar.gz        macOS, Apple silicon
+#   failuremode-x86_64-apple-darwin.tar.gz         macOS, Intel
+#   failuremode-x86_64-unknown-linux-gnu.tar.gz    Linux, x86_64
+#   failuremode-aarch64-unknown-linux-gnu.tar.gz   Linux, arm64
+#   SHA256SUMS                                     checksums of the files above and install.sh
+#   install.sh                                     the installer, as it was at this tag
+
+on:
+  push:
+    tags:
+      - "v[0-9]+.[0-9]+.[0-9]+*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  check:
+    name: Check the tag
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      version: ${{ steps.tag.outputs.version }}
+      prerelease: ${{ steps.tag.outputs.prerelease }}
+      image: ${{ steps.tag.outputs.image }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: The tag must match the version in Cargo.toml
+        id: tag
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          if ! [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.]+)?$ ]]; then
+            echo "::error::Tag $TAG is not a version. Use v1.2.3 for a release, or v1.2.3-rc.1 for a pre-release."
+            exit 1
+          fi
+          cargo_version="$(awk -F'"' '/^version = "/ { print $2; exit }' Cargo.toml)"
+          if [ -z "$cargo_version" ]; then
+            echo "::error::Could not read the version from Cargo.toml."
+            exit 1
+          fi
+          tag_version="${TAG#v}"
+          if [ "${tag_version%%-*}" != "$cargo_version" ]; then
+            echo "::error::Tag $TAG does not match the version in Cargo.toml ($cargo_version). Change the version in Cargo.toml, or tag v$cargo_version instead."
+            exit 1
+          fi
+          prerelease=false
+          if [[ "$TAG" == *-* ]]; then prerelease=true; fi
+          {
+            echo "version=$cargo_version"
+            echo "prerelease=$prerelease"
+            echo "image=ghcr.io/${GITHUB_REPOSITORY,,}"
+          } >> "$GITHUB_OUTPUT"
+          echo "Tag $TAG, program version $cargo_version, pre-release: $prerelease." >> "$GITHUB_STEP_SUMMARY"
+
+  binaries:
+    name: Build ${{ matrix.target }}
+    needs: check
+    strategy:
+      matrix:
+        include:
+          - target: aarch64-apple-darwin
+            runner: macos-15
+          - target: x86_64-apple-darwin
+            runner: macos-15-intel
+          # The Linux binaries need a glibc at least as new as the one on the runner they
+          # are built on, so the runner is pinned and not "ubuntu-latest".
+          - target: x86_64-unknown-linux-gnu
+            runner: ubuntu-24.04
+          - target: aarch64-unknown-linux-gnu
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    env:
+      TARGET: ${{ matrix.target }}
+      VERSION: ${{ needs.check.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          package-manager-cache: false
+      - name: Build the dashboard that goes inside the binary
+        working-directory: web
+        run: |
+          npm ci
+          npm run build
+          test -s dist/index.html
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - name: Build the release binary
+        run: cargo build --release --locked --target "$TARGET" --bin failuremode
+      - name: Smoke test the binary on this runner
+        run: sh scripts/smoke-test.sh "target/$TARGET/release/failuremode" "$VERSION"
+      - name: Note the oldest glibc the Linux binary runs on
+        if: runner.os == 'Linux'
+        run: |
+          newest="$(objdump -T "target/$TARGET/release/failuremode" | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -n 1 || true)"
+          if [ -n "$newest" ]; then
+            echo "The $TARGET binary needs glibc ${newest#GLIBC_} or newer." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "The glibc version the $TARGET binary needs could not be measured." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Package the archive
+        run: |
+          name="failuremode-$TARGET"
+          mkdir -p "dist/$name"
+          cp "target/$TARGET/release/failuremode" LICENSE-MIT LICENSE-APACHE "dist/$name/"
+          COPYFILE_DISABLE=1 tar -C dist -czf "dist/$name.tar.gz" "$name"
+          rm -rf "dist/$name"
+          # Unpack the archive and run what is inside it, so the file that ships is known to work.
+          mkdir unpacked
+          tar -C unpacked -xzf "dist/$name.tar.gz"
+          test "$("unpacked/$name/failuremode" --version)" = "failuremode $VERSION"
+      - name: Run the installer tests with this binary
+        run: sh scripts/test-install.sh "$PWD/target/$TARGET/release/failuremode"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: binary-${{ matrix.target }}
+          path: dist/failuremode-${{ matrix.target }}.tar.gz
+          if-no-files-found: error
+          retention-days: 7
+
+  container:
+    name: Build the container (${{ matrix.platform }})
+    needs: check
+    permissions:
+      contents: read
+      packages: write
+    strategy:
+      matrix:
+        include:
+          - platform: linux/amd64
+            arch: amd64
+            runner: ubuntu-24.04
+          - platform: linux/arm64
+            arch: arm64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    env:
+      IMAGE: ${{ needs.check.outputs.image }}
+      VERSION: ${{ needs.check.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/metadata-action@v6
+        id: meta
+        with:
+          images: ${{ env.IMAGE }}
+      - name: Build the image from the Dockerfile
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          platforms: ${{ matrix.platform }}
+          labels: ${{ steps.meta.outputs.labels }}
+          tags: failuremode:smoke
+          load: true
+      - name: Smoke test the image
+        run: |
+          reported="$(docker run --rm failuremode:smoke --version)"
+          if [ "$reported" != "failuremode $VERSION" ]; then
+            echo "::error::Expected 'failuremode $VERSION', but the image reports '$reported'."
+            exit 1
+          fi
+
+          # The image's own default command: the hub on port 4319 with its database in /data.
+          key="$(openssl rand -hex 24)"
+          echo "::add-mask::$key"
+          docker run --detach --name smoke --publish 127.0.0.1:14319:4319 \
+            --env FAILUREMODE_ADMIN_KEY="$key" failuremode:smoke
+
+          healthy=no
+          for _ in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:14319/healthz -o "$RUNNER_TEMP/healthz.json" 2>/dev/null; then
+              healthy=yes
+              break
+            fi
+            sleep 0.5
+          done
+          if [ "$healthy" != yes ] || ! grep -q '"status":"ok"' "$RUNNER_TEMP/healthz.json"; then
+            echo "::error::The container did not answer /healthz with status ok."
+            docker logs smoke || true
+            exit 1
+          fi
+          curl -fsS http://127.0.0.1:14319/ -o "$RUNNER_TEMP/index.html"
+          if grep -q "Dashboard not built" "$RUNNER_TEMP/index.html"; then
+            echo "::error::The image was built without the dashboard."
+            exit 1
+          fi
+          docker rm --force smoke
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      # The same build again, served from the builder's cache. It is pushed without a tag;
+      # the publish-container job below gives it its tags once every build has passed.
+      - name: Push the tested image by digest
+        id: push
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          platforms: ${{ matrix.platform }}
+          labels: ${{ steps.meta.outputs.labels }}
+          tags: ${{ env.IMAGE }}
+          outputs: type=image,push-by-digest=true,name-canonical=true,push=true
+      - name: Record the digest
+        env:
+          DIGEST: ${{ steps.push.outputs.digest }}
+        run: |
+          if [[ "$DIGEST" != sha256:* ]]; then
+            echo "::error::The push did not report an image digest."
+            exit 1
+          fi
+          mkdir -p "$RUNNER_TEMP/digests"
+          touch "$RUNNER_TEMP/digests/${DIGEST#sha256:}"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: digest-${{ matrix.arch }}
+          path: ${{ runner.temp }}/digests/*
+          if-no-files-found: error
+          retention-days: 1
+
+  python-sdk:
+    name: Test and build the Python SDK
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test, build and check the package
+        working-directory: sdks/python
+        run: |
+          PYTHONPATH=src python3 -m unittest discover -s tests -v
+          python3 -m pip install --upgrade build twine
+          python3 -m build
+          twine check dist/*
+      - uses: actions/upload-artifact@v7
+        with:
+          name: python-sdk
+          path: sdks/python/dist/*
+          if-no-files-found: error
+          retention-days: 7
+
+  typescript-sdk:
+    name: Test and pack the TypeScript SDK
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Test and pack the package
+        working-directory: sdks/typescript
+        run: |
+          npm ci
+          npm test
+          mkdir -p pack
+          npm pack --pack-destination pack
+      - uses: actions/upload-artifact@v7
+        with:
+          name: typescript-sdk
+          path: sdks/typescript/pack/*.tgz
+          if-no-files-found: error
+          retention-days: 7
+
+  publish-release:
+    name: Publish the GitHub release
+    needs: [check, binaries, container, python-sdk, typescript-sdk]
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      TAG: ${{ github.ref_name }}
+      VERSION: ${{ needs.check.outputs.version }}
+      PRERELEASE: ${{ needs.check.outputs.prerelease }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: binary-*
+          path: dist
+          merge-multiple: true
+      - name: Add the installer and write SHA256SUMS
+        run: |
+          cp scripts/install.sh dist/install.sh
+          cd dist
+          for target in aarch64-apple-darwin x86_64-apple-darwin x86_64-unknown-linux-gnu aarch64-unknown-linux-gnu; do
+            if [ ! -s "failuremode-$target.tar.gz" ]; then
+              echo "::error::The archive for $target is missing."
+              exit 1
+            fi
+          done
+          sha256sum failuremode-*.tar.gz install.sh > SHA256SUMS
+          cat SHA256SUMS
+      - name: Install from these exact files, the way a user would
+        run: |
+          mkdir -p "$RUNNER_TEMP/served/download/$TAG" "$RUNNER_TEMP/rehearsal"
+          cp dist/* "$RUNNER_TEMP/served/download/$TAG/"
+          python3 -m http.server 18080 --bind 127.0.0.1 --directory "$RUNNER_TEMP/served" > "$RUNNER_TEMP/served.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for _ in $(seq 1 50); do
+            if curl -fsS "http://127.0.0.1:18080/download/$TAG/SHA256SUMS" > /dev/null 2>&1; then break; fi
+            sleep 0.2
+          done
+          curl -fsSL "http://127.0.0.1:18080/download/$TAG/install.sh" | env \
+            HOME="$RUNNER_TEMP/rehearsal" \
+            FAILUREMODE_DOWNLOAD_BASE="http://127.0.0.1:18080" \
+            FAILUREMODE_VERSION="$TAG" \
+            sh
+          test "$("$RUNNER_TEMP/rehearsal/.local/bin/failuremode" --version)" = "failuremode $VERSION"
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            echo "::error::A release for $TAG already exists. Delete it first (gh release delete $TAG), or push a new tag."
+            exit 1
+          fi
+          flags=()
+          if [ "$PRERELEASE" = "true" ]; then flags+=(--prerelease); fi
+          # gh keeps the release as a draft until every file is uploaded, then publishes it.
+          gh release create "$TAG" \
+            dist/failuremode-*.tar.gz dist/SHA256SUMS dist/install.sh \
+            --repo "$GITHUB_REPOSITORY" \
+            --verify-tag \
+            --title "FailureMode $TAG" \
+            --generate-notes \
+            "${flags[@]}"
+          echo "Published the GitHub release $TAG (pre-release: $PRERELEASE)." >> "$GITHUB_STEP_SUMMARY"
+
+  publish-container:
+    name: Publish the container tags
+    needs: [check, binaries, container, python-sdk, typescript-sdk]
+    permissions:
+      contents: read
+      packages: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      IMAGE: ${{ needs.check.outputs.image }}
+      VERSION: ${{ needs.check.outputs.version }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: digest-*
+          path: ${{ runner.temp }}/digests
+          merge-multiple: true
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      # A release gets its version, its minor line and "latest". A pre-release gets its
+      # version only, so "latest" and the minor line never point at a pre-release.
+      - uses: docker/metadata-action@v6
+        id: meta
+        with:
+          images: ${{ env.IMAGE }}
+          flavor: latest=false
+          tags: |
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}},enable=${{ needs.check.outputs.prerelease == 'false' }}
+            type=raw,value=latest,enable=${{ needs.check.outputs.prerelease == 'false' }}
+      - name: Join the two images under the release tags
+        env:
+          TAGS: ${{ steps.meta.outputs.tags }}
+        run: |
+          args=()
+          while IFS= read -r tag; do
+            if [ -n "$tag" ]; then args+=(--tag "$tag"); fi
+          done <<< "$TAGS"
+          count=0
+          for file in "$RUNNER_TEMP"/digests/*; do
+            args+=("$IMAGE@sha256:$(basename "$file")")
+            count=$((count + 1))
+          done
+          if [ "$count" -ne 2 ]; then
+            echo "::error::Expected two image digests (amd64 and arm64), found $count."
+            exit 1
+          fi
+          docker buildx imagetools create "${args[@]}"
+          {
+            echo "Published container tags:"
+            echo '```'
+            echo "$TAGS"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Pull and run the published image
+        run: |
+          docker buildx imagetools inspect "$IMAGE:${TAG#v}"
+          test "$(docker run --rm "$IMAGE:${TAG#v}" --version)" = "failuremode $VERSION"
+
+  publish-pypi:
+    name: Publish the Python SDK to PyPI
+    needs: [check, binaries, container, python-sdk, typescript-sdk]
+    # A pre-release of the program does not publish the SDK.
+    if: needs.check.outputs.prerelease == 'false'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: See whether a PyPI token is set
+        id: token
+        env:
+          PYPI_API_TOKEN: ${{ secrets.PYPI_API_TOKEN }}
+        run: |
+          if [ -n "$PYPI_API_TOKEN" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "The Python SDK was built and checked but NOT published: the PYPI_API_TOKEN secret is not set." >> "$GITHUB_STEP_SUMMARY"
+            echo "::warning::The Python SDK was not published to PyPI because the PYPI_API_TOKEN secret is not set."
+          fi
+      - uses: actions/download-artifact@v8
+        if: steps.token.outputs.configured == 'true'
+        with:
+          name: python-sdk
+          path: dist
+      - uses: actions/setup-python@v7
+        if: steps.token.outputs.configured == 'true'
+        with:
+          python-version: "3.12"
+      # --skip-existing: the SDK has its own version number, which a release of the program
+      # does not always change. A version that is already on PyPI is left as it is.
+      - name: Upload to PyPI
+        if: steps.token.outputs.configured == 'true'
+        env:
+          TWINE_USERNAME: __token__
+          TWINE_PASSWORD: ${{ secrets.PYPI_API_TOKEN }}
+        run: |
+          python3 -m pip install --upgrade twine
+          twine upload --non-interactive --skip-existing dist/*
+          echo "Uploaded the Python SDK to PyPI (versions already there were left as they are)." >> "$GITHUB_STEP_SUMMARY"
+
+  publish-npm:
+    name: Publish the TypeScript SDK to npm
+    needs: [check, binaries, container, python-sdk, typescript-sdk]
+    # A pre-release of the program does not publish the SDK.
+    if: needs.check.outputs.prerelease == 'false'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: See whether an npm token is set
+        id: token
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -n "$NPM_TOKEN" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "The TypeScript SDK was tested and packed but NOT published: the NPM_TOKEN secret is not set." >> "$GITHUB_STEP_SUMMARY"
+            echo "::warning::The TypeScript SDK was not published to npm because the NPM_TOKEN secret is not set."
+          fi
+      - uses: actions/download-artifact@v8
+        if: steps.token.outputs.configured == 'true'
+        with:
+          name: typescript-sdk
+          path: pack
+      - uses: actions/setup-node@v7
+        if: steps.token.outputs.configured == 'true'
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+      # The SDK has its own version number, which a release of the program does not always
+      # change. A version that is already on npm is left as it is.
+      - name: Publish to npm
+        if: steps.token.outputs.configured == 'true'
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          set -euo pipefail
+          tarball="$(ls pack/*.tgz)"
+          name="$(tar -xOzf "$tarball" package/package.json | node -p 'JSON.parse(require("fs").readFileSync(0, "utf8")).name')"
+          version="$(tar -xOzf "$tarball" package/package.json | node -p 'JSON.parse(require("fs").readFileSync(0, "utf8")).version')"
+          if [ -n "$(npm view "$name@$version" version 2>/dev/null)" ]; then
+            echo "$name $version is already on npm and was left as it is." >> "$GITHUB_STEP_SUMMARY"
+          else
+            npm publish "$tarball" --access public
+            echo "Published $name $version to npm." >> "$GITHUB_STEP_SUMMARY"
+          fi

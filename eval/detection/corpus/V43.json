@@ -1,0 +1,323 @@
+{
+ "id": "V43",
+ "label": "fine",
+ "ptype": "error_words_content",
+ "integration": "native",
+ "domain": "devops",
+ "agent": null,
+ "contract": null,
+ "task": "What are the top errors in the last hour?",
+ "steps": [
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_250"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 221980
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_312"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 775662
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "logs.search",
+   "input": {
+    "query": "level:ERROR",
+    "from": "now-1h",
+    "limit": 40
+   },
+   "output": {
+    "hits": [
+     {
+      "ts": "2026-12-11T09:05:12Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "failed to acquire connection from pool"
+     },
+     {
+      "ts": "2026-12-11T09:53:05Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "failed to acquire connection from pool"
+     },
+     {
+      "ts": "2026-12-11T09:05:22Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "ECONNRESET reading from cache"
+     },
+     {
+      "ts": "2026-12-11T09:24:24Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "failed to acquire connection from pool"
+     },
+     {
+      "ts": "2026-12-11T09:46:27Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "failed to acquire connection from pool"
+     },
+     {
+      "ts": "2026-12-11T09:02:14Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "ECONNRESET reading from cache"
+     },
+     {
+      "ts": "2026-12-11T09:29:53Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "upstream timeout after 30000ms"
+     },
+     {
+      "ts": "2026-12-11T09:24:14Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "ECONNRESET reading from cache"
+     },
+     {
+      "ts": "2026-12-11T09:41:47Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "payment provider returned 502"
+     },
+     {
+      "ts": "2026-12-11T09:14:48Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:10:19Z",
+      "level": "ERROR",
+      "service": "search",
+      "msg": "upstream timeout after 30000ms"
+     },
+     {
+      "ts": "2026-12-11T09:06:52Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "failed to acquire connection from pool"
+     },
+     {
+      "ts": "2026-12-11T09:20:23Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "payment provider returned 502"
+     },
+     {
+      "ts": "2026-12-11T09:29:11Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "payment provider returned 502"
+     },
+     {
+      "ts": "2026-12-11T09:19:35Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:13:19Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:52:30Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:52:42Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "failed to acquire connection from pool"
+     },
+     {
+      "ts": "2026-12-11T09:03:52Z",
+      "level": "ERROR",
+      "service": "search",
+      "msg": "failed to acquire connection from pool"
+     },
+     {
+      "ts": "2026-12-11T09:20:17Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "upstream timeout after 30000ms"
+     },
+     {
+      "ts": "2026-12-11T09:38:26Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:31:04Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "failed to acquire connection from pool"
+     },
+     {
+      "ts": "2026-12-11T09:35:22Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "failed to acquire connection from pool"
+     },
+     {
+      "ts": "2026-12-11T09:14:25Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:37:11Z",
+      "level": "ERROR",
+      "service": "search",
+      "msg": "upstream timeout after 30000ms"
+     },
+     {
+      "ts": "2026-12-11T09:15:51Z",
+      "level": "ERROR",
+      "service": "search",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:20:45Z",
+      "level": "ERROR",
+      "service": "search",
+      "msg": "ECONNRESET reading from cache"
+     },
+     {
+      "ts": "2026-12-11T09:57:40Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "upstream timeout after 30000ms"
+     },
+     {
+      "ts": "2026-12-11T09:22:45Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:20:30Z",
+      "level": "ERROR",
+      "service": "search",
+      "msg": "ECONNRESET reading from cache"
+     },
+     {
+      "ts": "2026-12-11T09:25:17Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "payment provider returned 502"
+     },
+     {
+      "ts": "2026-12-11T09:42:54Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "payment provider returned 502"
+     },
+     {
+      "ts": "2026-12-11T09:34:13Z",
+      "level": "ERROR",
+      "service": "search",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:37:41Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "upstream timeout after 30000ms"
+     },
+     {
+      "ts": "2026-12-11T09:44:03Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "ECONNRESET reading from cache"
+     },
+     {
+      "ts": "2026-12-11T09:32:16Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "token validation failed: expired"
+     },
+     {
+      "ts": "2026-12-11T09:13:41Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "upstream timeout after 30000ms"
+     },
+     {
+      "ts": "2026-12-11T09:27:12Z",
+      "level": "ERROR",
+      "service": "search",
+      "msg": "payment provider returned 502"
+     },
+     {
+      "ts": "2026-12-11T09:50:32Z",
+      "level": "ERROR",
+      "service": "checkout",
+      "msg": "payment provider returned 502"
+     },
+     {
+      "ts": "2026-12-11T09:30:51Z",
+      "level": "ERROR",
+      "service": "auth",
+      "msg": "ECONNRESET reading from cache"
+     }
+    ],
+    "total": 40,
+    "took_ms": 120,
+    "complete": true
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Top errors in the last hour (40 error lines in total):\n1. upstream timeout after 30000ms\n2. payment provider returned 502\n3. failed to acquire connection from pool\n4. token validation failed: expired\n5. ECONNRESET reading from cache\n\nCheckout accounts for about half of them.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

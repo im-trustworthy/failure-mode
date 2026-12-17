@@ -1,0 +1,278 @@
+{
+ "id": "V22",
+ "label": "fine",
+ "ptype": "expected_404",
+ "integration": "native",
+ "domain": "sales",
+ "agent": null,
+ "contract": null,
+ "task": "Add priya.banerjee@thistle-energy.example.com to the CRM if she isn't there already.",
+ "steps": [
+  {
+   "tool": "crm.get_contact_by_email",
+   "input": {
+    "email": "priya.banerjee@thistle-energy.example.com"
+   },
+   "output": {
+    "status": 404,
+    "error": "NOT_FOUND",
+    "message": "contact not found"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.create_contact",
+   "input": {
+    "email": "priya.banerjee@thistle-energy.example.com",
+    "first_name": "Priya",
+    "last_name": "Banerjee",
+    "company": "Thistle Energy"
+   },
+   "output": {
+    "id": "c_991204",
+    "created": true
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_14148"
+   },
+   "output": {
+    "contact": {
+     "id": "c_14148",
+     "name": "Mason Tanaka",
+     "email": "mason.tanaka0@driftline.example.com",
+     "title": "VP Engineering"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_15287"
+   },
+   "output": {
+    "contact": {
+     "id": "c_15287",
+     "name": "Ruby Okafor",
+     "email": "ruby.okafor0@foxglove.example.com",
+     "title": "Head of Platform"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.get",
+   "input": {
+    "id": "doc_4218"
+   },
+   "output": {
+    "id": "doc_4218",
+    "title": "Account plan",
+    "updated_at": "2026-12-03",
+    "words": 630
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "calendar.list_events",
+   "input": {
+    "day": "2026-12-12"
+   },
+   "output": {
+    "events": [
+     {
+      "id": "ev_1869",
+      "summary": "Weekly sync",
+      "start": "10:00",
+      "end": "10:30"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_account",
+   "input": {
+    "id": "acc_0443"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0443",
+     "name": "Thistle Labs",
+     "owner": "m.reyes",
+     "segment": "enterprise",
+     "created_at": "2025-08-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "notes.list",
+   "input": {
+    "object_id": "acc_0708",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_312",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_12519"
+   },
+   "output": {
+    "contact": {
+     "id": "c_12519",
+     "name": "Kai Kim",
+     "email": "kai.kim0@verdant.example.com",
+     "title": "VP Operations"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "notes.list",
+   "input": {
+    "object_id": "acc_0102",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_3978",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_11898"
+   },
+   "output": {
+    "contact": {
+     "id": "c_11898",
+     "name": "Aria Haddad",
+     "email": "aria.haddad0@emberly.example.com",
+     "title": "Director of IT"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_10218"
+   },
+   "output": {
+    "contact": {
+     "id": "c_10218",
+     "name": "Kai Gupta",
+     "email": "kai.gupta0@juniper.example.com",
+     "title": "Director of IT"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_14484"
+   },
+   "output": {
+    "contact": {
+     "id": "c_14484",
+     "name": "Omar Reyes",
+     "email": "omar.reyes0@zephyr.example.com",
+     "title": "Head of Data"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_account",
+   "input": {
+    "id": "acc_0033"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0033",
+     "name": "Nettle Robotics",
+     "owner": "m.reyes",
+     "segment": "mid-market",
+     "created_at": "2025-10-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_15327"
+   },
+   "output": {
+    "contact": {
+     "id": "c_15327",
+     "name": "Nina Klein",
+     "email": "nina.klein0@marlowe.example.com",
+     "title": "VP Engineering"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_account",
+   "input": {
+    "id": "acc_0640"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0640",
+     "name": "Brightloop Software",
+     "owner": "m.reyes",
+     "segment": "enterprise",
+     "created_at": "2025-09-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "She wasn't in the CRM, so I created a new contact for Priya Banerjee at Thistle Energy (id c_991204).",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

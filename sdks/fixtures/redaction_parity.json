@@ -1,0 +1,2667 @@
+{
+ "about": "Inputs and expected outputs that the Rust, TypeScript and Python scrubbers must all produce. Every value is synthetic.",
+ "cases": [
+  {
+   "absent": [
+    "lNRjeEvkMhdpoe0xivnxdhBzoO5BxLgMWARwwzZpHsUShARwUlxaPUHHZDMElTHG",
+    "GZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT",
+    "ti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn",
+    "RiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy",
+    "7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co",
+    "UKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "key:\n[REDACTED:PEM_PRIVKEY]\ndone",
+   "id": "pem_rsa",
+   "input": "key:\n-----BEGIN RSA PRIVATE KEY-----\nlNRjeEvkMhdpoe0xivnxdhBzoO5BxLgMWARwwzZpHsUShARwUlxaPUHHZDMElTHG\nGZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT\nti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn\nRiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy\n7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co\nUKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR\n-----END RSA PRIVATE KEY-----\ndone",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "lNRjeEvkMhdpoe0xivnxdhBzoO5BxLgMWARwwzZpHsUShARwUlxaPUHHZDMElTHG",
+    "GZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT",
+    "ti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn",
+    "RiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy",
+    "7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co",
+    "UKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "[REDACTED:PEM_PRIVKEY]",
+   "id": "pem_openssh_escaped",
+   "input": "-----BEGIN OPENSSH PRIVATE KEY-----\\nlNRjeEvkMhdpoe0xivnxdhBzoO5BxLgMWARwwzZpHsUShARwUlxaPUHHZDMElTHG\\nGZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT\\nti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn\\nRiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy\\n7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co\\nUKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR\\n-----END OPENSSH PRIVATE KEY-----",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "lNRjeEvkMhdpoe0xivnxdhBzoO5BxLgMWARwwzZpHsUShARwUlxaPUHHZDMElTHG",
+    "GZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT",
+    "ti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn",
+    "RiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy",
+    "7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co",
+    "UKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "cat id_ed25519\n[REDACTED:PEM_PRIVKEY]",
+   "id": "pem_no_end_line",
+   "input": "cat id_ed25519\n-----BEGIN OPENSSH PRIVATE KEY-----\nlNRjeEvkMhdpoe0xivnxdhBzoO5BxLgMWARwwzZpHsUShARwUlxaPUHHZDMElTHG\nGZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT\nti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn\nRiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy\n7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co\nUKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "GZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT",
+    "ti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn",
+    "RiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy",
+    "7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co",
+    "UKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "[REDACTED:PEM_PRIVKEY]\nexit 0",
+   "id": "pem_no_begin_line",
+   "input": "lNRjeEvkMhdpoe0xivnxdhBzoO5BxLgMWARwwzZpHsUShARwUlxaPUHHZDMElTHG\nGZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT\nti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn\nRiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy\n7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co\nUKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR\n-----END PRIVATE KEY-----\nexit 0",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "lNRjeEvkMhdpoe0xivnxdhBzoO5BxLgMWARwwzZpHsUShARwUlxaPUHHZDMElTHG",
+    "GZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT",
+    "ti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn",
+    "RiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy",
+    "7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co",
+    "UKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "note": "deploy key",
+    "pem": "[REDACTED:PEM_PRIVKEY]"
+   },
+   "id": "pem_in_json_field",
+   "input": {
+    "note": "deploy key",
+    "pem": "-----BEGIN EC PRIVATE KEY-----\nlNRjeEvkMhdpoe0xivnxdhBzoO5BxLgMWARwwzZpHsUShARwUlxaPUHHZDMElTHG\nGZ0w8o72EfLMXuuJ6Z4IMGUW3pRSH2uvFydxFFB9Dyzu29QJGy6e+c1nob+irSTT\nti5OO+Wgx3YvCnErV2lNbTjlsiqJwH0Sfw5GiAm0U9R9AbgiNAUMr26JkJ65qUCn\nRiA1pAJmJi+SHUGLBhpFPSibY9GCr7EUawhibhJzcKczKcET6Laoq6T9loj8WsFy\n7hW/xyRuo+Xu4YdV5H9jgngvEewc27Zld52zOKkpNMYvJL/DaCEifz/jVX5sU5Co\nUKgL6PVuaFTtx0VbHnTslqk7jYOpWIRsroEd2giXN0r6vr/pix1Qp5Y/gUyL+XpR\n-----END EC PRIVATE KEY-----"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE\n-----END PUBLIC KEY-----",
+   "id": "pem_public_key",
+   "input": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE\n-----END PUBLIC KEY-----",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "verify the BEGIN CERTIFICATE line is present",
+   "id": "pem_certificate_word",
+   "input": "verify the BEGIN CERTIFICATE line is present",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "TOiHmTLr3lSe2a"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "postgres://[REDACTED:URL_CREDENTIALS]@db.internal:5432/app?sslmode=require",
+   "id": "url_db_password",
+   "input": "postgres://app:TOiHmTLr3lSe2a@db.internal:5432/app?sslmode=require",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "slx8fYnWnXw2"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "curl https://[REDACTED:URL_CREDENTIALS]@registry.example.com/v2/",
+   "id": "url_basic_auth",
+   "input": "curl https://deploy:slx8fYnWnXw2@registry.example.com/v2/",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "uEvXQnbBcnkL%40T1Uq"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "mongodb+srv://[REDACTED:URL_CREDENTIALS]@cluster0.example.net/app",
+   "id": "url_password_percent",
+   "input": "mongodb+srv://svc:uEvXQnbBcnkL%40T1Uq@cluster0.example.net/app",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "DupFurKmoanOeB4GeQxaXR9l04rQKbON"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "git clone https://[REDACTED:URL_CREDENTIALS]@git.example.com/team/repo.git",
+   "id": "url_token_as_user",
+   "input": "git clone https://DupFurKmoanOeB4GeQxaXR9l04rQKbON@git.example.com/team/repo.git",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "tOl00hbRqXDDfEl8K9JYULuOc7oY8KOw"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "https://eth-mainnet.g.alchemy.com/v2/[REDACTED:RPC_KEY]",
+   "id": "url_rpc_key_path",
+   "input": "https://eth-mainnet.g.alchemy.com/v2/tOl00hbRqXDDfEl8K9JYULuOc7oY8KOw",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "4a9b0b2d57ee536d5e80863e6557c0d8"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "wss://mainnet.infura.io/ws/v3/[REDACTED:RPC_KEY]",
+   "id": "url_infura_key",
+   "input": "wss://mainnet.infura.io/ws/v3/4a9b0b2d57ee536d5e80863e6557c0d8",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "SVeonYGDZQJGS0rA6vWwcWBi"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "GET https://api.example.com/v1/items?api_key=[REDACTED:RPC_KEY]&page=2",
+   "id": "url_query_api_key",
+   "input": "GET https://api.example.com/v1/items?api_key=SVeonYGDZQJGS0rA6vWwcWBi&page=2",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "FqFYHFB1nzjhFbnQyNYx5LgV9hevDpxbSDv2x3I5"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "https://api.example.com/me?access_token=[REDACTED:SENSITIVE_FIELD]",
+   "id": "url_query_access_token",
+   "input": "https://api.example.com/me?access_token=FqFYHFB1nzjhFbnQyNYx5LgV9hevDpxbSDv2x3I5",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "Pl0Nu1PsNyhgIbN7zLzfenmmFe4955BeytnJ2PCk9ue"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "https://store.example.net/c/f.csv?sv=2024-01-01&se=2026-12-31&sig=[REDACTED:SENSITIVE_FIELD]",
+   "id": "url_signed_sig",
+   "input": "https://store.example.net/c/f.csv?sv=2024-01-01&se=2026-12-31&sig=Pl0Nu1PsNyhgIbN7zLzfenmmFe4955BeytnJ2PCk9ue%3D",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "256fbbaf9044958cc4ea97db15e1790871d8f62a70a81837c33fa2795c4e2c22"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "https://bucket.s3.example.com/a.zip?X-Amz-Expires=300&X-Amz-Signature=[REDACTED:SENSITIVE_FIELD]",
+   "id": "url_aws_signature",
+   "input": "https://bucket.s3.example.com/a.zip?X-Amz-Expires=300&X-Amz-Signature=256fbbaf9044958cc4ea97db15e1790871d8f62a70a81837c33fa2795c4e2c22",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "OjU3715pXgHqiCpFHS8VMOrb"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "post to [REDACTED:API_KEY] when done",
+   "id": "url_slack_webhook",
+   "input": "post to https://hooks.slack.com/services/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 when done",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "YxfB0TWzy8kyJvjpVW3ow1uS7xUVzWgZAswtv9bTn7eHmRMXXs6xmTC7WYeO"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "[REDACTED:API_KEY]",
+   "id": "url_discord_webhook",
+   "input": "https://discord.com/api/webhooks/123456789012345678/YxfB0TWzy8kyJvjpVW3ow1uS7xUVzWgZAswtv9bTn7eHmRMXXs6xmTC7WYeO",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "xJEIoHrEprQTSZPfhHOtxWTey0vtj44m1OHINNXS"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "https://app.example.com/reset-password/[REDACTED:SENSITIVE_FIELD]",
+   "id": "url_reset_token_path",
+   "input": "https://app.example.com/reset-password/xJEIoHrEprQTSZPfhHOtxWTey0vtj44m1OHINNXS",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "rwyz1ohcnst9rkc7vzw15ek0tj"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "GET /account?PHPSESSID=[REDACTED:SENSITIVE_FIELD] HTTP/1.1",
+   "id": "url_phpsessid",
+   "input": "GET /account?PHPSESSID=rwyz1ohcnst9rkc7vzw15ek0tj HTTP/1.1",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "EDOD1MY273YDAJDF5UE992IGQT1PP8UC"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "https://shop.example.com/cart;jsessionid=[REDACTED:SENSITIVE_FIELD]",
+   "id": "url_jsessionid",
+   "input": "https://shop.example.com/cart;jsessionid=EDOD1MY273YDAJDF5UE992IGQT1PP8UC",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "https://app.example.com/accounts/7/invoices?page=2&limit=50&sort=created_at",
+   "id": "url_plain_query",
+   "input": "https://app.example.com/accounts/7/invoices?page=2&limit=50&sort=created_at",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "https://api.example.com/list?sort_key=created_at&key=name&order=desc",
+   "id": "url_sort_key_param",
+   "input": "https://api.example.com/list?sort_key=created_at&key=name&order=desc",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "git remote add origin git@git.example.com:example/repo.git",
+   "id": "url_git_ssh_remote",
+   "input": "git remote add origin git@git.example.com:example/repo.git",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "ssh://deploy@host.example.com:2222/srv/app",
+   "id": "url_user_only",
+   "input": "ssh://deploy@host.example.com:2222/srv/app",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "https://example.com/docs/reset/password-policies-overview-2024",
+   "id": "url_docs_path",
+   "input": "https://example.com/docs/reset/password-policies-overview-2024",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "https://etherscan.io/tx/0xee4e1c45d519216d84b5e677e0c296dd5aad9d95e46ba900e742fce0c55c4039",
+   "id": "url_explorer_tx",
+   "input": "https://etherscan.io/tx/0xee4e1c45d519216d84b5e677e0c296dd5aad9d95e46ba900e742fce0c55c4039",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "sk-ant-api03--LmYjM8i9PYnIvtVDDx0vpDz491D8n2Mp0Nf9W-H8uN4NoKPV3S9OtpLlr8TeBib18O5_lj4ZsGcmYOxL0vJTSCNWPbw1AA"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_anthropic",
+   "input": "token in log: sk-ant-api03--LmYjM8i9PYnIvtVDDx0vpDz491D8n2Mp0Nf9W-H8uN4NoKPV3S9OtpLlr8TeBib18O5_lj4ZsGcmYOxL0vJTSCNWPbw1AA (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "sk-proj-aODQVzhdPxbyYUYtybq7mCfWIo4FDZs5AMdpYrfqEu62vpvJ"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_openai_project",
+   "input": "token in log: sk-proj-aODQVzhdPxbyYUYtybq7mCfWIo4FDZs5AMdpYrfqEu62vpvJ (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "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"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_openai_legacy",
+   "input": "token in log: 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 (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "sk_live_etfdgZ3MxDGc1ntNPnslCLpm"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_stripe_secret",
+   "input": "token in log: sk_live_etfdgZ3MxDGc1ntNPnslCLpm (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "rk_live_SdCY5k7CNwkyEf6qNxLqs4ZD"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_stripe_restricted",
+   "input": "token in log: rk_live_SdCY5k7CNwkyEf6qNxLqs4ZD (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "whsec_PdFucVVu5kVanxUSURkj4WUCbXOa9Ucg"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_stripe_webhook",
+   "input": "token in log: whsec_PdFucVVu5kVanxUSURkj4WUCbXOa9Ucg (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ghp_FD3Gb3w5H7wReN4ozSMUQbfcqYnSA53SZuPq"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_github_pat",
+   "input": "token in log: ghp_FD3Gb3w5H7wReN4ozSMUQbfcqYnSA53SZuPq (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "gho_EC9BlQ1Ado8p0JvbjuNp22R3yTmG12he2TTT"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_github_oauth",
+   "input": "token in log: gho_EC9BlQ1Ado8p0JvbjuNp22R3yTmG12he2TTT (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ghs_DTsucXvrKMUzC6f4xi1m0o1hiHyxIJE3vdlc"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_github_app",
+   "input": "token in log: ghs_DTsucXvrKMUzC6f4xi1m0o1hiHyxIJE3vdlc (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ghr_arAPnJQUYt41mb4v4mgW5UDIxblvmZLB0RNI"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_github_refresh",
+   "input": "token in log: ghr_arAPnJQUYt41mb4v4mgW5UDIxblvmZLB0RNI (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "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"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_github_fine_grained",
+   "input": "token in log: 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 (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "glpat-cSwP0A9oNI2SXhkrDVla"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_gitlab_pat",
+   "input": "token in log: glpat-cSwP0A9oNI2SXhkrDVla (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "AKIAR36A3KXMADLB6DBX"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_aws_access_key_id",
+   "input": "token in log: AKIAR36A3KXMADLB6DBX (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ASIAYBJYU2JPROPODP5B"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_aws_temp_key_id",
+   "input": "token in log: ASIAYBJYU2JPROPODP5B (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "xoxb-754137414953-2806183919214-RuziiEazkF4FBJ32EY3Yssyj"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_slack_bot",
+   "input": "token in log: xoxb-754137414953-2806183919214-RuziiEazkF4FBJ32EY3Yssyj (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "xapp-1-A0T8NB9Q1V8-6516530413674-d0cdaa4519ea80517ef7a433ec6605db72c1b6f29589092b69707e838fa4e8af"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_slack_app",
+   "input": "token in log: xapp-1-A0T8NB9Q1V8-6516530413674-d0cdaa4519ea80517ef7a433ec6605db72c1b6f29589092b69707e838fa4e8af (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "AIzaCOZJMwX_vIYqiDTOQmT_vzdklbZxR75lu7W"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_google_api_key",
+   "input": "token in log: AIzaCOZJMwX_vIYqiDTOQmT_vzdklbZxR75lu7W (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ya29.GKBMrcZevl064wRtOmeOdkaOaguFBuL6xtLI47Kza1QP2ZZ8zlBQV915FlpP"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_google_oauth_access",
+   "input": "token in log: ya29.GKBMrcZevl064wRtOmeOdkaOaguFBuL6xtLI47Kza1QP2ZZ8zlBQV915FlpP (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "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"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_google_client_secret",
+   "input": "token in log: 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 (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "npm_PipMRUMMT9RjXGTeHOND9JEb2GLV0LTrrESq"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_npm",
+   "input": "token in log: npm_PipMRUMMT9RjXGTeHOND9JEb2GLV0LTrrESq (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "pypi-AgEIcHlwaS5vcmcFyY2D0y9rAgwVn00bYI-gcEaHoUJz93bIV1k9ntdJu_71aq9c17_TJoK-dGLPuUVDPUhFl"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_pypi",
+   "input": "token in log: pypi-AgEIcHlwaS5vcmcFyY2D0y9rAgwVn00bYI-gcEaHoUJz93bIV1k9ntdJu_71aq9c17_TJoK-dGLPuUVDPUhFl (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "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"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_sendgrid",
+   "input": "token in log: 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 (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "SKed044360021c42778ddf4305b43284df"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_twilio_api_key",
+   "input": "token in log: SKed044360021c42778ddf4305b43284df (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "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"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_huggingface",
+   "input": "token in log: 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 (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "dop_v1_95492fc58bad214f44377a38d02f55bb9e64c0f6a8f3cc91b07aa98c75c34fbf"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_digitalocean",
+   "input": "token in log: dop_v1_95492fc58bad214f44377a38d02f55bb9e64c0f6a8f3cc91b07aa98c75c34fbf (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "t3JgQaPXhpZhUWEUaftduyd3"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "Authorization: Bearer [REDACTED:BEARER_TOKEN]",
+   "id": "tok_vercel_like_bearer",
+   "input": "Authorization: Bearer t3JgQaPXhpZhUWEUaftduyd3",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "sb_secret_yQj750EKGWsOYuI2P3tF_XLObwBd7mi"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_supabase_secret",
+   "input": "token in log: sb_secret_yQj750EKGWsOYuI2P3tF_XLObwBd7mi (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "sbp_27790a72b49275aa78a44e92e58790dec408a557"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_supabase_pat",
+   "input": "token in log: sbp_27790a72b49275aa78a44e92e58790dec408a557 (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "lin_api_FB4dDHRehjRMBFylijeZcheIFgAsz5Nl3V5UPNFG"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_linear",
+   "input": "token in log: lin_api_FB4dDHRehjRMBFylijeZcheIFgAsz5Nl3V5UPNFG (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ntn_Ny2R4G0G8Xh21kSijZVQEI5D6kc3ScdDdiLlaiVReMfPq9"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_notion",
+   "input": "token in log: ntn_Ny2R4G0G8Xh21kSijZVQEI5D6kc3ScdDdiLlaiVReMfPq9 (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "xai-IrZ26S00LURKQPgppAgLMJCdwh1Pv8VPjuavRKE0KjMkqBVo5aUe1wPC4EcQIOVIWd3qH0e9aVFgLP2o"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_xai",
+   "input": "token in log: xai-IrZ26S00LURKQPgppAgLMJCdwh1Pv8VPjuavRKE0KjMkqBVo5aUe1wPC4EcQIOVIWd3qH0e9aVFgLP2o (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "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"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_groq",
+   "input": "token in log: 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 (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ynM8Q~tNPmkYSMsqTusjWEg2xqYqnIgr~WH~Jgqo"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_azure_client_secret",
+   "input": "token in log: ynM8Q~tNPmkYSMsqTusjWEg2xqYqnIgr~WH~Jgqo (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "fm_live_9tYrzjegUzueTqlaCHqMmQwsINAqq2o3"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_failuremode_key",
+   "input": "token in log: fm_live_9tYrzjegUzueTqlaCHqMmQwsINAqq2o3 (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "9638937199:AHj44vGyjVnzSk7-vmyJfkGyISrE8wAhrqg"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "token in log: [REDACTED:API_KEY] (rotated)",
+   "id": "tok_telegram_bot",
+   "input": "token in log: 9638937199:AHj44vGyjVnzSk7-vmyJfkGyISrE8wAhrqg (rotated)",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ghp_Nu14ZrfOC4vyifqPgyM3tNEigsJ52TCfPGXm"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "export GH=\"[REDACTED:API_KEY]\"",
+   "id": "tok_in_quotes",
+   "input": "export GH=\"ghp_Nu14ZrfOC4vyifqPgyM3tNEigsJ52TCfPGXm\"",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ghp_9vFDLA5b8HHGUn5L9kRXhHot5IZT9oi4yGmB"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "args": [
+     "--header",
+     "x: [REDACTED:API_KEY]"
+    ],
+    "ok": true
+   },
+   "id": "tok_in_json_list",
+   "input": {
+    "args": [
+     "--header",
+     "x: ghp_9vFDLA5b8HHGUn5L9kRXhHot5IZT9oi4yGmB"
+    ],
+    "ok": true
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "AKIAHTARJ34FUNPYLP5G",
+    "BkOpLGUfYEM2Lf4sJ2dvou20hhug1l29IceFsujd"
+   ],
+   "count": 2,
+   "expect": "scrub",
+   "expected": "aws creds [REDACTED:API_KEY] [REDACTED:API_KEY]",
+   "id": "aws_secret_next_to_key_id",
+   "input": "aws creds AKIAHTARJ34FUNPYLP5G BkOpLGUfYEM2Lf4sJ2dvou20hhug1l29IceFsujd",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "AKIAHTARJ34FUNPYLP5G",
+    "BkOpLGUfYEM2Lf4sJ2dvou20hhug1l29IceFsujd"
+   ],
+   "count": 2,
+   "expect": "scrub",
+   "expected": "[default]\naws_access_key_id = [REDACTED:API_KEY]\naws_secret_access_key = [REDACTED:API_KEY]\nregion = us-east-1",
+   "id": "aws_credentials_file",
+   "input": "[default]\naws_access_key_id = AKIAHTARJ34FUNPYLP5G\naws_secret_access_key = BkOpLGUfYEM2Lf4sJ2dvou20hhug1l29IceFsujd\nregion = us-east-1",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "/bjDZU0ZS+SOWcfUJoK9zdaNOSJTGkbLPUvU+Gr6ynqhokf6/gAIRy7iLIora5FLwxaqo6+83GyWALvhoKZSQR6lDOp1dCL7a7Q6usFN3FrRmcCPwuZ957WsH/fIykv5XnSty9wvFdxQjxO24eqI0y7VZ5/Je/6i6QQ8ZKZV/6nt1O1l34BjCAM748z5AFMHl1qb7+yY"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "AWS_SESSION_TOKEN=[REDACTED:SENSITIVE_FIELD]",
+   "id": "aws_session_token_env",
+   "input": "AWS_SESSION_TOKEN=/bjDZU0ZS+SOWcfUJoK9zdaNOSJTGkbLPUvU+Gr6ynqhokf6/gAIRy7iLIora5FLwxaqo6+83GyWALvhoKZSQR6lDOp1dCL7a7Q6usFN3FrRmcCPwuZ957WsH/fIykv5XnSty9wvFdxQjxO24eqI0y7VZ5/Je/6i6QQ8ZKZV/6nt1O1l34BjCAM748z5AFMHl1qb7+yY",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "9Fw1mf31tBOkkbjit2OlYYpQxqSIzIC3RrfX8YtdHqqP5c6K9pOs+BKBfbUKv7Y3o6uf3msm7WkSjb0N8GfRiG"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "DefaultEndpointsProtocol=https;AccountName=examplestore;AccountKey=[REDACTED:SENSITIVE_FIELD];EndpointSuffix=core.windows.net",
+   "id": "azure_storage_connection",
+   "input": "DefaultEndpointsProtocol=https;AccountName=examplestore;AccountKey=9Fw1mf31tBOkkbjit2OlYYpQxqSIzIC3RrfX8YtdHqqP5c6K9pOs+BKBfbUKv7Y3o6uf3msm7WkSjb0N8GfRiG==;EndpointSuffix=core.windows.net",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "the sk-learn package and the sk-toolkit-for-everyone-in-the-team repo",
+   "id": "tok_short_sk_word",
+   "input": "the sk-learn package and the sk-toolkit-for-everyone-in-the-team repo",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "commit 3f9a1c0b7e2d4a6f8b1c3d5e7f9a0b2c4d6e8f1a merged into main",
+   "id": "tok_commit_sha",
+   "input": "commit 3f9a1c0b7e2d4a6f8b1c3d5e7f9a0b2c4d6e8f1a merged into main",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "sha256:c8e52232bb843f276a374cc9efa14f1c6a11da7a01e290e069bc7bb24f3fbbc2",
+   "id": "tok_sha256_digest",
+   "input": "sha256:c8e52232bb843f276a374cc9efa14f1c6a11da7a01e290e069bc7bb24f3fbbc2",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "request 550e8400-e29b-41d4-a716-446655440000 took 12ms",
+   "id": "tok_uuid",
+   "input": "request 550e8400-e29b-41d4-a716-446655440000 took 12ms",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkV4YW1wbGUgVXNlciIsImlhdCI6MTUxNjIzOTAyMn0",
+    "LLYE5SM6d9po3dhNSrhBuUn2S-slJZN9r4wHbbPBMC6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "id_token=[REDACTED:JWT]",
+   "id": "jwt_signed",
+   "input": "id_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkV4YW1wbGUgVXNlciIsImlhdCI6MTUxNjIzOTAyMn0.LLYE5SM6d9po3dhNSrhBuUn2S-slJZN9r4wHbbPBMC6",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkV4YW1wbGUgVXNlciIsImlhdCI6MTUxNjIzOTAyMn0"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "sent [REDACTED:JWT] to the api",
+   "id": "jwt_unsigned",
+   "input": "sent eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkV4YW1wbGUgVXNlciIsImlhdCI6MTUxNjIzOTAyMn0. to the api",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "FWFs83HXJrDAclw0r5cvwQP5joWMsVI_eboQAdnjLG1DwJu0rXj7pbcaiA3nmp2lwjG9UwpgXJMFxeCVIoB7dQ",
+    "3_i8xpPkUA_H8i2I",
+    "EWaXQhZ-XDJGtLITrMf_uUicegsoFos66WMB2S_8nYwVE1t3nacSWXvE7xxF",
+    "SakiLBQderhIx213AgyhyI"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "session [REDACTED:JWT]",
+   "id": "jwt_encrypted",
+   "input": "session eyJhbGciOiJSU0EtT0FFUCIsImVuYyI6IkEyNTZHQ00ifQ.FWFs83HXJrDAclw0r5cvwQP5joWMsVI_eboQAdnjLG1DwJu0rXj7pbcaiA3nmp2lwjG9UwpgXJMFxeCVIoB7dQ.3_i8xpPkUA_H8i2I.EWaXQhZ-XDJGtLITrMf_uUicegsoFos66WMB2S_8nYwVE1t3nacSWXvE7xxF.SakiLBQderhIx213AgyhyI",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "eyJ is how a base64 JSON object starts; version.2.0 is not a token",
+   "id": "jwt_like_words",
+   "input": "eyJ is how a base64 JSON object starts; version.2.0 is not a token",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "VrSHYcXq1iWUAPv20TBP0K3GTIWg71WbEL1pE4fb"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "Authorization: Bearer [REDACTED:BEARER_TOKEN]",
+   "id": "auth_bearer_header",
+   "input": "Authorization: Bearer VrSHYcXq1iWUAPv20TBP0K3GTIWg71WbEL1pE4fb",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "bAxIiBOA11t3Y7scqngjd3E5xqjUJE8uwtuyz269"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "retrying with bearer [REDACTED:BEARER_TOKEN] after 401",
+   "id": "auth_bearer_standalone",
+   "input": "retrying with bearer bAxIiBOA11t3Y7scqngjd3E5xqjUJE8uwtuyz269 after 401",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "NzxWw2YYvI9DtpCpBX6IEDLzDAcG0eyA"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "-H \"Authorization: token [REDACTED:BEARER_TOKEN]\"",
+   "id": "auth_token_scheme",
+   "input": "-H \"Authorization: token NzxWw2YYvI9DtpCpBX6IEDLzDAcG0eyA\"",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "rqe3mDKHff8iko8HACB6BanEh7gkeNAG"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "authorization=[REDACTED:BEARER_TOKEN]",
+   "id": "auth_no_scheme",
+   "input": "authorization=rqe3mDKHff8iko8HACB6BanEh7gkeNAG",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ZGVwbG95Ojl6TjY2Z3B5RWhHNQ=="
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "Authorization: Basic [REDACTED:BEARER_TOKEN]",
+   "id": "auth_basic_header",
+   "input": "Authorization: Basic ZGVwbG95Ojl6TjY2Z3B5RWhHNQ==",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "c3ZjLXVzZXI6SW1WUGlPZVNTbDNFZUI="
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "curl -H 'X-Upstream: Basic [REDACTED:BASIC_AUTH]' https://api.example.com",
+   "id": "auth_basic_standalone",
+   "input": "curl -H 'X-Upstream: Basic c3ZjLXVzZXI6SW1WUGlPZVNTbDNFZUI=' https://api.example.com",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "OEsOvm9ap80m0wnqIfhOHcG3h7cY0NWLqntE"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "X-Api-Key: [REDACTED:SENSITIVE_FIELD]",
+   "id": "auth_x_api_key_header",
+   "input": "X-Api-Key: OEsOvm9ap80m0wnqIfhOHcG3h7cY0NWLqntE",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "lc5RhpPTMLLhyKT6jWulLSNDAGz9Grlk"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "PRIVATE-TOKEN: [REDACTED:SENSITIVE_FIELD]",
+   "id": "auth_private_token_header",
+   "input": "PRIVATE-TOKEN: lc5RhpPTMLLhyKT6jWulLSNDAGz9Grlk",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "lyY4ANZCiRGmwImXzLHZAFqpZznd6c7wFzTH"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "headers": {
+     "Accept": "application/json",
+     "Authorization": "Bearer [REDACTED:BEARER_TOKEN]"
+    }
+   },
+   "id": "auth_json_headers",
+   "input": {
+    "headers": {
+     "Accept": "application/json",
+     "Authorization": "Bearer lyY4ANZCiRGmwImXzLHZAFqpZznd6c7wFzTH"
+    }
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "0HnR7R57Y3zO0UfrDL3Sl6nU5Sj6JQS1"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "Cookie: theme=dark; sessionid=[REDACTED:SENSITIVE_FIELD]; lang=en",
+   "id": "cookie_header",
+   "input": "Cookie: theme=dark; sessionid=0HnR7R57Y3zO0UfrDL3Sl6nU5Sj6JQS1; lang=en",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "7K1Xcgg8EUzuShVVjaU4ER9OuyDWDEBrKq6l5fnTjqqAqudNsrwX1z1%EHwvUdt9pvv4Hkr6bnRl0Nm."
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "Set-Cookie: connect.sid=[REDACTED:SENSITIVE_FIELD]; Path=/; HttpOnly; Secure",
+   "id": "cookie_set_cookie",
+   "input": "Set-Cookie: connect.sid=7K1Xcgg8EUzuShVVjaU4ER9OuyDWDEBrKq6l5fnTjqqAqudNsrwX1z1%EHwvUdt9pvv4Hkr6bnRl0Nm.; Path=/; HttpOnly; Secure",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "BKJREXmFX04RtMQJfEqGEDhGvtjQ2xLm2DjIdX0e"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "cookie": "auth_session=[REDACTED:SENSITIVE_FIELD]",
+    "url": "https://app.example.com"
+   },
+   "id": "cookie_json_field",
+   "input": {
+    "cookie": "auth_session=BKJREXmFX04RtMQJfEqGEDhGvtjQ2xLm2DjIdX0e",
+    "url": "https://app.example.com"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "t9ahtuV5H5s03QCpOyULVl7IY1FvdEX8pTfxcQEEJJ6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "session_id": "[REDACTED:SENSITIVE_FIELD]",
+    "user": "u_1001"
+   },
+   "id": "session_id_json",
+   "input": {
+    "session_id": "t9ahtuV5H5s03QCpOyULVl7IY1FvdEX8pTfxcQEEJJ6",
+    "user": "u_1001"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "Bearer authentication is required for this endpoint",
+   "id": "auth_bearer_prose",
+   "input": "Bearer authentication is required for this endpoint",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "Basic authentication over HTTPS only",
+   "id": "auth_basic_prose",
+   "input": "Basic authentication over HTTPS only",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "token_type=bearer expires_in=3600",
+   "id": "auth_token_type",
+   "input": "token_type=bearer expires_in=3600",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "Set-Cookie: theme=dark; Path=/; Max-Age=3600",
+   "id": "cookie_harmless",
+   "input": "Set-Cookie: theme=dark; Path=/; Max-Age=3600",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "session_id": "7b1c2c4e-52a1-4d0b-9c67-0a8f0e4f1a11",
+    "turn": 3
+   },
+   "id": "session_id_uuid",
+   "input": {
+    "session_id": "7b1c2c4e-52a1-4d0b-9c67-0a8f0e4f1a11",
+    "turn": 3
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "XXXjB33ohY%9"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "DB_PASSWORD=[REDACTED:SENSITIVE_FIELD]",
+   "id": "pw_env_line",
+   "input": "DB_PASSWORD=XXXjB33ohY%9",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "jsvavQrUST*7"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "export ADMIN_PASSWORD=\"[REDACTED:SENSITIVE_FIELD]\"",
+   "id": "pw_env_export_quoted",
+   "input": "export ADMIN_PASSWORD=\"jsvavQrUST*7\"",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "nIiaXf6KBF%6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "database:\n  user: app\n  password: [REDACTED:SENSITIVE_FIELD]\n  port: 5432",
+   "id": "pw_yaml",
+   "input": "database:\n  user: app\n  password: nIiaXf6KBF%6\n  port: 5432",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "XZ1P1VSlKo*5"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "password: \"[REDACTED:SENSITIVE_FIELD]\"",
+   "id": "pw_yaml_quoted_spaces",
+   "input": "password: \"XZ1P1VSlKo*5 with spaces\"",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ZGsRl6At8I%3"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "spring.datasource.password=[REDACTED:SENSITIVE_FIELD]",
+   "id": "pw_ini_dotted",
+   "input": "spring.datasource.password=ZGsRl6At8I%3",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "4sASs4&LUEuc",
+    "LUEuc"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "MYAPP_DB_PASS=[REDACTED:SENSITIVE_FIELD]",
+   "id": "pw_env_ampersand",
+   "input": "MYAPP_DB_PASS=4sASs4&LUEuc",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "MssoaEj0nk*6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "mytool --user admin --password [REDACTED:SENSITIVE_FIELD] --verbose",
+   "id": "pw_cli_long_flag",
+   "input": "mytool --user admin --password MssoaEj0nk*6 --verbose",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "1RH1jCI2wZ*6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "mytool --password=[REDACTED:SENSITIVE_FIELD] --host db",
+   "id": "pw_cli_long_flag_equals",
+   "input": "mytool --password=1RH1jCI2wZ*6 --host db",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "mD90ASw28v*6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "docker login -u deploy -p [REDACTED:SENSITIVE_FIELD] registry.example.com",
+   "id": "pw_docker_login",
+   "input": "docker login -u deploy -p mD90ASw28v*6 registry.example.com",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "RRoCsKFhMK%1"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "mysql -u root -p[REDACTED:SENSITIVE_FIELD] -h db.internal app",
+   "id": "pw_mysql_short_flag",
+   "input": "mysql -u root -pRRoCsKFhMK%1 -h db.internal app",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "eGQwgU3u8w!9"
+   ],
+   "count": 2,
+   "expect": "scrub",
+   "expected": "sshpass -p [REDACTED:SENSITIVE_FIELD] ssh [REDACTED:EMAIL]",
+   "id": "pw_sshpass",
+   "input": "sshpass -p eGQwgU3u8w!9 ssh deploy@host.example.com",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "MTOtKwqAnE#6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "curl -u admin:[REDACTED:SENSITIVE_FIELD] https://api.example.com/v1/status",
+   "id": "pw_curl_user",
+   "input": "curl -u admin:MTOtKwqAnE#6 https://api.example.com/v1/status",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "VVdRegHEG5*1"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "POST /login?username=admin&password=[REDACTED:SENSITIVE_FIELD]&next=/home",
+   "id": "pw_query_param",
+   "input": "POST /login?username=admin&password=VVdRegHEG5*1&next=%2Fhome",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "YdQmvujHmb#6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "jdbc:mysql://db:3306/app?user=root&password=[REDACTED:SENSITIVE_FIELD]&useSSL=false",
+   "id": "pw_jdbc",
+   "input": "jdbc:mysql://db:3306/app?user=root&password=YdQmvujHmb#6&useSSL=false",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "G7qidZIZBg%6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "Server=db;Database=app;Uid=sa;Pwd=[REDACTED:SENSITIVE_FIELD];Encrypt=yes",
+   "id": "pw_odbc",
+   "input": "Server=db;Database=app;Uid=sa;Pwd=G7qidZIZBg%6;Encrypt=yes",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "QGU1Y5jhAh%1"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "pwd": "[REDACTED:SENSITIVE_FIELD]",
+    "user": "admin"
+   },
+   "id": "pw_json_pwd",
+   "input": {
+    "pwd": "QGU1Y5jhAh%1",
+    "user": "admin"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "WkVByQlqjA#2"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "pass": "[REDACTED:SENSITIVE_FIELD]",
+    "user": "admin"
+   },
+   "id": "pw_json_pass",
+   "input": {
+    "pass": "WkVByQlqjA#2",
+    "user": "admin"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "rJTbPmpzvb!6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "passphrase": "[REDACTED:SENSITIVE_FIELD]"
+   },
+   "id": "pw_json_passphrase",
+   "input": {
+    "passphrase": "rJTbPmpzvb!6"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "RZemZ35LkrbC6DAWG5JpvpBZ7SuvKPlGf7FLwkMf"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "client_id": "app-123",
+    "client_secret": "[REDACTED:SENSITIVE_FIELD]"
+   },
+   "id": "pw_json_client_secret",
+   "input": {
+    "client_id": "app-123",
+    "client_secret": "RZemZ35LkrbC6DAWG5JpvpBZ7SuvKPlGf7FLwkMf"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "oNN51ow7TB9yohPVMfof44bQ7y3sLvtz"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "token": "[REDACTED:SENSITIVE_FIELD]"
+   },
+   "id": "pw_json_token",
+   "input": {
+    "token": "oNN51ow7TB9yohPVMfof44bQ7y3sLvtz"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "eEFapB7a7Jsh21FGgfgO858p17IixNBT"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "auth": "[REDACTED:SENSITIVE_FIELD]"
+   },
+   "id": "pw_json_auth",
+   "input": {
+    "auth": "eEFapB7a7Jsh21FGgfgO858p17IixNBT"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "oCHE3A2MDili36NVfYIZ64dl"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "secret": "[REDACTED:SENSITIVE_FIELD]"
+   },
+   "id": "pw_json_secret",
+   "input": {
+    "secret": "oCHE3A2MDili36NVfYIZ64dl"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "\"pin\":\"4821\""
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "pin": "[REDACTED:SENSITIVE_FIELD]",
+    "user": "u1"
+   },
+   "id": "pw_json_pin",
+   "input": {
+    "pin": "4821",
+    "user": "u1"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "Fa8h1l76rs%1"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "env": [
+     {
+      "name": "LOG_LEVEL",
+      "value": "debug"
+     },
+     {
+      "name": "DB_PASSWORD",
+      "value": "[REDACTED:SENSITIVE_FIELD]"
+     }
+    ]
+   },
+   "id": "pw_json_name_value_pair",
+   "input": {
+    "env": [
+     {
+      "name": "LOG_LEVEL",
+      "value": "debug"
+     },
+     {
+      "name": "DB_PASSWORD",
+      "value": "Fa8h1l76rs%1"
+     }
+    ]
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "ng4iTSjpbH%6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "request body: {\"password\":\"[REDACTED:SENSITIVE_FIELD]\",\"user\":\"admin\"} sent",
+   "id": "pw_json_in_text",
+   "input": "request body: {\"password\":\"ng4iTSjpbH%6\",\"user\":\"admin\"} sent",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "Bp6PvO4fG8#1"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "payload=\"{\\\"password\\\":\\\"[REDACTED:SENSITIVE_FIELD]\\\",\\\"user\\\":\\\"admin\\\"}\"",
+   "id": "pw_json_in_text_escaped",
+   "input": "payload=\"{\\\"password\\\":\\\"Bp6PvO4fG8#1\\\",\\\"user\\\":\\\"admin\\\"}\"",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "oUMYBZPTCO%5"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "body": "{\"password\":\"[REDACTED:SENSITIVE_FIELD]\",\"user\":\"admin\"}"
+   },
+   "id": "pw_json_string_inside_json",
+   "input": {
+    "body": "{\"password\":\"oUMYBZPTCO%5\",\"user\":\"admin\"}"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "nmV9o0RZNm*3"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "conn = connect(host=\"db\", user=\"app\", passwd=\"[REDACTED:SENSITIVE_FIELD]\")",
+   "id": "pw_python_kwarg",
+   "input": "conn = connect(host=\"db\", user=\"app\", passwd=\"nmV9o0RZNm*3\")",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "uzqIbejTYR#3"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "requests.get(url, auth=(\"svc\", \"[REDACTED:SENSITIVE_FIELD]\"))",
+   "id": "pw_call_pair",
+   "input": "requests.get(url, auth=(\"svc\", \"uzqIbejTYR#3\"))",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "Kb2Nfe2HNB*3"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "<config><user>app</user><password>[REDACTED:SENSITIVE_FIELD]</password></config>",
+   "id": "pw_xml",
+   "input": "<config><user>app</user><password>Kb2Nfe2HNB*3</password></config>",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "Ujmv2Pj5PT%9"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "the password is [REDACTED:SENSITIVE_FIELD] for now",
+   "id": "pw_prose_is",
+   "input": "the password is Ujmv2Pj5PT%9 for now",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ngruFrhabeYtNj4UuvQ4W8FecVWsN1eX5WWNKxxC"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "aws configure set aws_secret_access_key [REDACTED:SENSITIVE_FIELD]",
+   "id": "pw_spaced_label",
+   "input": "aws configure set aws_secret_access_key ngruFrhabeYtNj4UuvQ4W8FecVWsN1eX5WWNKxxC",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "J61kFvy48qLqnfFOjMeRN5wQp99x0Jq5RqczdUz2"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "name": "hook",
+    "signing_secret_v2": "[REDACTED:SENSITIVE_FIELD]"
+   },
+   "id": "entropy_under_secret_name",
+   "input": {
+    "name": "hook",
+    "signing_secret_v2": "J61kFvy48qLqnfFOjMeRN5wQp99x0Jq5RqczdUz2"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "KOGfzhlzHQNpkNgnwNDUWx39epmjpjgxF3p4TeqXFbrS"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "SECRET_VALUE_FOR_SIGNING=[REDACTED:SENSITIVE_FIELD]",
+   "id": "entropy_qualified_name",
+   "input": "SECRET_VALUE_FOR_SIGNING=KOGfzhlzHQNpkNgnwNDUWx39epmjpjgxF3p4TeqXFbrS",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "password = os.environ[\"DB_PASSWORD\"]",
+   "id": "pw_code_reference",
+   "input": "password = os.environ[\"DB_PASSWORD\"]",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "password = getpass.getpass(\"Password: \")",
+   "id": "pw_code_getpass",
+   "input": "password = getpass.getpass(\"Password: \")",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "password: <your-password-here>",
+   "id": "pw_placeholder",
+   "input": "password: <your-password-here>",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "DB_PASSWORD=${DB_PASSWORD}",
+   "id": "pw_env_reference",
+   "input": "DB_PASSWORD=${DB_PASSWORD}",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "password": {
+     "minLength": 8,
+     "type": "string"
+    }
+   },
+   "id": "pw_schema",
+   "input": {
+    "password": {
+     "minLength": 8,
+     "type": "string"
+    }
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "password must be at least 8 characters",
+   "id": "pw_policy_prose",
+   "input": "password must be at least 8 characters",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "secretName: db-credentials",
+   "id": "pw_secret_name_yaml",
+   "input": "secretName: db-credentials",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "SyntaxError: Unexpected token u in JSON at position 0",
+   "id": "pw_token_error",
+   "input": "SyntaxError: Unexpected token u in JSON at position 0",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "max_tokens=4096 temperature=2 total_tokens: 1832",
+   "id": "pw_max_tokens",
+   "input": "max_tokens=4096 temperature=2 total_tokens: 1832",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "items": 3,
+    "next_page_token": "cursor_page_2_abc"
+   },
+   "id": "pw_next_page_token",
+   "input": {
+    "items": 3,
+    "next_page_token": "cursor_page_2_abc"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "primary_key=id foreign_key=user_id sort_key=created_at",
+   "id": "pw_primary_key",
+   "input": "primary_key=id foreign_key=user_id sort_key=created_at",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "bucket": "example",
+    "key": "reports/2024/q3-final.csv"
+   },
+   "id": "pw_key_is_object_path",
+   "input": {
+    "bucket": "example",
+    "key": "reports/2024/q3-final.csv"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "status_code=200 error_code=E_CONNECTION_REFUSED exit code: 137",
+   "id": "pw_error_code",
+   "input": "status_code=200 error_code=E_CONNECTION_REFUSED exit code: 137",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "Secret Santa: pick a name from the hat by Friday",
+   "id": "pw_secret_santa",
+   "input": "Secret Santa: pick a name from the hat by Friday",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "mysql -u root -p -h localhost",
+   "id": "pw_mysql_prompt_flag",
+   "input": "mysql -u root -p -h localhost",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "docker run -p 8080:80 -u 1000:1000 nginx",
+   "id": "pw_docker_ports",
+   "input": "docker run -p 8080:80 -u 1000:1000 nginx",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "ssh -p 2222 host.example.com",
+   "id": "pw_ssh_port",
+   "input": "ssh -p 2222 host.example.com",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "auth": true,
+    "password_required": true,
+    "token_count": 18234
+   },
+   "id": "pw_boolean",
+   "input": {
+    "auth": true,
+    "password_required": true,
+    "token_count": 18234
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "Qv7rTz2mWk9pLx"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "INSERT INTO users (login, password, role) VALUES ('jsmith', '[REDACTED:SENSITIVE_FIELD]', 'admin');",
+   "id": "pw_sql_insert",
+   "input": "INSERT INTO users (login, password, role) VALUES ('jsmith', 'Qv7rTz2mWk9pLx!q', 'admin');",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "INSERT INTO orders (id, sku, qty) VALUES (42, 'AB-1234', 3);",
+   "id": "pw_sql_insert_plain",
+   "input": "INSERT INTO orders (id, sku, qty) VALUES (42, 'AB-1234', 3);",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "SELECT password_hash FROM users WHERE token_expires_at < now()",
+   "id": "pw_sql_column",
+   "input": "SELECT password_hash FROM users WHERE token_expires_at < now()",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "9f7b908388d7111a5d74041f37a7ddf1616c84598f3e112b28a70d004d558543"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "PRIVATE_KEY=[REDACTED:EVM_PRIVKEY]",
+   "id": "wallet_private_key_env",
+   "input": "PRIVATE_KEY=9f7b908388d7111a5d74041f37a7ddf1616c84598f3e112b28a70d004d558543",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "672ae8a0b5c037ee99a466aa6db0d4a0be971b747bf50cb1aca15b583127c363"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "forge script Deploy --private-key 0x[REDACTED:EVM_PRIVKEY] --broadcast",
+   "id": "wallet_private_key_flag",
+   "input": "forge script Deploy --private-key 0x672ae8a0b5c037ee99a466aa6db0d4a0be971b747bf50cb1aca15b583127c363 --broadcast",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "1967137c33d1cce7fba69e76ddf59c9ad12bde6b27bdc0d4e29e0f8c602fadd6"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "leaked [REDACTED:EVM_PRIVKEY] in the deploy log",
+   "id": "wallet_bare_0x_in_sentence",
+   "input": "leaked 0x1967137c33d1cce7fba69e76ddf59c9ad12bde6b27bdc0d4e29e0f8c602fadd6 in the deploy log",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "a0aed218ec40744d8996fd6ce35989dfd08f5d3c5ec960033ad20e6a18b13eb8"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "address": "0x279f450baadc5070e29a12c244fd3ade904177c2",
+    "private_key": "[REDACTED:EVM_PRIVKEY]"
+   },
+   "id": "wallet_json_private_key",
+   "input": {
+    "address": "0x279f450baadc5070e29a12c244fd3ade904177c2",
+    "private_key": "0xa0aed218ec40744d8996fd6ce35989dfd08f5d3c5ec960033ad20e6a18b13eb8"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "xprvw1hbpiWDz7DsiMcxJkxDtiyxMAV644mYovdtT9VgeP7y5pxzgGQ6rnmCqBg5mAwCP2k9CxqwfymDdFWgLDC9AoaVVUesMRuugfKgzndmzAt"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "master: [REDACTED:HD_WALLET_KEY]",
+   "id": "wallet_xprv",
+   "input": "master: xprvw1hbpiWDz7DsiMcxJkxDtiyxMAV644mYovdtT9VgeP7y5pxzgGQ6rnmCqBg5mAwCP2k9CxqwfymDdFWgLDC9AoaVVUesMRuugfKgzndmzAt",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "5J7woVrrKprUzyFPNVr8svKMm7HmTzCTZcK4WnztXcAEt7BV6kH"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "wif=[REDACTED:BTC_WIF_KEY]",
+   "id": "wallet_wif",
+   "input": "wif=5J7woVrrKprUzyFPNVr8svKMm7HmTzCTZcK4WnztXcAEt7BV6kH",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "zhgHNEC4CphvUrgjVGZqFmhGgQajg4vsJFST5Qw4pqbQjPKESVye3fnC7m9qmJg63G3a1GE8PEkU85JnCPn2nFoF"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "SOLANA_PRIVATE_KEY=[REDACTED:SOLANA_PRIVKEY]",
+   "id": "wallet_solana_base58",
+   "input": "SOLANA_PRIVATE_KEY=zhgHNEC4CphvUrgjVGZqFmhGgQajg4vsJFST5Qw4pqbQjPKESVye3fnC7m9qmJg63G3a1GE8PEkU85JnCPn2nFoF",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "105,64,111,170,122,30,225,207"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "secretKey: [REDACTED:SOLANA_PRIVKEY]",
+   "id": "wallet_solana_byte_array",
+   "input": "secretKey: [105,64,111,170,122,30,225,207,231,197,255,206,107,36,7,4,218,169,20,104,42,197,178,212,177,230,44,66,54,25,145,246,131,59,56,185,186,248,152,246,217,185,247,77,19,254,64,82,65,241,164,161,4,163,210,6,225,159,249,73,188,27,38,72]",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "120,7,55,90,49,70,211,217"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "keypair": "[REDACTED:SOLANA_PRIVKEY]"
+   },
+   "id": "wallet_solana_keypair_json",
+   "input": {
+    "keypair": [
+     120,
+     7,
+     55,
+     90,
+     49,
+     70,
+     211,
+     217,
+     104,
+     109,
+     215,
+     140,
+     170,
+     68,
+     94,
+     251,
+     158,
+     129,
+     169,
+     221,
+     124,
+     63,
+     232,
+     121,
+     18,
+     72,
+     246,
+     88,
+     226,
+     225,
+     134,
+     36,
+     21,
+     52,
+     247,
+     104,
+     107,
+     112,
+     165,
+     30,
+     187,
+     227,
+     80,
+     216,
+     254,
+     93,
+     14,
+     212,
+     185,
+     132,
+     129,
+     115,
+     118,
+     160,
+     254,
+     239,
+     155,
+     190,
+     149,
+     240,
+     154,
+     5,
+     144,
+     198
+    ]
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "half elevator ahead time"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "recovery phrase: [REDACTED:SEED_PHRASE]",
+   "id": "seed_spaces",
+   "input": "recovery phrase: half elevator ahead time apple vessel zebra mail obey drive grape six",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "more green treat manual"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "[REDACTED:SEED_PHRASE]",
+   "id": "seed_24_words",
+   "input": "more green treat manual slot brick inhale ball goat coil ocean loan print purchase mimic illegal hero ship tilt black flat claim fun nature",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "push-lottery-jeans-lobster"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "[REDACTED:SEED_PHRASE]",
+   "id": "seed_hyphenated",
+   "input": "push-lottery-jeans-lobster-extra-misery-frozen-hat-layer-lottery-economy-task",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "include, problem, aunt, success"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "words: [REDACTED:SEED_PHRASE]",
+   "id": "seed_commas",
+   "input": "words: include, problem, aunt, success, federal, razor, swarm, drill, belt, call, found, exchange",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "1. day\n2. favorite"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "1. [REDACTED:SEED_PHRASE]",
+   "id": "seed_numbered_lines",
+   "input": "1. day\n2. favorite\n3. evidence\n4. caught\n5. symbol\n6. please\n7. vicious\n8. lunar\n9. lecture\n10. hip\n11. armor\n12. hub",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "- panel\n- price"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "- [REDACTED:SEED_PHRASE]",
+   "id": "seed_bulleted",
+   "input": "- panel\n- price\n- entry\n- nothing\n- word\n- review\n- cactus\n- judge\n- bring\n- replace\n- atom\n- relax",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "emerge push turkey buddy"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "[REDACTED:SEED_PHRASE]",
+   "id": "seed_across_lines",
+   "input": "emerge push turkey buddy\nraise please unable unusual\nclever street claw hunt",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "puzzle | submit | marine"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "| [REDACTED:SEED_PHRASE] |",
+   "id": "seed_table",
+   "input": "| puzzle | submit | marine | era | use | misery |\n| valley | table | garlic | enable | survey | van |",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "\"fix\",\"squeeze\",\"derive\""
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "mnemonic_words": "[REDACTED:SEED_PHRASE]"
+   },
+   "id": "seed_json_array",
+   "input": {
+    "mnemonic_words": [
+     "fix",
+     "squeeze",
+     "derive",
+     "trigger",
+     "fine",
+     "general",
+     "lounge",
+     "illegal",
+     "donor",
+     "stool",
+     "shed",
+     "visa"
+    ]
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "\"roof\",\"grain\",\"act\""
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "items": "[REDACTED:SEED_PHRASE]"
+   },
+   "id": "seed_json_array_unlabelled",
+   "input": {
+    "items": [
+     "roof",
+     "grain",
+     "act",
+     "warfare",
+     "build",
+     "pretty",
+     "cinnamon",
+     "leaf",
+     "garage",
+     "smooth",
+     "original",
+     "special"
+    ]
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "sent 2 ETH to 0xc91c35ce1d5937ac68d69bc8a7c5194fa0d1c1e5 from the treasury",
+   "id": "wallet_public_address",
+   "input": "sent 2 ETH to 0xc91c35ce1d5937ac68d69bc8a7c5194fa0d1c1e5 from the treasury",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "transaction 0xecef360e589a7ae6e7a00bb8cba4699c38b03d1bacac60665c59f22cc8a8f19f confirmed in block 19000000",
+   "id": "wallet_tx_hash_sentence",
+   "input": "transaction 0xecef360e589a7ae6e7a00bb8cba4699c38b03d1bacac60665c59f22cc8a8f19f confirmed in block 19000000",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "9f3a6c1e5b7d2048e6a1c3f5b7d9e0f2"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "timeout broadcasting tx with [REDACTED:EVM_PRIVKEY]",
+   "id": "wallet_key_after_with",
+   "input": "timeout broadcasting tx with 0x9f3a6c1e5b7d2048e6a1c3f5b7d9e0f2a4c6e8b0d2f4a6c8e0b2d4f6a8c0e2f4",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "blockNumber": 19000000,
+    "hash": "0x67f8b2865d7a285cc4c19e70df755445be3e83ffbc47231560cf7a631da784b4",
+    "status": "0x1"
+   },
+   "id": "wallet_tx_hash_field",
+   "input": {
+    "blockNumber": 19000000,
+    "hash": "0x67f8b2865d7a285cc4c19e70df755445be3e83ffbc47231560cf7a631da784b4",
+    "status": "0x1"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "transactions": [
+     "0xb694deb779caac0659ebb71f6fea233852c3d4af33452d8ef32d3fee2b2efd63",
+     "0x740adc0e1cbbb085784d62ffa97f56bff79d84b2481dcc246dbd1c62dc48eb9b"
+    ]
+   },
+   "id": "wallet_tx_hash_array",
+   "input": {
+    "transactions": [
+     "0xb694deb779caac0659ebb71f6fea233852c3d4af33452d8ef32d3fee2b2efd63",
+     "0x740adc0e1cbbb085784d62ffa97f56bff79d84b2481dcc246dbd1c62dc48eb9b"
+    ]
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "blockHash": "0x7fce09df48d118d0b13b05851cd8ffce2a6f7089160ea1e8b6304ba15a51510f",
+    "parentHash": "0x3f992b1ff3633fda0fbd9135793bbcaa18cdd97ad44fb3f3119b0afc7508a40b"
+   },
+   "id": "wallet_block_hash",
+   "input": {
+    "blockHash": "0x7fce09df48d118d0b13b05851cd8ffce2a6f7089160ea1e8b6304ba15a51510f",
+    "parentHash": "0x3f992b1ff3633fda0fbd9135793bbcaa18cdd97ad44fb3f3119b0afc7508a40b"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "payer ZML1FJjAWstipc5MfVweoi2Cc5jb44miLZW1e7NHz7K9 signed",
+   "id": "wallet_solana_address",
+   "input": "payer ZML1FJjAWstipc5MfVweoi2Cc5jb44miLZW1e7NHz7K9 signed",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "signature": "if7WAFx9dNuibgoaKYeP993nAYzZuBXDx7Y4vNKLg4BNKBQVCT9avcq5UvE8Ar4y9Ep38zxx9w48cTZVyGumTfAx",
+    "slot": 250000000
+   },
+   "id": "wallet_solana_signature",
+   "input": {
+    "signature": "if7WAFx9dNuibgoaKYeP993nAYzZuBXDx7Y4vNKLg4BNKBQVCT9avcq5UvE8Ar4y9Ep38zxx9w48cTZVyGumTfAx",
+    "slot": 250000000
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "pay bc1qvhthsc348hz7qwqlkfm5ns0td3zhzuj7trwyc5",
+   "id": "wallet_btc_address",
+   "input": "pay bc1qvhthsc348hz7qwqlkfm5ns0td3zhzuj7trwyc5",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "xpubkqEVdPw12Q8rzHAtiABSnfkzTqE9oZDES5SZWDnffxBeVMBR512TKzwmUPVVkXe2tXJvp8jC8BgQyjgYkbQSDmvAPpLo7jMNMVAUK3PYM3G",
+   "id": "wallet_xpub",
+   "input": "xpubkqEVdPw12Q8rzHAtiABSnfkzTqE9oZDES5SZWDnffxBeVMBR512TKzwmUPVVkXe2tXJvp8jC8BgQyjgYkbQSDmvAPpLo7jMNMVAUK3PYM3G",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "apple, banana, cherry, orange, lemon, potato, tomato, onion, garlic, pepper, olive, bread",
+   "id": "seed_food_list",
+   "input": "apple, banana, cherry, orange, lemon, potato, tomato, onion, garlic, pepper, olive, bread",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "the quick brown fox can jump over the lazy dog and then rest under the old tree",
+   "id": "seed_ordinary_sentence",
+   "input": "the quick brown fox can jump over the lazy dog and then rest under the old tree",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "data:image/png;base64,xVfKdLv/ZbZfiAugQcF1sayL00RQM02SaG6kSSiut+zFGzF5FWSu8He9f2afgtTdRQhsNaf0QdBluK+H3ngf+SkjPKJDBPM4NrGObUd4hhsosUu0j000VFYgNDsocBt/9x9XYGWoDbtA2YfP6ThYOl1bO5isxfUZQNdkWpNX1NlR1YF/SXpvaEqRJpmQ/9Hx45TFx8KyPRIVATEKEYxaI/ZOSv9fvDnHUW6nQqafub/8WieSs07Uc50AESlpsXqvwcBb+y+SzoffJ/QE0RjK129GSDH30Ez5fTwFPe2HCyWKKKLuLrTiIAjccSqLnYHntBwrtPQcJKYVKHX779MiuDmHiyVdAr7hgO2bGYfsowqtaupH9yAx8xAqWho3a2BCnI2+LtNURXdILaYtzAXzfVhs1T==",
+   "id": "wallet_key_marker_in_image",
+   "input": "data:image/png;base64,xVfKdLv/ZbZfiAugQcF1sayL00RQM02SaG6kSSiut+zFGzF5FWSu8He9f2afgtTdRQhsNaf0QdBluK+H3ngf+SkjPKJDBPM4NrGObUd4hhsosUu0j000VFYgNDsocBt/9x9XYGWoDbtA2YfP6ThYOl1bO5isxfUZQNdkWpNX1NlR1YF/SXpvaEqRJpmQ/9Hx45TFx8KyPRIVATEKEYxaI/ZOSv9fvDnHUW6nQqafub/8WieSs07Uc50AESlpsXqvwcBb+y+SzoffJ/QE0RjK129GSDH30Ez5fTwFPe2HCyWKKKLuLrTiIAjccSqLnYHntBwrtPQcJKYVKHX779MiuDmHiyVdAr7hgO2bGYfsowqtaupH9yAx8xAqWho3a2BCnI2+LtNURXdILaYtzAXzfVhs1T==",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "ghp_MpW2tgHuDtgxrnWCxcll2cpEzAo9aUDwaBhH",
+    "dG9rZW49Z2hwX01wVzJ0Z0h1RHRneHJuV0N4Y2xsMmNwRXpBbzlhVUR3YUJoSA=="
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "echo [REDACTED:ENCODED_SECRET] | base64 -d",
+   "id": "enc_base64_token",
+   "input": "echo dG9rZW49Z2hwX01wVzJ0Z0h1RHRneHJuV0N4Y2xsMmNwRXpBbzlhVUR3YUJoSA== | base64 -d",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "eyJwYXNzd29yZCI6ICJuVHFkRFVQbjZFITUiLCAidXNlciI6ICJhZG1pbiJ9"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "blob": "[REDACTED:ENCODED_SECRET]"
+   },
+   "id": "enc_base64_json",
+   "input": {
+    "blob": "eyJwYXNzd29yZCI6ICJuVHFkRFVQbjZFITUiLCAidXNlciI6ICJhZG1pbiJ9"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "sk_live_FooHX7RVTSbRkOS3WGhrFNOB"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "redirect?next=key=[REDACTED:API_KEY]&x=1",
+   "id": "enc_percent_token",
+   "input": "redirect?next=key%3Dsk_live_FooHX7RVTSbRkOS3WGhrFNOB%26x%3D1",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "first.last%40example.com"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "GET /invite?to=[REDACTED:EMAIL]",
+   "id": "enc_percent_email",
+   "input": "GET /invite?to=first.last%40example.com",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "414b49414e503743465141564a504e41564f4f42"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "hex dump [REDACTED:ENCODED_SECRET]",
+   "id": "enc_hex_token",
+   "input": "hex dump 414b49414e503743465141564a504e41564f4f42",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "note dGhlIHF1YXJ0ZXJseSByZXBvcnQgaXMgcmVhZHkgZm9yIHJldmlldw==",
+   "id": "enc_base64_plain_text",
+   "input": "note dGhlIHF1YXJ0ZXJseSByZXBvcnQgaXMgcmVhZHkgZm9yIHJldmlldw==",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "q=hello%20world%21&lang=en",
+   "id": "enc_percent_plain",
+   "input": "q=hello%20world%21&lang=en",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "first.last+tag@mail.example.org"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "contact [REDACTED:EMAIL] for access",
+   "id": "pii_email",
+   "input": "contact first.last+tag@mail.example.org for access",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "dana@example.com"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "owner": {
+     "email": "[REDACTED:EMAIL]",
+     "role": "admin"
+    }
+   },
+   "id": "pii_email_json",
+   "input": {
+    "owner": {
+     "email": "dana@example.com",
+     "role": "admin"
+    }
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "123-45-6789"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "SSN [REDACTED:SSN] on file",
+   "id": "pii_ssn_dashes",
+   "input": "SSN 123-45-6789 on file",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "123456789"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "ssn: [REDACTED:SSN]",
+   "id": "pii_ssn_labelled_plain",
+   "input": "ssn: 123456789",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "4987996115742098"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "card [REDACTED:CREDIT_CARD] declined",
+   "id": "pii_card_plain",
+   "input": "card 4987996115742098 declined",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "5132 8600 0743 5420"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "paid with [REDACTED:CREDIT_CARD]",
+   "id": "pii_card_spaces",
+   "input": "paid with 5132 8600 0743 5420",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "4913.9230.2562.9263"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "paid with [REDACTED:CREDIT_CARD]",
+   "id": "pii_card_dots",
+   "input": "paid with 4913.9230.2562.9263",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "3719-182627-82331"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "amex [REDACTED:CREDIT_CARD]",
+   "id": "pii_card_amex",
+   "input": "amex 3719-182627-82331",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "4418813755036021"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": {
+    "card_number": "[REDACTED:CREDIT_CARD]"
+   },
+   "id": "pii_card_json_number",
+   "input": {
+    "card_number": "4418813755036021"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [
+    "555-0142"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "call [REDACTED:PHONE] after 5pm",
+   "id": "pii_phone_us",
+   "input": "call +1 503-555-0142 after 5pm",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "7700 900123"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "mobile [REDACTED:PHONE]",
+   "id": "pii_phone_international",
+   "input": "mobile +44 7700 900123",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "503-555-0142"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "phone: [REDACTED:PHONE]",
+   "id": "pii_phone_labelled",
+   "input": "phone: 503-555-0142",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "742 Evergreen Terrace"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "ship to [REDACTED:ADDRESS]",
+   "id": "pii_address_us",
+   "input": "ship to 742 Evergreen Terrace, Springfield, OR 97477",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "Box 1234"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "mail to [REDACTED:ADDRESS]",
+   "id": "pii_po_box",
+   "input": "mail to PO Box 1234, Portland, OR 97201",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "1234 5698 7654"
+   ],
+   "count": 1,
+   "expect": "scrub",
+   "expected": "IBAN [REDACTED:IBAN]",
+   "id": "pii_iban",
+   "input": "IBAN GB82 WEST 1234 5698 7654 32",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "/Users/you/"
+   ],
+   "count": 0,
+   "expect": "scrub",
+   "expected": "File \"/Users/[REDACTED:USER]/project/app.py\", line 12",
+   "id": "home_path_macos",
+   "input": "File \"/Users/you/project/app.py\", line 12",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "/home/user/"
+   ],
+   "count": 0,
+   "expect": "scrub",
+   "expected": "at /home/[REDACTED:USER]/work/app/src/index.js:10:5",
+   "id": "home_path_linux",
+   "input": "at /home/user/work/app/src/index.js:10:5",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "Users\\you\\"
+   ],
+   "count": 0,
+   "expect": "scrub",
+   "expected": "opened C:\\Users\\[REDACTED:USER]\\AppData\\Local\\app.log",
+   "id": "home_path_windows",
+   "input": "opened C:\\Users\\you\\AppData\\Local\\app.log",
+   "kind": "text"
+  },
+  {
+   "absent": [
+    "/Users/you/"
+   ],
+   "count": 0,
+   "expect": "scrub",
+   "expected": {
+    "cwd": "/Users/[REDACTED:USER]/project",
+    "tool": "bash"
+   },
+   "id": "home_path_json",
+   "input": {
+    "cwd": "/Users/you/project",
+    "tool": "bash"
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "order 4111-1111-1111-1112 shipped",
+   "id": "pii_card_bad_luhn",
+   "input": "order 4111-1111-1111-1112 shipped",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "ts=1700000000000 us=1765285440000000 build 20241015123456",
+   "id": "pii_long_number",
+   "input": "ts=1700000000000 us=1765285440000000 build 20241015123456",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "IMEI 490154203237518 registered",
+   "id": "pii_imei",
+   "input": "IMEI 490154203237518 registered",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "part no. 123-45-6789 in stock",
+   "id": "pii_part_number",
+   "input": "part no. 123-45-6789 in stock",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "npm install typescript@5.4.2 and pkg@1.2.3",
+   "id": "pii_version_at",
+   "input": "npm install typescript@5.4.2 and pkg@1.2.3",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "pushed to git@gitlab.example.com:team/app.git",
+   "id": "pii_git_at",
+   "input": "pushed to git@gitlab.example.com:team/app.git",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "latitude 37 longitude -122 zoom 12",
+   "id": "pii_coordinates",
+   "input": "latitude 37 longitude -122 zoom 12",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "2026-12-09 to 2026-12-14, 10:30-11:45",
+   "id": "pii_date_range",
+   "input": "2026-12-09 to 2026-12-14, 10:30-11:45",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "/usr/share/tools/bin and ~/notes.txt and /usr/local/bin and https://example.com/home/dashboard",
+   "id": "home_path_other_folders",
+   "input": "/usr/share/tools/bin and ~/notes.txt and /usr/local/bin and https://example.com/home/dashboard",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "2026-12-13T10:58:59Z INFO worker-7 export finished request_id=08395e889ed06d3a status=200 bytes=605395",
+   "id": "plain_log_line",
+   "input": "2026-12-13T10:58:59Z INFO worker-7 export finished request_id=08395e889ed06d3a status=200 bytes=605395",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "TypeError: cannot read properties of undefined (reading 'map')\n    at render (/srv/app/src/list.js:42:17)",
+   "id": "plain_stack_trace",
+   "input": "TypeError: cannot read properties of undefined (reading 'map')\n    at render (/srv/app/src/list.js:42:17)",
+   "kind": "text"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": {
+    "rows": [
+     {
+      "account": "acct_e8gxd6ncf10epf",
+      "id": 1,
+      "name": "Example Customer"
+     }
+    ],
+    "total": 1
+   },
+   "id": "plain_json_rows",
+   "input": {
+    "rows": [
+     {
+      "account": "acct_e8gxd6ncf10epf",
+      "id": 1,
+      "name": "Example Customer"
+     }
+    ],
+    "total": 1
+   },
+   "kind": "json"
+  },
+  {
+   "absent": [],
+   "count": 0,
+   "expect": "keep",
+   "expected": "- apple\n- banana\n- bread\n- butter\n- cheese\n- coffee\n- milk\n- onion\n- orange\n- pepper\n- rice\n- salt\n- sugar\n- tomato",
+   "id": "seed_long_bulleted_noun_list",
+   "input": "- apple\n- banana\n- bread\n- butter\n- cheese\n- coffee\n- milk\n- onion\n- orange\n- pepper\n- rice\n- salt\n- sugar\n- tomato",
+   "kind": "text"
+  }
+ ]
+}

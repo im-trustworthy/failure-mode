@@ -1,0 +1,71 @@
+services:
+  failuremode-hub:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    # The release workflow publishes this image for amd64 and arm64. "latest" is the newest
+    # full release. To stay on one release, set FAILUREMODE_IMAGE_TAG to its version, such
+    # as 0.1.0, or to a minor line, such as 0.1. `docker compose up --build` builds the image
+    # from this checkout instead of pulling it.
+    image: ghcr.io/im-trustworthy/failure-mode:${FAILUREMODE_IMAGE_TAG:-latest}
+    restart: unless-stopped
+    command:
+      - server
+      - --host
+      - 0.0.0.0
+      - --port
+      - "4319"
+      - --db
+      - /data/failuremode-hub.db
+      - --retention-days
+      - "90"
+      - --otlp-async
+    environment:
+      # Replace with strong >=20-char keys injected via your secrets manager in production.
+      FAILUREMODE_ADMIN_KEY: ${FAILUREMODE_ADMIN_KEY:?set FAILUREMODE_ADMIN_KEY (>=20 chars)}
+      # Key that local companions present when they upload. Leave unset to create sync keys on the Access screen instead.
+      FAILUREMODE_SYNC_API_KEY: ${FAILUREMODE_SYNC_API_KEY:-}
+      FAILUREMODE_DASHBOARD_URL: ${FAILUREMODE_DASHBOARD_URL:-https://failuremode.internal:8443}
+      FAILUREMODE_SLACK_OPERATOR_WEBHOOK_URL: ${FAILUREMODE_SLACK_OPERATOR_WEBHOOK_URL:-}
+      FAILUREMODE_SLACK_ENGINEERING_WEBHOOK_URL: ${FAILUREMODE_SLACK_ENGINEERING_WEBHOOK_URL:-}
+      FAILUREMODE_SLACK_SIGNING_SECRET: ${FAILUREMODE_SLACK_SIGNING_SECRET:-}
+      FAILUREMODE_CRITIC: ${FAILUREMODE_CRITIC:-deterministic}
+    volumes:
+      - failuremode-data:/data
+    expose:
+      - "4319"
+
+  caddy-tls:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - failuremode-hub
+    ports:
+      - "8443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+  prometheus:
+    image: prom/prometheus:v3.2.1
+    restart: unless-stopped
+    depends_on:
+      - failuremode-hub
+    ports:
+      - "9090:9090"
+    environment:
+      FAILUREMODE_ADMIN_KEY: ${FAILUREMODE_ADMIN_KEY:?set FAILUREMODE_ADMIN_KEY (>=20 chars)}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        umask 077
+        printf '%s' "$$FAILUREMODE_ADMIN_KEY" > /tmp/hub_api_key
+        exec /bin/prometheus --config.file=/etc/prometheus/prometheus.yml --storage.tsdb.path=/prometheus
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+
+volumes:
+  failuremode-data:
+  caddy-data:
+  caddy-config:

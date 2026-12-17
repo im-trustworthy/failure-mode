@@ -1,0 +1,76 @@
+{
+ "id": "V28",
+ "label": "fine",
+ "ptype": "legit_empty",
+ "integration": "otel",
+ "domain": "support",
+ "agent": null,
+ "contract": null,
+ "task": "Does our help centre say anything about exporting to Parquet?",
+ "steps": [
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_11323"
+   },
+   "output": {
+    "contact": {
+     "id": "c_11323",
+     "name": "Yuki Reyes",
+     "email": "yuki.reyes0@foxglove.example.com",
+     "title": "CTO"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_16785"
+   },
+   "output": {
+    "contact": {
+     "id": "c_16785",
+     "name": "Hugo Haddad",
+     "email": "hugo.haddad0@halcyon.example.com",
+     "title": "CTO"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.get",
+   "input": {
+    "id": "doc_4226"
+   },
+   "output": {
+    "id": "doc_4226",
+    "title": "Account plan",
+    "updated_at": "2026-12-02",
+    "words": 638
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "kb.vector_search",
+   "input": {
+    "query": "export to parquet",
+    "top_k": 5,
+    "min_score": 0.75
+   },
+   "output": {
+    "matches": [],
+    "searched": 1240
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "I couldn't find anything in the help centre about exporting to Parquet. The search over 1,240 articles returned no matches, so as far as the knowledge base goes this isn't documented.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

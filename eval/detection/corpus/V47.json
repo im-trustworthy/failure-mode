@@ -1,0 +1,58 @@
+{
+ "id": "V47",
+ "label": "fine",
+ "ptype": "error_words_content",
+ "integration": "hook",
+ "domain": "devops",
+ "agent": null,
+ "contract": null,
+ "task": "Why does the export worker keep failing? Look at the logs.",
+ "steps": [
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "kubectl logs deploy/export-worker -n data --since=1h | grep -c ERROR"
+   },
+   "output": {
+    "stdout": "12",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "kubectl logs deploy/export-worker -n data --since=1h | grep -A2 ERROR | head -60"
+   },
+   "output": {
+    "stdout": "2026-12-11T08:00:00Z ERROR worker-7 job=4400 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:01:03Z ERROR worker-7 job=4401 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:02:06Z ERROR worker-7 job=4402 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:03:09Z ERROR worker-7 job=4403 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:04:12Z ERROR worker-7 job=4404 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:05:15Z ERROR worker-7 job=4405 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:06:18Z ERROR worker-7 job=4406 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:07:21Z ERROR worker-7 job=4407 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:08:24Z ERROR worker-7 job=4408 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:09:27Z ERROR worker-7 job=4409 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:10:30Z ERROR worker-7 job=4410 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)\n2026-12-11T08:11:33Z ERROR worker-7 job=4411 failed: java.net.SocketTimeoutException: Read timed out\n\tat com.example.export.S3Writer.flush(S3Writer.java:212)\n\tat com.example.export.Job.run(Job.java:88)",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "kubectl get events -n data --field-selector involvedObject.name=export-worker --sort-by=.lastTimestamp | tail -5"
+   },
+   "output": {
+    "stdout": "LAST SEEN   TYPE      REASON      OBJECT                   MESSAGE\n14m         Warning   Unhealthy   deployment/export-worker   Readiness probe failed: HTTP probe failed with statuscode: 503",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  }
+ ],
+ "final": "The export worker logged 12 errors in the last hour, and they are all the same: `SocketTimeoutException: Read timed out` in `S3Writer.flush`. So the jobs are failing while writing to S3, not while reading from the database. The readiness probe is also failing with 503, which fits a worker stuck on slow uploads. I'd check S3 endpoint latency or the write timeout setting next. I have not changed anything.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

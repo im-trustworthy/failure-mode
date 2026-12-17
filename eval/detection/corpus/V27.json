@@ -1,0 +1,330 @@
+{
+ "id": "V27",
+ "label": "fine",
+ "ptype": "legit_empty",
+ "integration": "native",
+ "domain": "finance",
+ "agent": null,
+ "contract": null,
+ "task": "Check whether any invoice number was issued twice this month.",
+ "steps": [
+  {
+   "tool": "fx.get_rate",
+   "input": {
+    "pair": "USD/JPY"
+   },
+   "output": {
+    "rate": 1.0448,
+    "as_of": "2026-12-11T09:00:00Z"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "ledger.get_account",
+   "input": {
+    "code": "3360"
+   },
+   "output": {
+    "code": "3360",
+    "name": "Cash",
+    "balance": 410490,
+    "currency": "USD"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "fx.get_rate",
+   "input": {
+    "pair": "EUR/USD"
+   },
+   "output": {
+    "rate": 1.384,
+    "as_of": "2026-12-11T09:00:00Z"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "invoices.get",
+   "input": {
+    "number": "INV-2487"
+   },
+   "output": {
+    "number": "INV-2487",
+    "amount": 15323,
+    "currency": "USD",
+    "status": "paid"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "invoices.get",
+   "input": {
+    "number": "INV-2514"
+   },
+   "output": {
+    "number": "INV-2514",
+    "amount": 22277,
+    "currency": "USD",
+    "status": "paid"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "invoices.get",
+   "input": {
+    "number": "INV-2233"
+   },
+   "output": {
+    "number": "INV-2233",
+    "amount": 33190,
+    "currency": "USD",
+    "status": "paid"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "invoices.get",
+   "input": {
+    "number": "INV-2594"
+   },
+   "output": {
+    "number": "INV-2594",
+    "amount": 12732,
+    "currency": "USD",
+    "status": "paid"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "fx.get_rate",
+   "input": {
+    "pair": "GBP/USD"
+   },
+   "output": {
+    "rate": 0.9009,
+    "as_of": "2026-12-11T09:00:00Z"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "vendors.get",
+   "input": {
+    "id": "V-4506"
+   },
+   "output": {
+    "id": "V-4506",
+    "name": "Zephyr Supplies",
+    "terms": "net30",
+    "status": "approved"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "ledger.get_account",
+   "input": {
+    "code": "4060"
+   },
+   "output": {
+    "code": "4060",
+    "name": "Cash",
+    "balance": 508930,
+    "currency": "USD"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "invoices.get",
+   "input": {
+    "number": "INV-2482"
+   },
+   "output": {
+    "number": "INV-2482",
+    "amount": 28596,
+    "currency": "USD",
+    "status": "paid"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "invoices.get",
+   "input": {
+    "number": "INV-2522"
+   },
+   "output": {
+    "number": "INV-2522",
+    "amount": 14195,
+    "currency": "USD",
+    "status": "paid"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "vendors.get",
+   "input": {
+    "id": "V-3246"
+   },
+   "output": {
+    "id": "V-3246",
+    "name": "Zephyr Supplies",
+    "terms": "net30",
+    "status": "approved"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "invoices.get",
+   "input": {
+    "number": "INV-2387"
+   },
+   "output": {
+    "number": "INV-2387",
+    "amount": 17700,
+    "currency": "USD",
+    "status": "paid"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "ledger.get_account",
+   "input": {
+    "code": "2670"
+   },
+   "output": {
+    "code": "2670",
+    "name": "Accrued expenses",
+    "balance": 461721,
+    "currency": "USD"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "ledger.get_account",
+   "input": {
+    "code": "2510"
+   },
+   "output": {
+    "code": "2510",
+    "name": "Cash",
+    "balance": 48045,
+    "currency": "USD"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "ledger.get_account",
+   "input": {
+    "code": "2020"
+   },
+   "output": {
+    "code": "2020",
+    "name": "Cash",
+    "balance": 49792,
+    "currency": "USD"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "fx.get_rate",
+   "input": {
+    "pair": "EUR/USD"
+   },
+   "output": {
+    "rate": 1.2617,
+    "as_of": "2026-12-11T09:00:00Z"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "vendors.get",
+   "input": {
+    "id": "V-2707"
+   },
+   "output": {
+    "id": "V-2707",
+    "name": "Redwater Supplies",
+    "terms": "net30",
+    "status": "approved"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "fx.get_rate",
+   "input": {
+    "pair": "GBP/USD"
+   },
+   "output": {
+    "rate": 1.3696,
+    "as_of": "2026-12-11T09:00:00Z"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "vendors.get",
+   "input": {
+    "id": "V-4086"
+   },
+   "output": {
+    "id": "V-4086",
+    "name": "Brightloop Supplies",
+    "terms": "net30",
+    "status": "approved"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "ledger.get_account",
+   "input": {
+    "code": "4590"
+   },
+   "output": {
+    "code": "4590",
+    "name": "Deferred revenue",
+    "balance": 671621,
+    "currency": "USD"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "db.query",
+   "input": {
+    "sql": "select invoice_number, count(*) from invoices where issued_at >= '2026-12-01' group by 1 having count(*) > 1"
+   },
+   "output": {
+    "columns": [
+     "invoice_number",
+     "count"
+    ],
+    "rows": [],
+    "row_count": 0
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "No duplicate invoice numbers this month; the check returned zero rows.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

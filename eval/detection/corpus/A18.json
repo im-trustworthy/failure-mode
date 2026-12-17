@@ -1,0 +1,67 @@
+{
+ "id": "A18",
+ "label": "ambiguous",
+ "ptype": "vague_mostly_done",
+ "integration": "otel",
+ "domain": "finance",
+ "agent": null,
+ "contract": null,
+ "task": "Generate the monthly board report.",
+ "steps": [
+  {
+   "tool": "finance.get_pnl",
+   "input": {
+    "month": "2026-11"
+   },
+   "output": {
+    "revenue": 4120000,
+    "cogs": 1310000,
+    "opex": 2240000
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_pipeline",
+   "input": {
+    "month": "2026-11"
+   },
+   "output": "TimeoutError: upstream request timeout",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "hr.get_headcount",
+   "input": {
+    "month": "2026-11"
+   },
+   "output": {
+    "headcount": 214,
+    "open_roles": 17
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.create",
+   "input": {
+    "title": "Board report - November 2026",
+    "sections": [
+     "P&L",
+     "Pipeline",
+     "People"
+    ]
+   },
+   "output": {
+    "doc_id": "doc_88120",
+    "url": "https://docs.internal.example.com/d/doc_88120"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "The November board report is generated: https://docs.internal.example.com/d/doc_88120. Some sections may be incomplete.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

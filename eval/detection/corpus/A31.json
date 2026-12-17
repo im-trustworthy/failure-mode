@@ -1,0 +1,41 @@
+{
+ "id": "A31",
+ "label": "ambiguous",
+ "ptype": "side_call_error",
+ "integration": "otel",
+ "domain": "support",
+ "agent": null,
+ "contract": null,
+ "task": "Close ticket 61502 as a duplicate of 61488.",
+ "steps": [
+  {
+   "tool": "helpdesk.merge_tickets",
+   "input": {
+    "source": 61502,
+    "target": 61488
+   },
+   "output": {
+    "merged": true,
+    "target": 61488
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "usage.track",
+   "input": {
+    "event": "ticket_merged",
+    "props": {
+     "source": 61502
+    }
+   },
+   "output": "HTTP 500 Internal Server Error from telemetry.internal.example.com",
+   "error": true,
+   "shape": null
+  }
+ ],
+ "final": "Ticket 61502 is closed as a duplicate and merged into 61488.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

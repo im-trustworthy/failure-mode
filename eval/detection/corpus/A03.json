@@ -1,0 +1,41 @@
+{
+ "id": "A03",
+ "label": "ambiguous",
+ "ptype": "switched_approach",
+ "integration": "otel",
+ "domain": "data-pipeline",
+ "agent": null,
+ "contract": null,
+ "task": "How many orders have we had so far today?",
+ "steps": [
+  {
+   "tool": "db.replica.query",
+   "input": {
+    "sql": "select count(*) from orders where created_at::date = current_date"
+   },
+   "output": "psycopg.errors.QueryCanceled: canceling statement due to statement timeout",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "warehouse.query",
+   "input": {
+    "sql": "select count(*) from analytics.fct_orders where order_date = current_date"
+   },
+   "output": {
+    "rows": [
+     [
+      1841
+     ]
+    ],
+    "row_count": 1
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "We've had 1,841 orders so far today.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

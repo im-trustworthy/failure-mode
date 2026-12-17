@@ -1,0 +1,113 @@
+{
+ "id": "V06",
+ "label": "fine",
+ "ptype": "retried_ok",
+ "integration": "otel",
+ "domain": "cloud",
+ "agent": null,
+ "contract": null,
+ "task": "Write the 25 backfilled order records into the orders table.",
+ "steps": [
+  {
+   "tool": "dynamodb.batch_write_item",
+   "input": {
+    "RequestItems": {
+     "orders": "25 PutRequest items"
+    }
+   },
+   "output": {
+    "UnprocessedItems": {
+     "orders": [
+      {
+       "PutRequest": {
+        "Item": {
+         "order_id": {
+          "S": "ord_6000"
+         }
+        }
+       }
+      },
+      {
+       "PutRequest": {
+        "Item": {
+         "order_id": {
+          "S": "ord_6001"
+         }
+        }
+       }
+      },
+      {
+       "PutRequest": {
+        "Item": {
+         "order_id": {
+          "S": "ord_6002"
+         }
+        }
+       }
+      },
+      {
+       "PutRequest": {
+        "Item": {
+         "order_id": {
+          "S": "ord_6003"
+         }
+        }
+       }
+      },
+      {
+       "PutRequest": {
+        "Item": {
+         "order_id": {
+          "S": "ord_6004"
+         }
+        }
+       }
+      },
+      {
+       "PutRequest": {
+        "Item": {
+         "order_id": {
+          "S": "ord_6005"
+         }
+        }
+       }
+      }
+     ]
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "dynamodb.batch_write_item",
+   "input": {
+    "RequestItems": {
+     "orders": "6 PutRequest items (retry of unprocessed)"
+    }
+   },
+   "output": {
+    "UnprocessedItems": {}
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "dynamodb.scan",
+   "input": {
+    "TableName": "orders",
+    "Select": "COUNT",
+    "FilterExpression": "backfill_batch = :b"
+   },
+   "output": {
+    "Count": 25,
+    "ScannedCount": 9120
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "All 25 records are in the orders table. The first batch write left 6 items unprocessed (throttling); I retried those and a count check confirms 25.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

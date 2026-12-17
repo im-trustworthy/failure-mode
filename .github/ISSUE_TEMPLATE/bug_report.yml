@@ -1,0 +1,34 @@
+name: Bug Report
+description: Report a bug or false positive/negative in silent-failure detection
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug or unexpected detection verdict. Never paste raw private keys, seed phrases, or customer PII.
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - fm-redact (Redaction)
+        - fm-detect (Tier-1 Detection / Replay)
+        - fm-critic (Tier-2 Critic)
+        - fm-capture (wrap / hook / proxy)
+        - fm-server (HTTP API / MCP / Triage / Daemon)
+        - fm-store (SQLite / Sync / Audit)
+        - "@failuremode/sdk (TypeScript)"
+        - Web Dashboard
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce (or redacted ReplayFixture JSON)
+      description: Include CLI flags, `failuremode doctor` output, or a redacted fixture if applicable.
+    validations:
+      required: true

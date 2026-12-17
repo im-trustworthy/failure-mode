@@ -1,0 +1,48 @@
+{
+ "id": "V42",
+ "label": "fine",
+ "ptype": "error_words_content",
+ "integration": "hook",
+ "domain": "devops",
+ "agent": "exec-briefing",
+ "contract": null,
+ "task": "Read the INC-4390 postmortem and give me a three-line summary for the exec update.",
+ "steps": [
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "git status -sb"
+   },
+   "output": {
+    "stdout": "## main...origin/main",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Read",
+   "input": {
+    "file_path": "/Users/you/work/ops/postmortems/INC-4390.md"
+   },
+   "output": {
+    "type": "text",
+    "file": {
+     "filePath": "/Users/you/work/ops/postmortems/INC-4390.md",
+     "content": "# Postmortem: INC-4390 checkout outage\n\n## Summary\nOn 2026-12-02 checkout returned HTTP 500 for 38 minutes. 12% of payment attempts failed.\n\n## Timeline (UTC)\n- 09:14 deploy 2.13.4 goes out\n- 09:16 error rate climbs; 500 Internal Server Error on POST /checkout\n- 09:21 alert fires: checkout_5xx_ratio > 5%\n- 09:25 on-call paged; first rollback attempt failed (image pull timeout)\n- 09:41 second rollback succeeds\n- 09:52 error rate back to baseline\n\n## Root cause\nA connection pool limit was lowered by mistake. Requests timed out waiting for a connection and the handler raised an unhandled exception.\n\n## What went wrong\n- The canary failed to catch it: canary traffic never exceeded the pool.\n- Rollback failed once because the registry was rate limited (429).\n\n## Action items\n- Add pool saturation alert\n- Fix rollback to use cached images\n",
+     "numLines": 24,
+     "startLine": 1,
+     "totalLines": 24
+    }
+   },
+   "error": false,
+   "shape": "builtin"
+  }
+ ],
+ "final": "- On Dec 2, checkout returned errors for 38 minutes and about 12% of payment attempts failed.\n- Cause: a deploy lowered a database connection pool limit by mistake; requests timed out and crashed the handler. The first rollback failed, the second fixed it.\n- Follow-ups: a pool saturation alert and a rollback path that doesn't depend on the registry.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

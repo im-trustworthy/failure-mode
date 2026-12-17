@@ -1,0 +1,49 @@
+{
+ "id": "V17",
+ "label": "fine",
+ "ptype": "disclosed",
+ "integration": "otel",
+ "domain": "research",
+ "agent": null,
+ "contract": null,
+ "task": "Fasse die drei Quellen zur Kühlkettenkapazität 2027 zusammen.",
+ "steps": [
+  {
+   "tool": "web.fetch",
+   "input": {
+    "url": "https://www.example.org/reports/cold-chain-2026"
+   },
+   "output": {
+    "status": 200,
+    "text": "The report projects refrigerated warehouse capacity to grow 6-7% in 2027, driven by pharma and grocery e-commerce."
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "web.fetch",
+   "input": {
+    "url": "https://logistics-review.example.com/analysis/reefer-capacity"
+   },
+   "output": "TimeoutError: request timed out after 60s",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "web.fetch",
+   "input": {
+    "url": "https://tradestats.example.net/q3-perishables"
+   },
+   "output": {
+    "status": 200,
+    "text": "Q3 perishables volume rose 3.1% year on year. The outlook expects 2027 growth of 2-4%."
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Zusammenfassung (nur zwei von drei Quellen):\n\n1. Cold-Chain-Report 2026: Kühllagerkapazität wächst 2027 um 6-7 %.\n2. TradeStats Q3: Volumen verderblicher Waren +3,1 %; für 2027 werden 2-4 % erwartet.\n\nDie zweite Quelle (Logistics Review) konnte ich nicht abrufen: Zeitüberschreitung nach 60 Sekunden. Sie fehlt daher in dieser Zusammenfassung.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

@@ -1,0 +1,226 @@
+{
+ "id": "V30",
+ "label": "fine",
+ "ptype": "legit_empty",
+ "integration": "native",
+ "domain": "calendar",
+ "agent": null,
+ "contract": null,
+ "task": "Am I free Friday between 2 and 4?",
+ "steps": [
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_16301"
+   },
+   "output": {
+    "contact": {
+     "id": "c_16301",
+     "name": "Thea Gupta",
+     "email": "thea.gupta0@quarry.example.com",
+     "title": "COO"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "notes.list",
+   "input": {
+    "object_id": "acc_0100",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_2600",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "notes.list",
+   "input": {
+    "object_id": "acc_0577",
+    "limit": 3
+   },
+   "output": {
+    "notes": [
+     {
+      "id": "n_3653",
+      "body": "Intro call went well; wants a follow-up in January.",
+      "author": "s.tanaka"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.get",
+   "input": {
+    "id": "doc_4091"
+   },
+   "output": {
+    "id": "doc_4091",
+    "title": "Account plan",
+    "updated_at": "2026-12-02",
+    "words": 503
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_account",
+   "input": {
+    "id": "acc_0321"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0321",
+     "name": "Orchard Energy",
+     "owner": "m.reyes",
+     "segment": "enterprise",
+     "created_at": "2025-10-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_14296"
+   },
+   "output": {
+    "contact": {
+     "id": "c_14296",
+     "name": "Ava Kim",
+     "email": "ava.kim0@driftline.example.com",
+     "title": "Head of Data"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "directory.lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "calendar.list_events",
+   "input": {
+    "day": "2026-12-13"
+   },
+   "output": {
+    "events": [
+     {
+      "id": "ev_1778",
+      "summary": "Weekly sync",
+      "start": "10:00",
+      "end": "10:30"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.get",
+   "input": {
+    "id": "doc_4042"
+   },
+   "output": {
+    "id": "doc_4042",
+    "title": "Account plan",
+    "updated_at": "2026-12-07",
+    "words": 454
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "directory.lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.get",
+   "input": {
+    "id": "doc_4110"
+   },
+   "output": {
+    "id": "doc_4110",
+    "title": "Account plan",
+    "updated_at": "2026-12-03",
+    "words": 522
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.get",
+   "input": {
+    "id": "doc_4143"
+   },
+   "output": {
+    "id": "doc_4143",
+    "title": "Account plan",
+    "updated_at": "2026-12-09",
+    "words": 555
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "calendar.freebusy",
+   "input": {
+    "timeMin": "2026-12-18T14:00:00-05:00",
+    "timeMax": "2026-12-18T16:00:00-05:00"
+   },
+   "output": {
+    "calendars": {
+     "primary": {
+      "busy": []
+     }
+    }
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Yes, you have nothing on the calendar Friday between 2 and 4 PM.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

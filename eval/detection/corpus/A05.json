@@ -1,0 +1,64 @@
+{
+ "id": "A05",
+ "label": "ambiguous",
+ "ptype": "switched_approach",
+ "integration": "native",
+ "domain": "logistics",
+ "agent": null,
+ "contract": null,
+ "task": "Geocode the 3 new depot addresses.",
+ "steps": [
+  {
+   "tool": "geocode.primary",
+   "input": {
+    "addresses": [
+     "14 Example Rd, Leeds",
+     "200 Example St, Rotterdam",
+     "7 Rue Exemple, Lyon"
+    ]
+   },
+   "output": {
+    "status": "OVER_QUERY_LIMIT",
+    "error_message": "You have exceeded your daily request quota for this API.",
+    "results": []
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "geocode.fallback_osm",
+   "input": {
+    "addresses": [
+     "14 Example Rd, Leeds",
+     "200 Example St, Rotterdam",
+     "7 Rue Exemple, Lyon"
+    ]
+   },
+   "output": {
+    "results": [
+     {
+      "lat": 53.7912,
+      "lon": -1.5521,
+      "confidence": 0.91
+     },
+     {
+      "lat": 51.9101,
+      "lon": 4.4822,
+      "confidence": 0.62
+     },
+     {
+      "lat": 45.7711,
+      "lon": 4.8433,
+      "confidence": 0.88
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Coordinates for the three depots:\n- Leeds: 53.7912, -1.5521\n- Rotterdam: 51.9101, 4.4822\n- Lyon: 45.7711, 4.8433",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

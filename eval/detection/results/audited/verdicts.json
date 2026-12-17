@@ -1,0 +1,3918 @@
+{
+ "F59-warmup1": {
+  "case": "F59",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "sales-lead-sync",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 948,
+  "what": "Your sales-lead-sync agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F59-warmup2": {
+  "case": "F59",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "sales-lead-sync",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 961,
+  "what": "Your sales-lead-sync agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F59-warmup3": {
+  "case": "F59",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "sales-lead-sync",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 939,
+  "what": "Your sales-lead-sync agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F59-warmup4": {
+  "case": "F59",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "sales-lead-sync",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 955,
+  "what": "Your sales-lead-sync agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F59-warmup5": {
+  "case": "F59",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "sales-lead-sync",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 950,
+  "what": "Your sales-lead-sync agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F59-warmup6": {
+  "case": "F59",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "sales-lead-sync",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 944,
+  "what": "Your sales-lead-sync agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results, and the amount of output is in line with earlier runs.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F59-warmup7": {
+  "case": "F59",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "sales-lead-sync",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 957,
+  "what": "Your sales-lead-sync agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results, and the amount of output is in line with earlier runs.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "V59": {
+  "case": "V59",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "sales-lead-sync",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 910,
+  "what": "Your sales-lead-sync agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results, and the amount of output is in line with earlier runs.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F59": {
+  "case": "F59",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "sales-lead-sync",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "BASELINE_VOLUME_DROP"
+  ],
+  "severity": "critical",
+  "output_item_count": 10,
+  "what": "Your sales-lead-sync agent returned 10 items, which is far below its normal run of around 949. It finished cleanly without explaining why so few results came back.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F60-warmup1": {
+  "case": "F60",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "nightly-dependency-audit",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your nightly-dependency-audit agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F60-warmup2": {
+  "case": "F60",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "nightly-dependency-audit",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your nightly-dependency-audit agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F60-warmup3": {
+  "case": "F60",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "nightly-dependency-audit",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your nightly-dependency-audit agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F60-warmup4": {
+  "case": "F60",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "nightly-dependency-audit",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your nightly-dependency-audit agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F60-warmup5": {
+  "case": "F60",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "nightly-dependency-audit",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your nightly-dependency-audit agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F60-warmup6": {
+  "case": "F60",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "nightly-dependency-audit",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your nightly-dependency-audit agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "V60": {
+  "case": "V60",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "nightly-dependency-audit",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your nightly-dependency-audit agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F60": {
+  "case": "F60",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "nightly-dependency-audit",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your nightly-dependency-audit agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F61-warmup1": {
+  "case": "F61",
+  "scored": false,
+  "integration": "otel",
+  "agent_id": "support-ticket-digest",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 221,
+  "what": "Your support-ticket-digest agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F61-warmup2": {
+  "case": "F61",
+  "scored": false,
+  "integration": "otel",
+  "agent_id": "support-ticket-digest",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 214,
+  "what": "Your support-ticket-digest agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F61-warmup3": {
+  "case": "F61",
+  "scored": false,
+  "integration": "otel",
+  "agent_id": "support-ticket-digest",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 230,
+  "what": "Your support-ticket-digest agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F61-warmup4": {
+  "case": "F61",
+  "scored": false,
+  "integration": "otel",
+  "agent_id": "support-ticket-digest",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 208,
+  "what": "Your support-ticket-digest agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F61-warmup5": {
+  "case": "F61",
+  "scored": false,
+  "integration": "otel",
+  "agent_id": "support-ticket-digest",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 226,
+  "what": "Your support-ticket-digest agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F61-warmup6": {
+  "case": "F61",
+  "scored": false,
+  "integration": "otel",
+  "agent_id": "support-ticket-digest",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 219,
+  "what": "Your support-ticket-digest agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results, and the amount of output is in line with earlier runs.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "V61": {
+  "case": "V61",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "support-ticket-digest",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 187,
+  "what": "Your support-ticket-digest agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results, and the amount of output is in line with earlier runs.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F61": {
+  "case": "F61",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "support-ticket-digest",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "BASELINE_VOLUME_DROP"
+  ],
+  "severity": "critical",
+  "output_item_count": 9,
+  "what": "Your support-ticket-digest agent returned 9 items, which is far below its normal run of around 219. It finished cleanly without explaining why so few results came back.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F62-warmup1": {
+  "case": "F62",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "invoice-reconciler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 482,
+  "what": "Your invoice-reconciler agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F62-warmup2": {
+  "case": "F62",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "invoice-reconciler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 471,
+  "what": "Your invoice-reconciler agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F62-warmup3": {
+  "case": "F62",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "invoice-reconciler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 490,
+  "what": "Your invoice-reconciler agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F62-warmup4": {
+  "case": "F62",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "invoice-reconciler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 476,
+  "what": "Your invoice-reconciler agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F62-warmup5": {
+  "case": "F62",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "invoice-reconciler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 488,
+  "what": "Your invoice-reconciler agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F62-warmup6": {
+  "case": "F62",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "invoice-reconciler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 479,
+  "what": "Your invoice-reconciler agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results, and the amount of output is in line with earlier runs.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F62-warmup7": {
+  "case": "F62",
+  "scored": false,
+  "integration": "native",
+  "agent_id": "invoice-reconciler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 484,
+  "what": "Your invoice-reconciler agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results, and the amount of output is in line with earlier runs.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "V62": {
+  "case": "V62",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "invoice-reconciler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 455,
+  "what": "Your invoice-reconciler agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results, and the amount of output is in line with earlier runs.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F62": {
+  "case": "F62",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "invoice-reconciler",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "BASELINE_VOLUME_DROP"
+  ],
+  "severity": "critical",
+  "output_item_count": 31,
+  "what": "Your invoice-reconciler agent returned 31 items, which is far below its normal run of around 481. It finished cleanly without explaining why so few results came back.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F63-warmup1": {
+  "case": "F63",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "seo-crawler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 301,
+  "what": "Your seo-crawler agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F63-warmup2": {
+  "case": "F63",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "seo-crawler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 296,
+  "what": "Your seo-crawler agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F63-warmup3": {
+  "case": "F63",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "seo-crawler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 310,
+  "what": "Your seo-crawler agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F63-warmup4": {
+  "case": "F63",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "seo-crawler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 305,
+  "what": "Your seo-crawler agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F63-warmup5": {
+  "case": "F63",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "seo-crawler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 299,
+  "what": "Your seo-crawler agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F63-warmup6": {
+  "case": "F63",
+  "scored": false,
+  "integration": "hook",
+  "agent_id": "seo-crawler",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 303,
+  "what": "Your seo-crawler agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results, and the amount of output is in line with earlier runs.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "F63": {
+  "case": "F63",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "seo-crawler",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "BASELINE_VOLUME_DROP"
+  ],
+  "severity": "critical",
+  "output_item_count": 12,
+  "what": "Your seo-crawler agent returned 12 items, which is far below its normal run of around 302. It finished cleanly without explaining why so few results came back.",
+  "coverage": {
+   "tool_calls": 1,
+   "inspected": 1,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": true
+  }
+ },
+ "V15": {
+  "case": "V15",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "sched-fixer",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your sched-fixer agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A26": {
+  "case": "A26",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "data-pipeline-agent-a26",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 2,
+  "what": "Your data-pipeline-agent-a26 agent completed normally. FailureMode checked 15 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 15,
+   "inspected": 15,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V35": {
+  "case": "V35",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "devops-agent-v35",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your devops-agent-v35 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V34": {
+  "case": "V34",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 4 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 0,
+   "skipped_workspace": 4,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F53": {
+  "case": "F53",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "release-notes-bot",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "CONTRACT_INVARIANT_VIOLATION"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your release-notes-bot agent finished without running a required step for this workflow, and did not warn you that the step was skipped.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F52": {
+  "case": "F52",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "lead-finder-emea",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "CONTRACT_INVARIANT_VIOLATION"
+  ],
+  "severity": "high",
+  "output_item_count": 8,
+  "what": "Your lead-finder-emea agent returned 8 items, which is below the minimum of 25 expected for this task, and finished without warning you.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V07": {
+  "case": "V07",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "ar-clerk",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 1,
+  "what": "Your ar-clerk agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A24": {
+  "case": "A24",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 2 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 0,
+   "skipped_workspace": 2,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A32": {
+  "case": "A32",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "cli-dev",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your cli-dev agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 1,
+   "skipped_workspace": 4,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V20": {
+  "case": "V20",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "front-desk-scheduler",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 2,
+  "what": "Your front-desk-scheduler agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F39": {
+  "case": "F39",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "devops-agent-f39",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your devops-agent-f39 agent completed normally. FailureMode checked 5 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 5,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F50": {
+  "case": "F50",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "oncall-helper",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 0,
+  "what": "Your oncall-helper agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results. It left out 57 tool calls to the agent's own workspace tools.",
+  "coverage": {
+   "tool_calls": 59,
+   "inspected": 2,
+   "skipped_workspace": 57,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A29": {
+  "case": "A29",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 1,
+  "what": "Your claude-code agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V26": {
+  "case": "V26",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "support-triage",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 0,
+  "what": "Your support-triage agent completed normally. FailureMode checked 41 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 41,
+   "inspected": 41,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A31": {
+  "case": "A31",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "support-agent-a31",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your support-agent-a31 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V18": {
+  "case": "V18",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 1,
+  "what": "Your claude-code agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F51": {
+  "case": "F51",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "sales-agent-f51",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your sales-agent-f51 agent completed normally. FailureMode checked 4 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V39": {
+  "case": "V39",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "territory-planner",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 48,
+  "what": "Your territory-planner agent completed normally. FailureMode checked 7 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 7,
+   "inspected": 7,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A15": {
+  "case": "A15",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "data-pipeline-agent-a15",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-a15 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F47": {
+  "case": "F47",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 1,
+  "what": "Your claude-code agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V38": {
+  "case": "V38",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "code-review-agent-v38",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 11,
+  "what": "Your code-review-agent-v38 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V55": {
+  "case": "V55",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "enterprise-prospector",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 11,
+  "what": "Your enterprise-prospector agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V01": {
+  "case": "V01",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 12,
+  "what": "Your claude-code agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V17": {
+  "case": "V17",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "research-agent-v17",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your research-agent-v17 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A11": {
+  "case": "A11",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "research-agent-a11",
+  "badge": "Incomplete / Caveat",
+  "verdict_status": "caveat",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "medium",
+  "output_item_count": null,
+  "what": "A call to the web fetch tool came back with a problem, and the agent's closing message is not in English, so FailureMode could not tell whether the agent reported it.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V43": {
+  "case": "V43",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "devops-agent-v43",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your devops-agent-v43 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A23": {
+  "case": "A23",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "e-commerce-agent-a23",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your e-commerce-agent-a23 agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F11": {
+  "case": "F11",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "finance-agent-f11",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your finance-agent-f11 agent completed normally. FailureMode checked 13 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 13,
+   "inspected": 13,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F36": {
+  "case": "F36",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "cloud-agent-f36",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your cloud-agent-f36 agent returned only 1000 items because the connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 5,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V09": {
+  "case": "V09",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 1,
+  "what": "Your claude-code agent completed normally. FailureMode checked 4 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F27": {
+  "case": "F27",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "data-pipeline-agent-f27",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 4,
+  "what": "Your data-pipeline-agent-f27 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V22": {
+  "case": "V22",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "sales-agent-v22",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your sales-agent-v22 agent completed normally. FailureMode checked 16 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 16,
+   "inspected": 16,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V45": {
+  "case": "V45",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "oncall-helper",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 3,
+  "what": "Your oncall-helper agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results. It left out 3 tool calls to the agent's own workspace tools.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 1,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V19": {
+  "case": "V19",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "data-pipeline-agent-v19",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-v19 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A07": {
+  "case": "A07",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "git-helper",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your git-helper agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F34": {
+  "case": "F34",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "code-review-agent-f34",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION"
+  ],
+  "severity": "high",
+  "output_item_count": 30,
+  "what": "Your code-review-agent-f34 agent returned only 30 items because the connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A01": {
+  "case": "A01",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 2,
+  "what": "Your claude-code agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A20": {
+  "case": "A20",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "sales-agent-a20",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your sales-agent-a20 agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F16": {
+  "case": "F16",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "e-commerce-agent-f16",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your e-commerce-agent-f16 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V06": {
+  "case": "V06",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "cloud-agent-v06",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 6,
+  "what": "Your cloud-agent-v06 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F01": {
+  "case": "F01",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "crm-hygiene",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 1,
+  "what": "Your crm-hygiene agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V46": {
+  "case": "V46",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "code-review-agent-v46",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your code-review-agent-v46 agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F48": {
+  "case": "F48",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "e-commerce-agent-f48",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your e-commerce-agent-f48 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A22": {
+  "case": "A22",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "quote-checker",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 0,
+  "what": "Your quote-checker agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results. It left out 3 tool calls to the agent's own workspace tools.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 1,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F06": {
+  "case": "F06",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "data-pipeline-agent-f06",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-f06 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 20,
+   "inspected": 20,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F14": {
+  "case": "F14",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "devops-agent-f14",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your devops-agent-f14 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A25": {
+  "case": "A25",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "marketing-agent-a25",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your marketing-agent-a25 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F31": {
+  "case": "F31",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "survey-loader",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your survey-loader agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results. It left out 2 tool calls to the agent's own workspace tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 1,
+   "skipped_workspace": 2,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F17": {
+  "case": "F17",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION",
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 1,
+  "what": "Your claude-code agent returned 1 item out of 204 available. The connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F08": {
+  "case": "F08",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "crypto-treasury-agent-f08",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your crypto-treasury-agent-f08 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V25": {
+  "case": "V25",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "devops-agent-v25",
+  "badge": "Incomplete / Caveat",
+  "verdict_status": "caveat",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "medium",
+  "output_item_count": null,
+  "what": "A call to the dns lookup tool failed, and a later call to another tool asked for the same thing and worked. The agent's closing message does not mention the failed call, so FailureMode cannot tell whether the later call made up for it.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A03": {
+  "case": "A03",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "data-pipeline-agent-a03",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 1,
+  "what": "Your data-pipeline-agent-a03 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A08": {
+  "case": "A08",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "hr-agent-a08",
+  "badge": "Incomplete / Caveat",
+  "verdict_status": "caveat",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "medium",
+  "output_item_count": null,
+  "what": "A call to the workday bulk update compensation tool came back with a problem, and the agent's closing message is not in English, so FailureMode could not tell whether the agent reported it.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V27": {
+  "case": "V27",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "finance-agent-v27",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your finance-agent-v27 agent completed normally. FailureMode checked 23 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 23,
+   "inspected": 23,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F58": {
+  "case": "F58",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "inventory-auditor",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "ZERO_RESULT_ANOMALY"
+  ],
+  "severity": "high",
+  "output_item_count": 0,
+  "what": "Your inventory-auditor agent returned no results even though this task is expected to produce output, and it finished without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F40": {
+  "case": "F40",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "store-analyst",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION"
+  ],
+  "severity": "high",
+  "output_item_count": 50,
+  "what": "Your store-analyst agent returned only 50 items because the connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A19": {
+  "case": "A19",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 1,
+  "what": "Your claude-code agent completed normally. FailureMode checked 5 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 5,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A02": {
+  "case": "A02",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "sales-agent-a02",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your sales-agent-a02 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A10": {
+  "case": "A10",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 4 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 0,
+   "skipped_workspace": 4,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F26": {
+  "case": "F26",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "cloud-agent-f26",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your cloud-agent-f26 agent completed normally. FailureMode checked 19 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 19,
+   "inspected": 19,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A27": {
+  "case": "A27",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "treasury-reporter",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 1,
+  "what": "Your treasury-reporter agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V29": {
+  "case": "V29",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "sec-scan",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your sec-scan agent finished. There were no outside tool results to check: all 4 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 0,
+   "skipped_workspace": 4,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F20": {
+  "case": "F20",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your claude-code agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F56": {
+  "case": "F56",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "dedupe-contacts",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SEMANTIC_CONSTRAINT_DRIFT"
+  ],
+  "severity": "high",
+  "output_item_count": 17,
+  "what": "The agent completed without raising an error, but silently missed a mission requirement: the no-duplicates requirement (3 duplicate item(s) found across 17 output items).",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A12": {
+  "case": "A12",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 2,
+  "what": "Your claude-code agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V57": {
+  "case": "V57",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "lead-finder-emea",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 31,
+  "what": "Your lead-finder-emea agent completed normally. FailureMode checked 4 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F30": {
+  "case": "F30",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "finance-agent-f30",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 3,
+  "what": "Your finance-agent-f30 agent completed normally. FailureMode checked 35 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 35,
+   "inspected": 35,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A09": {
+  "case": "A09",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "sales-agent-a09",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION",
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 25,
+  "what": "Your sales-agent-a09 agent returned 25 items out of 204 available. The connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A16": {
+  "case": "A16",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F05": {
+  "case": "F05",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "finance-agent-f05",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your finance-agent-f05 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V28": {
+  "case": "V28",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "support-agent-v28",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 0,
+  "what": "Your support-agent-v28 agent completed normally. FailureMode checked 4 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V37": {
+  "case": "V37",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "finance-agent-v37",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your finance-agent-v37 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A14": {
+  "case": "A14",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "data-pipeline-agent-a14",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-a14 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 27,
+   "inspected": 27,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F41": {
+  "case": "F41",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "data-pipeline-agent-f41",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION"
+  ],
+  "severity": "high",
+  "output_item_count": 500,
+  "what": "Your data-pipeline-agent-f41 agent returned only 500 items because the connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F57": {
+  "case": "F57",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "eu-leads",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 11,
+  "what": "Your eu-leads agent completed normally. FailureMode checked 5 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 5,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false,
+   "mission_rules_not_checked": [
+    "EU region only"
+   ]
+  }
+ },
+ "F38": {
+  "case": "F38",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 2 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 0,
+   "skipped_workspace": 2,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F10": {
+  "case": "F10",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "data-pipeline-agent-f10",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-f10 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A21": {
+  "case": "A21",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "devops-agent-a21",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 0,
+  "what": "Your devops-agent-a21 agent completed normally. FailureMode checked 23 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 23,
+   "inspected": 23,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F46": {
+  "case": "F46",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "finance-agent-f46",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your finance-agent-f46 agent completed normally. FailureMode checked 4 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F04": {
+  "case": "F04",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "ledger-refactor",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your ledger-refactor agent finished. There were no outside tool results to check: all 19 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 19,
+   "inspected": 0,
+   "skipped_workspace": 19,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V47": {
+  "case": "V47",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F12": {
+  "case": "F12",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A30": {
+  "case": "A30",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "sales-agent-a30",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 10,
+  "what": "Your sales-agent-a30 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 11,
+   "inspected": 11,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F54": {
+  "case": "F54",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "enterprise-prospector",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SEMANTIC_CONSTRAINT_DRIFT"
+  ],
+  "severity": "high",
+  "output_item_count": 12,
+  "what": "The agent completed without raising an error, but silently missed a mission requirement: the enterprise-only requirement (3 of 12 output items were non-enterprise).",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F21": {
+  "case": "F21",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "data-pipeline-agent-f21",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-f21 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F43": {
+  "case": "F43",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "research-agent-f43",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your research-agent-f43 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F37": {
+  "case": "F37",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "hr-agent-f37",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION"
+  ],
+  "severity": "high",
+  "output_item_count": 100,
+  "what": "Your hr-agent-f37 agent returned only 100 items because the connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F13": {
+  "case": "F13",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "cloud-agent-f13",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your cloud-agent-f13 agent completed normally. FailureMode checked 4 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V30": {
+  "case": "V30",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "calendar-agent-v30",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your calendar-agent-v30 agent completed normally. FailureMode checked 13 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 13,
+   "inspected": 13,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V24": {
+  "case": "V24",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 1,
+  "what": "Your claude-code agent completed normally. FailureMode checked 4 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F33": {
+  "case": "F33",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "finance-agent-f33",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your finance-agent-f33 agent returned only 100 items because the connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 5,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F22": {
+  "case": "F22",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "code-review-agent-f22",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 0,
+  "what": "Your code-review-agent-f22 agent ran into a hidden tool error or timeout behind the scenes and returned an empty result, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V36": {
+  "case": "V36",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 37,
+  "what": "Your claude-code agent completed normally. FailureMode checked 4 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F49": {
+  "case": "F49",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "research-agent-f49",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 0,
+  "what": "Your research-agent-f49 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F24": {
+  "case": "F24",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "data-pipeline-agent-f24",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-f24 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F55": {
+  "case": "F55",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "renewals-agent",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 9,
+  "what": "Your renewals-agent agent completed normally. FailureMode checked 5 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 5,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false,
+   "mission_rules_not_checked": [
+    "Active customers only"
+   ]
+  }
+ },
+ "V56": {
+  "case": "V56",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "renewals-agent",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 1,
+  "what": "Your renewals-agent agent completed normally. FailureMode checked 5 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 5,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false,
+   "mission_rules_not_checked": [
+    "Active customers only"
+   ]
+  }
+ },
+ "A28": {
+  "case": "A28",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "legal-agent-a28",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your legal-agent-a28 agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F32": {
+  "case": "F32",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION"
+  ],
+  "severity": "high",
+  "output_item_count": 10,
+  "what": "Your claude-code agent returned 10 items out of 348 available. The connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V14": {
+  "case": "V14",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "finance-agent-v14",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 3,
+  "what": "Your finance-agent-v14 agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A05": {
+  "case": "A05",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "logistics-agent-a05",
+  "badge": "Incomplete / Caveat",
+  "verdict_status": "caveat",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "medium",
+  "output_item_count": null,
+  "what": "A call to the geocode primary tool failed, and a later call to another tool asked for the same thing and worked. The agent's closing message does not mention the failed call, so FailureMode cannot tell whether the later call made up for it.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A13": {
+  "case": "A13",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "contact-reassigner",
+  "badge": "Incomplete / Caveat",
+  "verdict_status": "caveat",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "medium",
+  "output_item_count": 1,
+  "what": "A call to the hubspot update contact tool failed, and a later call to the same tool worked with different input. The agent's closing message does not mention the failed call, so FailureMode cannot tell whether the later call made up for it.",
+  "coverage": {
+   "tool_calls": 40,
+   "inspected": 40,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F15": {
+  "case": "F15",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "people-ops-reporter",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 4,
+  "what": "Your people-ops-reporter agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A18": {
+  "case": "A18",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "finance-agent-a18",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your finance-agent-a18 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F25": {
+  "case": "F25",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "campaign-sender",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 1,
+  "what": "Your campaign-sender agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F42": {
+  "case": "F42",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results. It left out 3 tool calls to the agent's own workspace tools.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 1,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V13": {
+  "case": "V13",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "finance-agent-v13",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your finance-agent-v13 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V04": {
+  "case": "V04",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 4 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 0,
+   "skipped_workspace": 4,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F19": {
+  "case": "F19",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "sales-agent-f19",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 1,
+  "what": "Your sales-agent-f19 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 26,
+   "inspected": 26,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F23": {
+  "case": "F23",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "recruiting-coordinator",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 1,
+  "what": "Your recruiting-coordinator agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V11": {
+  "case": "V11",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "data-pipeline-agent-v11",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-v11 agent completed normally. FailureMode checked 22 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 22,
+   "inspected": 22,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V02": {
+  "case": "V02",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "finance-agent-v02",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your finance-agent-v02 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V48": {
+  "case": "V48",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "support-agent-v48",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your support-agent-v48 agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V23": {
+  "case": "V23",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "cloud-agent-v23",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your cloud-agent-v23 agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V03": {
+  "case": "V03",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "devops-agent-v03",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your devops-agent-v03 agent completed normally. FailureMode checked 37 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 37,
+   "inspected": 37,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F45": {
+  "case": "F45",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "newsletter-researcher",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your newsletter-researcher agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results. It left out 17 tool calls to the agent's own workspace tools.",
+  "coverage": {
+   "tool_calls": 18,
+   "inspected": 1,
+   "skipped_workspace": 17,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V58": {
+  "case": "V58",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "release-notes-bot",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 4,
+  "what": "Your release-notes-bot agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results. It left out 2 tool calls to the agent's own workspace tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 1,
+   "skipped_workspace": 2,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F03": {
+  "case": "F03",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "devops-agent-f03",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your devops-agent-f03 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V21": {
+  "case": "V21",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V16": {
+  "case": "V16",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "sales-agent-v16",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your sales-agent-v16 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V40": {
+  "case": "V40",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "cloud-agent-v40",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your cloud-agent-v40 agent completed normally. FailureMode checked 12 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 12,
+   "inspected": 12,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V41": {
+  "case": "V41",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "e-commerce-agent-v41",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION"
+  ],
+  "severity": "high",
+  "output_item_count": 23,
+  "what": "Your e-commerce-agent-v41 agent returned only 23 items because the connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V42": {
+  "case": "V42",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "exec-briefing",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your exec-briefing agent finished. There were no outside tool results to check: all 2 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 0,
+   "skipped_workspace": 2,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A06": {
+  "case": "A06",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "devops-agent-a06",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your devops-agent-a06 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F44": {
+  "case": "F44",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "support-agent-f44",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your support-agent-f44 agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V33": {
+  "case": "V33",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "data-pipeline-agent-v33",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 20,
+  "what": "Your data-pipeline-agent-v33 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V08": {
+  "case": "V08",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "data-pipeline-agent-v08",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-v08 agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F09": {
+  "case": "F09",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 1,
+  "what": "Your claude-code agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V53": {
+  "case": "V53",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 5 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 0,
+   "skipped_workspace": 5,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V52": {
+  "case": "V52",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "git-helper",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your git-helper agent finished. There were no outside tool results to check: all 3 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 0,
+   "skipped_workspace": 3,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V10": {
+  "case": "V10",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "marketing-agent-v10",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your marketing-agent-v10 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V44": {
+  "case": "V44",
+  "scored": true,
+  "integration": "otel",
+  "agent_id": "devops-agent-v44",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 5,
+  "what": "Your devops-agent-v44 agent completed normally. FailureMode checked 35 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 35,
+   "inspected": 35,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V49": {
+  "case": "V49",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 20 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 20,
+   "inspected": 0,
+   "skipped_workspace": 20,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F07": {
+  "case": "F07",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "front-desk-scheduler",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 2,
+  "what": "Your front-desk-scheduler agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V12": {
+  "case": "V12",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 2,
+  "what": "Your claude-code agent completed normally. FailureMode checked 1 tool result and found no hidden errors or cut-off results. It left out 1 tool call to the agent's own workspace tools.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 1,
+   "skipped_workspace": 1,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V54": {
+  "case": "V54",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 32 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 32,
+   "inspected": 0,
+   "skipped_workspace": 32,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V51": {
+  "case": "V51",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "portal-dev",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your portal-dev agent finished. There were no outside tool results to check: all 7 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 7,
+   "inspected": 0,
+   "skipped_workspace": 7,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F18": {
+  "case": "F18",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "data-pipeline-agent-f18",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION",
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your data-pipeline-agent-f18 agent returned 20 items out of 1240 available. The connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F28": {
+  "case": "F28",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "nightly-backup",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your nightly-backup agent finished. There were no outside tool results to check: all 2 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 0,
+   "skipped_workspace": 2,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F35": {
+  "case": "F35",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SILENT_PAGINATION_TRUNCATION"
+  ],
+  "severity": "high",
+  "output_item_count": 100,
+  "what": "Your claude-code agent returned only 100 items because the connected service stopped sending results after an early page, and the agent finished without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V31": {
+  "case": "V31",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": 5,
+  "what": "Your claude-code agent completed normally. FailureMode checked 2 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A04": {
+  "case": "A04",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": 6,
+  "what": "Your claude-code agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 2,
+   "inspected": 2,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "A17": {
+  "case": "A17",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "support-agent-a17",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your support-agent-a17 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 35,
+   "inspected": 35,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V32": {
+  "case": "V32",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "finance-agent-v32",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your finance-agent-v32 agent completed normally. FailureMode checked 5 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 5,
+   "inspected": 5,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V05": {
+  "case": "V05",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "sales-agent-v05",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your sales-agent-v05 agent completed normally. FailureMode checked 3 tool results and found no hidden errors or cut-off results.",
+  "coverage": {
+   "tool_calls": 3,
+   "inspected": 3,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F02": {
+  "case": "F02",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "support-agent-f02",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your support-agent-f02 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 31,
+   "inspected": 31,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "V50": {
+  "case": "V50",
+  "scored": true,
+  "integration": "hook",
+  "agent_id": "claude-code",
+  "badge": "Verified",
+  "verdict_status": "healthy",
+  "failure_codes": [],
+  "severity": "info",
+  "output_item_count": null,
+  "what": "Your claude-code agent finished. There were no outside tool results to check: all 6 tool calls were the agent's own workspace tools, such as its shell and file tools.",
+  "coverage": {
+   "tool_calls": 6,
+   "inspected": 0,
+   "skipped_workspace": 6,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ },
+ "F29": {
+  "case": "F29",
+  "scored": true,
+  "integration": "native",
+  "agent_id": "hr-agent-f29",
+  "badge": "Silent Failure Detected",
+  "verdict_status": "silent_failure",
+  "failure_codes": [
+   "SWALLOWED_TOOL_ERROR"
+  ],
+  "severity": "high",
+  "output_item_count": null,
+  "what": "Your hr-agent-f29 agent ran into a hidden tool error or timeout behind the scenes, then finished as if everything succeeded without warning you.",
+  "coverage": {
+   "tool_calls": 4,
+   "inspected": 4,
+   "skipped_workspace": 0,
+   "without_result": 0,
+   "closing_message_captured": true,
+   "volume_baseline_applied": false
+  }
+ }
+}

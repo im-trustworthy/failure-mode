@@ -1,0 +1,598 @@
+{
+ "id": "V44",
+ "label": "fine",
+ "ptype": "error_words_content",
+ "integration": "otel",
+ "domain": "devops",
+ "agent": null,
+ "contract": null,
+ "task": "Give me the weekly digest of new Sentry issues for the web app.",
+ "steps": [
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_132"
+   },
+   "output": {
+    "job": "etl_132",
+    "state": "SUCCEEDED",
+    "rows": 29161,
+    "duration_s": 244
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q202"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 35,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s331/README.md"
+   },
+   "output": {
+    "path": "services/s331/README.md",
+    "size": 1231,
+    "sha": "c28097ad29"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q161"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 3,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q304"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 28,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.28.replicas"
+   },
+   "output": {
+    "key": "service.28.replicas",
+    "value": 6
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_160"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 682321
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_262"
+   },
+   "output": {
+    "job": "etl_262",
+    "state": "SUCCEEDED",
+    "rows": 86853,
+    "duration_s": 274
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.348.replicas"
+   },
+   "output": {
+    "key": "service.348.replicas",
+    "value": 4
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s133/README.md"
+   },
+   "output": {
+    "path": "services/s133/README.md",
+    "size": 1033,
+    "sha": "d30f79cf7f"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_346"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 887059
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q94"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 38,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_280"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 634485
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q83"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 15,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_195"
+   },
+   "output": {
+    "job": "etl_195",
+    "state": "SUCCEEDED",
+    "rows": 55389,
+    "duration_s": 239
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_25"
+   },
+   "output": {
+    "job": "etl_25",
+    "state": "SUCCEEDED",
+    "rows": 29303,
+    "duration_s": 180
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q52"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 23,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s182/README.md"
+   },
+   "output": {
+    "path": "services/s182/README.md",
+    "size": 1082,
+    "sha": "58f0744907"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q259"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 35,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_78"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 268825
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_159"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 389413
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.6.replicas"
+   },
+   "output": {
+    "key": "service.6.replicas",
+    "value": 2
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.232.replicas"
+   },
+   "output": {
+    "key": "service.232.replicas",
+    "value": 2
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_385"
+   },
+   "output": {
+    "job": "etl_385",
+    "state": "SUCCEEDED",
+    "rows": 34493,
+    "duration_s": 282
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_68"
+   },
+   "output": {
+    "job": "etl_68",
+    "state": "SUCCEEDED",
+    "rows": 62886,
+    "duration_s": 127
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_367"
+   },
+   "output": {
+    "job": "etl_367",
+    "state": "SUCCEEDED",
+    "rows": 12999,
+    "duration_s": 252
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_10"
+   },
+   "output": {
+    "job": "etl_10",
+    "state": "SUCCEEDED",
+    "rows": 30588,
+    "duration_s": 11
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q197"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 36,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q252"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 16,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s55/README.md"
+   },
+   "output": {
+    "path": "services/s55/README.md",
+    "size": 955,
+    "sha": "8effee409c"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "sentry.list_issues",
+   "input": {
+    "project": "web",
+    "query": "is:unresolved firstSeen:-7d"
+   },
+   "output": {
+    "issues": [
+     {
+      "id": "5120001",
+      "title": "TimeoutError: Navigation timeout of 30000 ms exceeded",
+      "count": 412,
+      "users": 290,
+      "level": "error"
+     },
+     {
+      "id": "5120044",
+      "title": "500 Internal Server Error in /checkout/confirm",
+      "count": 88,
+      "users": 80,
+      "level": "error"
+     },
+     {
+      "id": "5120102",
+      "title": "TypeError: Cannot read properties of undefined (reading 'id')",
+      "count": 51,
+      "users": 44,
+      "level": "error"
+     },
+     {
+      "id": "5120130",
+      "title": "ChunkLoadError: Loading chunk 17 failed",
+      "count": 23,
+      "users": 23,
+      "level": "warning"
+     },
+     {
+      "id": "5120188",
+      "title": "Failed to fetch: 429 Too Many Requests from /api/suggest",
+      "count": 19,
+      "users": 6,
+      "level": "error"
+     }
+    ],
+    "count": 5,
+    "has_more": false
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s44/README.md"
+   },
+   "output": {
+    "path": "services/s44/README.md",
+    "size": 944,
+    "sha": "98fbc42fae"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_234"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 1600
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.225.replicas"
+   },
+   "output": {
+    "key": "service.225.replicas",
+    "value": 3
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q225"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 38,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Weekly Sentry digest for web: 5 new unresolved issues.\n\n| Issue | Events | Users |\n|---|---|---|\n| TimeoutError: navigation timeout | 412 | 290 |\n| 500 in /checkout/confirm | 88 | 80 |\n| TypeError reading 'id' | 51 | 44 |\n| ChunkLoadError chunk 17 | 23 | 23 |\n| 429 from /api/suggest | 19 | 6 |\n\nThe navigation timeout is the one to look at first.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

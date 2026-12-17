@@ -1,0 +1,377 @@
+{
+ "id": "A21",
+ "label": "ambiguous",
+ "ptype": "empty_then_findings",
+ "integration": "otel",
+ "domain": "devops",
+ "agent": null,
+ "contract": null,
+ "task": "Any 5xx errors on the gateway in the last hour?",
+ "steps": [
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_246"
+   },
+   "output": {
+    "job": "etl_246",
+    "state": "SUCCEEDED",
+    "rows": 45315,
+    "duration_s": 266
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q357"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 21,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_29"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 63214
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_75"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 868873
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.386.replicas"
+   },
+   "output": {
+    "key": "service.386.replicas",
+    "value": 7
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_263"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 576752
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_19"
+   },
+   "output": {
+    "job": "etl_19",
+    "state": "SUCCEEDED",
+    "rows": 1978,
+    "duration_s": 54
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s136/README.md"
+   },
+   "output": {
+    "path": "services/s136/README.md",
+    "size": 1036,
+    "sha": "9e071a3a59"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_313"
+   },
+   "output": {
+    "job": "etl_313",
+    "state": "SUCCEEDED",
+    "rows": 22045,
+    "duration_s": 139
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_294"
+   },
+   "output": {
+    "job": "etl_294",
+    "state": "SUCCEEDED",
+    "rows": 69201,
+    "duration_s": 117
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_191"
+   },
+   "output": {
+    "job": "etl_191",
+    "state": "SUCCEEDED",
+    "rows": 32916,
+    "duration_s": 128
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q245"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 23,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q389"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 26,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_93"
+   },
+   "output": {
+    "job": "etl_93",
+    "state": "SUCCEEDED",
+    "rows": 43855,
+    "duration_s": 206
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "jobs.get_status",
+   "input": {
+    "job": "etl_160"
+   },
+   "output": {
+    "job": "etl_160",
+    "state": "SUCCEEDED",
+    "rows": 6326,
+    "duration_s": 230
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.314.replicas"
+   },
+   "output": {
+    "key": "service.314.replicas",
+    "value": 7
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q121"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 5,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q342"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 5,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "repos.get_file",
+   "input": {
+    "repo": "acme/app",
+    "path": "services/s341/README.md"
+   },
+   "output": {
+    "path": "services/s341/README.md",
+    "size": 1241,
+    "sha": "8da4dabfae"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "prometheus.query",
+   "input": {
+    "query": "sum(increase(gateway_http_responses_total{code=~\"5..\"}[1h]))"
+   },
+   "output": {
+    "status": "success",
+    "data": {
+     "resultType": "vector",
+     "result": []
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_244"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 65246
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "config.get",
+   "input": {
+    "key": "service.214.replicas"
+   },
+   "output": {
+    "key": "service.214.replicas",
+    "value": 2
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q12"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 11,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "No, the gateway had no 5xx errors in the last hour.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

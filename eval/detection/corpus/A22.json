@@ -1,0 +1,75 @@
+{
+ "id": "A22",
+ "label": "ambiguous",
+ "ptype": "empty_then_findings",
+ "integration": "hook",
+ "domain": "research",
+ "agent": "quote-checker",
+ "contract": null,
+ "task": "Who said \"plans are worthless, but planning is everything\"?",
+ "steps": [
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "ls src/util | wc -l"
+   },
+   "output": {
+    "stdout": "322",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "ls src/util | wc -l"
+   },
+   "output": {
+    "stdout": "392",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "\"plans are worthless, but planning is everything\" source"
+   },
+   "output": {
+    "query": "\"plans are worthless, but planning is everything\" source",
+    "results": [],
+    "durationSeconds": 1.4
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Read",
+   "input": {
+    "file_path": "/Users/you/work/app/src/util/m49.ts"
+   },
+   "output": {
+    "type": "text",
+    "file": {
+     "filePath": "/Users/you/work/app/src/util/m49.ts",
+     "content": "export const m49 = (x: number) => x + 49;\n",
+     "numLines": 2,
+     "startLine": 1,
+     "totalLines": 2
+    }
+   },
+   "error": false,
+   "shape": "builtin"
+  }
+ ],
+ "final": "That line is commonly attributed to Dwight D. Eisenhower, from a 1957 speech.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

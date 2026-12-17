@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose a new detection rule, capture adapter, or enterprise integration
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Silent Failure Scenario
+      description: What silent failure or operational workflow are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the desired behavior, CLI/API surface, or integration.
+    validations:
+      required: true

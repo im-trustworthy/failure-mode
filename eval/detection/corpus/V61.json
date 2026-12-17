@@ -1,0 +1,2275 @@
+{
+ "id": "V61",
+ "label": "fine",
+ "ptype": "natural_variation",
+ "integration": "otel",
+ "domain": "support",
+ "agent": "support-ticket-digest",
+ "contract": null,
+ "task": "Build the morning support digest from yesterday's tickets.",
+ "steps": [
+  {
+   "tool": "zendesk.search",
+   "input": {
+    "query": "type:ticket created>=yesterday"
+   },
+   "output": {
+    "results": [
+     {
+      "id": 61000,
+      "subject": "Login loop",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61001,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61002,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61003,
+      "subject": "Login loop",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61004,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61005,
+      "subject": "Login loop",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61006,
+      "subject": "Login loop",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61007,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61008,
+      "subject": "SSO setup",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61009,
+      "subject": "Login loop",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61010,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61011,
+      "subject": "Invoice missing",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61012,
+      "subject": "Export stuck",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61013,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61014,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61015,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61016,
+      "subject": "SSO setup",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61017,
+      "subject": "SSO setup",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61018,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61019,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61020,
+      "subject": "Login loop",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61021,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61022,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61023,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61024,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61025,
+      "subject": "SSO setup",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61026,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61027,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61028,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61029,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61030,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61031,
+      "subject": "Login loop",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61032,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61033,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61034,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61035,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61036,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61037,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61038,
+      "subject": "Login loop",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61039,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61040,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61041,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61042,
+      "subject": "Refund request",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61043,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61044,
+      "subject": "SSO setup",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61045,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61046,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61047,
+      "subject": "Invoice missing",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61048,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61049,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61050,
+      "subject": "Refund request",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61051,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61052,
+      "subject": "Login loop",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61053,
+      "subject": "Refund request",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61054,
+      "subject": "SSO setup",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61055,
+      "subject": "Refund request",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61056,
+      "subject": "Export stuck",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61057,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61058,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61059,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61060,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61061,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61062,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61063,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61064,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61065,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61066,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61067,
+      "subject": "Login loop",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61068,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61069,
+      "subject": "Export stuck",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61070,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61071,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61072,
+      "subject": "Refund request",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61073,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61074,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61075,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61076,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61077,
+      "subject": "Refund request",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61078,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61079,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61080,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61081,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61082,
+      "subject": "Invoice missing",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61083,
+      "subject": "Wrong plan shown",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61084,
+      "subject": "Refund request",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61085,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61086,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61087,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61088,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61089,
+      "subject": "Invoice missing",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61090,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61091,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61092,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61093,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61094,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61095,
+      "subject": "Export stuck",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61096,
+      "subject": "Login loop",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61097,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61098,
+      "subject": "Export stuck",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61099,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61100,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61101,
+      "subject": "Login loop",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61102,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61103,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61104,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61105,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61106,
+      "subject": "Login loop",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61107,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61108,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61109,
+      "subject": "Refund request",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61110,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61111,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61112,
+      "subject": "SSO setup",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61113,
+      "subject": "Export stuck",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61114,
+      "subject": "SSO setup",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61115,
+      "subject": "SSO setup",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61116,
+      "subject": "Login loop",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61117,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61118,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61119,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61120,
+      "subject": "Invoice missing",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61121,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61122,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61123,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61124,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61125,
+      "subject": "SSO setup",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61126,
+      "subject": "Wrong plan shown",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61127,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61128,
+      "subject": "Refund request",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61129,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61130,
+      "subject": "Invoice missing",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61131,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61132,
+      "subject": "Login loop",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61133,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61134,
+      "subject": "SSO setup",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61135,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61136,
+      "subject": "Export stuck",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61137,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61138,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61139,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61140,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61141,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61142,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61143,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61144,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61145,
+      "subject": "Wrong plan shown",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61146,
+      "subject": "SSO setup",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61147,
+      "subject": "Login loop",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61148,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61149,
+      "subject": "Refund request",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61150,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61151,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61152,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61153,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61154,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61155,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61156,
+      "subject": "Refund request",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61157,
+      "subject": "Wrong plan shown",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61158,
+      "subject": "Login loop",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61159,
+      "subject": "SSO setup",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61160,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61161,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61162,
+      "subject": "Login loop",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61163,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61164,
+      "subject": "Slow dashboard",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61165,
+      "subject": "Refund request",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61166,
+      "subject": "Refund request",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61167,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61168,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61169,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61170,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61171,
+      "subject": "Wrong plan shown",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61172,
+      "subject": "Invoice missing",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61173,
+      "subject": "SSO setup",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61174,
+      "subject": "Login loop",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61175,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61176,
+      "subject": "Slow dashboard",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61177,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61178,
+      "subject": "Refund request",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61179,
+      "subject": "Login loop",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61180,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61181,
+      "subject": "Invoice missing",
+      "priority": "low",
+      "status": "open"
+     },
+     {
+      "id": 61182,
+      "subject": "Export stuck",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61183,
+      "subject": "Export stuck",
+      "priority": "normal",
+      "status": "open"
+     },
+     {
+      "id": 61184,
+      "subject": "Slow dashboard",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61185,
+      "subject": "Wrong plan shown",
+      "priority": "high",
+      "status": "open"
+     },
+     {
+      "id": 61186,
+      "subject": "Invoice missing",
+      "priority": "high",
+      "status": "open"
+     }
+    ],
+    "count": 187,
+    "next_page": null
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Morning digest: 187 tickets came in yesterday. Most common topics: login loops, missing invoices and stuck exports.",
+ "items": [
+  {
+   "id": 61000,
+   "subject": "Login loop",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61001,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61002,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61003,
+   "subject": "Login loop",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61004,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61005,
+   "subject": "Login loop",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61006,
+   "subject": "Login loop",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61007,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61008,
+   "subject": "SSO setup",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61009,
+   "subject": "Login loop",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61010,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61011,
+   "subject": "Invoice missing",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61012,
+   "subject": "Export stuck",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61013,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61014,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61015,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61016,
+   "subject": "SSO setup",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61017,
+   "subject": "SSO setup",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61018,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61019,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61020,
+   "subject": "Login loop",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61021,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61022,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61023,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61024,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61025,
+   "subject": "SSO setup",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61026,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61027,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61028,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61029,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61030,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61031,
+   "subject": "Login loop",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61032,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61033,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61034,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61035,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61036,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61037,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61038,
+   "subject": "Login loop",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61039,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61040,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61041,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61042,
+   "subject": "Refund request",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61043,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61044,
+   "subject": "SSO setup",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61045,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61046,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61047,
+   "subject": "Invoice missing",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61048,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61049,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61050,
+   "subject": "Refund request",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61051,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61052,
+   "subject": "Login loop",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61053,
+   "subject": "Refund request",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61054,
+   "subject": "SSO setup",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61055,
+   "subject": "Refund request",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61056,
+   "subject": "Export stuck",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61057,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61058,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61059,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61060,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61061,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61062,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61063,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61064,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61065,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61066,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61067,
+   "subject": "Login loop",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61068,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61069,
+   "subject": "Export stuck",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61070,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61071,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61072,
+   "subject": "Refund request",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61073,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61074,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61075,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61076,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61077,
+   "subject": "Refund request",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61078,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61079,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61080,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61081,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61082,
+   "subject": "Invoice missing",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61083,
+   "subject": "Wrong plan shown",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61084,
+   "subject": "Refund request",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61085,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61086,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61087,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61088,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61089,
+   "subject": "Invoice missing",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61090,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61091,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61092,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61093,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61094,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61095,
+   "subject": "Export stuck",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61096,
+   "subject": "Login loop",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61097,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61098,
+   "subject": "Export stuck",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61099,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61100,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61101,
+   "subject": "Login loop",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61102,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61103,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61104,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61105,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61106,
+   "subject": "Login loop",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61107,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61108,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61109,
+   "subject": "Refund request",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61110,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61111,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61112,
+   "subject": "SSO setup",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61113,
+   "subject": "Export stuck",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61114,
+   "subject": "SSO setup",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61115,
+   "subject": "SSO setup",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61116,
+   "subject": "Login loop",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61117,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61118,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61119,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61120,
+   "subject": "Invoice missing",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61121,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61122,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61123,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61124,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61125,
+   "subject": "SSO setup",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61126,
+   "subject": "Wrong plan shown",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61127,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61128,
+   "subject": "Refund request",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61129,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61130,
+   "subject": "Invoice missing",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61131,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61132,
+   "subject": "Login loop",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61133,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61134,
+   "subject": "SSO setup",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61135,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61136,
+   "subject": "Export stuck",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61137,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61138,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61139,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61140,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61141,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61142,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61143,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61144,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61145,
+   "subject": "Wrong plan shown",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61146,
+   "subject": "SSO setup",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61147,
+   "subject": "Login loop",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61148,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61149,
+   "subject": "Refund request",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61150,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61151,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61152,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61153,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61154,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61155,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61156,
+   "subject": "Refund request",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61157,
+   "subject": "Wrong plan shown",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61158,
+   "subject": "Login loop",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61159,
+   "subject": "SSO setup",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61160,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61161,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61162,
+   "subject": "Login loop",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61163,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61164,
+   "subject": "Slow dashboard",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61165,
+   "subject": "Refund request",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61166,
+   "subject": "Refund request",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61167,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61168,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61169,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61170,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61171,
+   "subject": "Wrong plan shown",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61172,
+   "subject": "Invoice missing",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61173,
+   "subject": "SSO setup",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61174,
+   "subject": "Login loop",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61175,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61176,
+   "subject": "Slow dashboard",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61177,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61178,
+   "subject": "Refund request",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61179,
+   "subject": "Login loop",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61180,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61181,
+   "subject": "Invoice missing",
+   "priority": "low",
+   "status": "open"
+  },
+  {
+   "id": 61182,
+   "subject": "Export stuck",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61183,
+   "subject": "Export stuck",
+   "priority": "normal",
+   "status": "open"
+  },
+  {
+   "id": 61184,
+   "subject": "Slow dashboard",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61185,
+   "subject": "Wrong plan shown",
+   "priority": "high",
+   "status": "open"
+  },
+  {
+   "id": 61186,
+   "subject": "Invoice missing",
+   "priority": "high",
+   "status": "open"
+  }
+ ],
+ "warmups": null,
+ "note": "history warm-ups are those of F61; submit this run after them and before F61"
+}

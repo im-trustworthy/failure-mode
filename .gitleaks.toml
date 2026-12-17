@@ -1,0 +1,34 @@
+title = "FailureMode"
+
+[extend]
+useDefault = true
+
+# FailureMode is a redactor, so its tests and demos contain strings shaped like credentials.
+# Every value below is synthetic. A real credential anywhere else still fails the scan.
+[[allowlists]]
+description = "Redactor fixtures in test suites"
+paths = [
+  '''crates/[^/]+/tests/.*\.rs$''',
+  '''sdks/typescript/test/.*\.ts$''',
+  '''sdks/python/tests/.*\.py$''',
+  '''sdks/fixtures/.*\.json$''',
+]
+
+[[allowlists]]
+description = "Synthetic values used by the demo scenarios and the doctor self-test"
+regexes = [
+  '''0x4c0883a69102937d6231471b5dbb6204fe5129617082792ae468d01a3f362318''',
+  '''sk-proj-synthetic-[a-z0-9-]+''',
+  '''fm_live_demo_[a-z0-9_]+''',
+]
+
+# The published detection cases in eval/ contain page cursors, which the generic rule takes for
+# keys. Only a finding whose own text is a cursor field is let through. A credential on the same
+# line, or anywhere else, still fails the scan.
+[[allowlists]]
+description = "Page cursors (continuation and skip tokens), which are not credentials"
+regexTarget = "match"
+regexes = [
+  '''(?i)continuationtoken["']?\s*[:=]''',
+  '''(?i)skiptoken=''',
+]

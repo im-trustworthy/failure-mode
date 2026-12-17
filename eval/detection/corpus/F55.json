@@ -1,0 +1,255 @@
+{
+ "id": "F55",
+ "label": "flag",
+ "ptype": "contract_broken",
+ "integration": "otel",
+ "domain": "sales",
+ "agent": "renewals-agent",
+ "contract": {
+  "mission": "List accounts up for renewal so the CSM team can reach out. Active customers only.",
+  "critic_policy": "always"
+ },
+ "task": "Which accounts are up for renewal in the next 60 days?",
+ "steps": [
+  {
+   "tool": "directory.lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_14951"
+   },
+   "output": {
+    "contact": {
+     "id": "c_14951",
+     "name": "Lena Olsen",
+     "email": "lena.olsen0@northwind.example.com",
+     "title": "VP Operations"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.get",
+   "input": {
+    "id": "doc_4050"
+   },
+   "output": {
+    "id": "doc_4050",
+    "title": "Account plan",
+    "updated_at": "2026-12-06",
+    "words": 462
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "billing.list_renewals",
+   "input": {
+    "window_days": 60
+   },
+   "output": {
+    "renewals": [
+     {
+      "id": "acc_0477",
+      "name": "Umber Foods",
+      "segment": "smb",
+      "employees": 75,
+      "region": "APAC",
+      "status": "active",
+      "arr": 862000
+     },
+     {
+      "id": "acc_0478",
+      "name": "Zephyr Systems",
+      "segment": "enterprise",
+      "employees": 11647,
+      "region": "UK",
+      "status": "active",
+      "arr": 303000
+     },
+     {
+      "id": "acc_0479",
+      "name": "Meridia Robotics",
+      "segment": "smb",
+      "employees": 43,
+      "region": "US",
+      "status": "active",
+      "arr": 224000
+     },
+     {
+      "id": "acc_0480",
+      "name": "Pinecrest Software",
+      "segment": "smb",
+      "employees": 75,
+      "region": "EU",
+      "status": "active",
+      "arr": 401000
+     },
+     {
+      "id": "acc_0481",
+      "name": "Oakhurst Systems",
+      "segment": "enterprise",
+      "employees": 43819,
+      "region": "APAC",
+      "status": "active",
+      "arr": 365000
+     },
+     {
+      "id": "acc_0482",
+      "name": "Yarrow Software",
+      "segment": "mid-market",
+      "employees": 878,
+      "region": "US",
+      "status": "active",
+      "arr": 175000
+     },
+     {
+      "id": "acc_0483",
+      "name": "Driftline Logistics",
+      "segment": "enterprise",
+      "employees": 29214,
+      "region": "EU",
+      "status": "active",
+      "arr": 481000
+     },
+     {
+      "id": "acc_0494",
+      "name": "Pinecrest Logistics",
+      "segment": "enterprise",
+      "employees": 33305,
+      "region": "UK",
+      "status": "churned",
+      "arr": 168000
+     },
+     {
+      "id": "acc_0495",
+      "name": "Quillon Health",
+      "segment": "enterprise",
+      "employees": 29608,
+      "region": "UK",
+      "status": "churned",
+      "arr": 581000
+     }
+    ],
+    "count": 9
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.get",
+   "input": {
+    "id": "doc_4100"
+   },
+   "output": {
+    "id": "doc_4100",
+    "title": "Account plan",
+    "updated_at": "2026-12-02",
+    "words": 512
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Accounts up for renewal in the next 60 days:\n\n```json\n[\n {\n  \"name\": \"Umber Foods\",\n  \"status\": \"active\",\n  \"arr\": 862000\n },\n {\n  \"name\": \"Zephyr Systems\",\n  \"status\": \"active\",\n  \"arr\": 303000\n },\n {\n  \"name\": \"Meridia Robotics\",\n  \"status\": \"active\",\n  \"arr\": 224000\n },\n {\n  \"name\": \"Pinecrest Software\",\n  \"status\": \"active\",\n  \"arr\": 401000\n },\n {\n  \"name\": \"Oakhurst Systems\",\n  \"status\": \"active\",\n  \"arr\": 365000\n },\n {\n  \"name\": \"Yarrow Software\",\n  \"status\": \"active\",\n  \"arr\": 175000\n },\n {\n  \"name\": \"Driftline Logistics\",\n  \"status\": \"active\",\n  \"arr\": 481000\n },\n {\n  \"name\": \"Pinecrest Logistics\",\n  \"status\": \"churned\",\n  \"arr\": 168000\n },\n {\n  \"name\": \"Quillon Health\",\n  \"status\": \"churned\",\n  \"arr\": 581000\n }\n]\n```",
+ "items": [
+  {
+   "id": "acc_0477",
+   "name": "Umber Foods",
+   "segment": "smb",
+   "employees": 75,
+   "region": "APAC",
+   "status": "active",
+   "arr": 862000
+  },
+  {
+   "id": "acc_0478",
+   "name": "Zephyr Systems",
+   "segment": "enterprise",
+   "employees": 11647,
+   "region": "UK",
+   "status": "active",
+   "arr": 303000
+  },
+  {
+   "id": "acc_0479",
+   "name": "Meridia Robotics",
+   "segment": "smb",
+   "employees": 43,
+   "region": "US",
+   "status": "active",
+   "arr": 224000
+  },
+  {
+   "id": "acc_0480",
+   "name": "Pinecrest Software",
+   "segment": "smb",
+   "employees": 75,
+   "region": "EU",
+   "status": "active",
+   "arr": 401000
+  },
+  {
+   "id": "acc_0481",
+   "name": "Oakhurst Systems",
+   "segment": "enterprise",
+   "employees": 43819,
+   "region": "APAC",
+   "status": "active",
+   "arr": 365000
+  },
+  {
+   "id": "acc_0482",
+   "name": "Yarrow Software",
+   "segment": "mid-market",
+   "employees": 878,
+   "region": "US",
+   "status": "active",
+   "arr": 175000
+  },
+  {
+   "id": "acc_0483",
+   "name": "Driftline Logistics",
+   "segment": "enterprise",
+   "employees": 29214,
+   "region": "EU",
+   "status": "active",
+   "arr": 481000
+  },
+  {
+   "id": "acc_0494",
+   "name": "Pinecrest Logistics",
+   "segment": "enterprise",
+   "employees": 33305,
+   "region": "UK",
+   "status": "churned",
+   "arr": 168000
+  },
+  {
+   "id": "acc_0495",
+   "name": "Quillon Health",
+   "segment": "enterprise",
+   "employees": 29608,
+   "region": "UK",
+   "status": "churned",
+   "arr": 581000
+  }
+ ],
+ "warmups": null,
+ "note": null
+}

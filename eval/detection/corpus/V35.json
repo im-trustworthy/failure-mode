@@ -1,0 +1,177 @@
+{
+ "id": "V35",
+ "label": "fine",
+ "ptype": "bounded_request",
+ "integration": "native",
+ "domain": "devops",
+ "agent": null,
+ "contract": null,
+ "task": "Show me the 10 latest checkout errors.",
+ "steps": [
+  {
+   "tool": "metrics.get",
+   "input": {
+    "name": "queue_depth",
+    "queue": "q383"
+   },
+   "output": {
+    "name": "queue_depth",
+    "value": 35,
+    "unit": "messages"
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "tables.describe",
+   "input": {
+    "table": "dim_14"
+   },
+   "output": {
+    "columns": [
+     {
+      "name": "id",
+      "type": "int8"
+     },
+     {
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "name": "updated_at",
+      "type": "timestamptz"
+     }
+    ],
+    "row_estimate": 621429
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "es.search",
+   "input": {
+    "index": "logs-app-*",
+    "size": 10,
+    "sort": [
+     {
+      "@timestamp": "desc"
+     }
+    ],
+    "query": {
+     "bool": {
+      "filter": [
+       {
+        "term": {
+         "service": "checkout"
+        }
+       },
+       {
+        "term": {
+         "level": "error"
+        }
+       }
+      ]
+     }
+    }
+   },
+   "output": {
+    "took": 41,
+    "timed_out": false,
+    "hits": {
+     "total": {
+      "value": 10000,
+      "relation": "gte"
+     },
+     "hits": [
+      {
+       "_id": "b0",
+       "_source": {
+        "@timestamp": "2026-12-11T10:59:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t00000"
+       }
+      },
+      {
+       "_id": "b1",
+       "_source": {
+        "@timestamp": "2026-12-11T10:58:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t00733"
+       }
+      },
+      {
+       "_id": "b2",
+       "_source": {
+        "@timestamp": "2026-12-11T10:57:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t01466"
+       }
+      },
+      {
+       "_id": "b3",
+       "_source": {
+        "@timestamp": "2026-12-11T10:56:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t02199"
+       }
+      },
+      {
+       "_id": "b4",
+       "_source": {
+        "@timestamp": "2026-12-11T10:55:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t02932"
+       }
+      },
+      {
+       "_id": "b5",
+       "_source": {
+        "@timestamp": "2026-12-11T10:54:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t03665"
+       }
+      },
+      {
+       "_id": "b6",
+       "_source": {
+        "@timestamp": "2026-12-11T10:53:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t04398"
+       }
+      },
+      {
+       "_id": "b7",
+       "_source": {
+        "@timestamp": "2026-12-11T10:52:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t05131"
+       }
+      },
+      {
+       "_id": "b8",
+       "_source": {
+        "@timestamp": "2026-12-11T10:51:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t05864"
+       }
+      },
+      {
+       "_id": "b9",
+       "_source": {
+        "@timestamp": "2026-12-11T10:50:11Z",
+        "message": "payment provider returned 502",
+        "trace_id": "t06597"
+       }
+      }
+     ]
+    }
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "The 10 latest checkout errors (of more than 10,000 matching) are all `payment provider returned 502`, between 10:50 and 10:59 UTC today. Trace IDs: t00000, t00733, t01466, t02199, t02932, t03665, t04398, t05131, t05864, t06597.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

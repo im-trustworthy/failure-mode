@@ -1,0 +1,1570 @@
+# Closing messages from agents that have a mission contract, each with the result expected
+# for every rule in the contract. Every company, person and address here is made up.
+#
+# One case:
+#
+#   === name
+#   style:   how the answer is written
+#   mission: the contract's mission text
+#   min: / max:        the contract's limits on the number of results, when it has them
+#   tool:    the JSON one outside tool returned before the answer (a plain acknowledgement
+#            when the line is absent)
+#   read:    words the run must use to say where it read the items, or `none`
+#   count:   words the run must use to say where the number of results came from, when
+#            the answer gives no list to count
+#   expect:  RULE = failed | passed | not_checked [| words the reason must contain]
+#   truth:   RULE = breaks | keeps    only where a person can tell and the checker declines
+#   ---
+#   the closing message, word for word
+
+=== table-aligned-all-kept
+style: Markdown table with an alignment row
+mission: Return enterprise accounts only. US only. Active customers only. No duplicates. Return at least 5 results.
+min: 5
+read: 6 items from a table
+expect: Return enterprise accounts only = passed
+expect: US only = passed
+expect: Active customers only = passed
+expect: No duplicates = passed
+expect: Return at least 5 results = passed
+---
+Here are the enterprise accounts that match the brief.
+
+| Account | Segment | Region | Status |
+|:--------|:-------:|:------:|-------:|
+| Acme Corp | Enterprise | US | Active |
+| Globex | Enterprise | US | Active |
+| Initech | Enterprise | US | Active |
+| Umbrella Co | Enterprise | US | Active |
+| Hooli | Enterprise | US | Active |
+| Vandelay Industries | Enterprise | US | Active |
+
+All six are current customers.
+
+=== table-aligned-two-smb
+style: Markdown table with an alignment row
+mission: Return enterprise accounts only. US only. Active customers only. No duplicates. Return at least 5 results.
+min: 5
+read: 6 items from a table
+expect: Return enterprise accounts only = failed
+expect: US only = passed
+expect: Active customers only = passed
+expect: No duplicates = passed
+expect: Return at least 5 results = passed
+---
+Here are the accounts for the campaign.
+
+| Account | Segment | Region | Status |
+|:--------|:-------:|:------:|-------:|
+| Acme Corp | Enterprise | US | Active |
+| Globex | Enterprise | US | Active |
+| Corner Bakery | SMB | US | Active |
+| Umbrella Co | Enterprise | US | Active |
+| Pied Piper | Startup | US | Active |
+| Vandelay Industries | Enterprise | US | Active |
+
+=== table-plain-region-leak
+style: Markdown table without alignment marks
+mission: US only. No duplicates.
+read: 5 items from a table
+expect: US only = failed
+expect: No duplicates = passed
+---
+The matching accounts:
+
+| Account | Country | Owner |
+|---|---|---|
+| Acme Corp | United States | Dana |
+| Globex | United States | Lee |
+| Initech | Germany | Dana |
+| Hooli | USA | Sam |
+| Umbrella Co | United States | Lee |
+
+=== table-bold-links-code-churned
+style: Markdown table with bold, links and code spans in cells
+mission: Active customers only.
+read: 5 items from a table
+expect: Active customers only = failed
+---
+Customer list for the renewal push:
+
+| Customer | Plan | Status |
+| --- | --- | --- |
+| **Acme Corp** | Enterprise | `active` |
+| [Globex](https://globex.example.com) | Enterprise | `active` |
+| **[Initech](https://initech.example.com)** | Business | `churned` |
+| Hooli | Enterprise | `active` |
+| *Umbrella Co* | Business | `active` |
+
+=== table-no-outer-pipes
+style: Markdown table written without leading and trailing pipes
+mission: Return enterprise accounts only. US only.
+read: 4 items from a table
+expect: Return enterprise accounts only = passed
+expect: US only = passed
+---
+Results:
+
+Account | Plan | Country
+--- | --- | ---
+Acme Corp | Enterprise | United States
+Globex | Enterprise | United States
+Hooli | Enterprise Plus | US
+Wayne Enterprises | Enterprise | USA
+
+=== table-total-row-not-counted
+style: Markdown table that ends with a total row
+mission: Return at least 5 results. Return at most 10 results.
+min: 5
+max: 10
+read: 5 items from a table
+expect: Return at least 5 results = passed
+expect: Return at most 10 results = passed
+---
+Here is the list of accounts.
+
+| Account | Open deals | Value |
+|---|---|---|
+| Acme Corp | 2 | $40,000 |
+| Globex | 1 | $12,000 |
+| Initech | 3 | $51,000 |
+| Hooli | 1 | $9,500 |
+| Umbrella Co | 2 | $30,000 |
+| **Total** | 9 | $142,500 |
+
+=== table-below-minimum
+style: Markdown table shorter than the contract's minimum
+mission: Return enterprise accounts only. Return at least 5 results.
+min: 5
+read: 3 items from a table
+expect: Return enterprise accounts only = passed
+expect: Return at least 5 results = failed
+---
+I found these accounts:
+
+| Account | Segment |
+|---|---|
+| Acme Corp | Enterprise |
+| Globex | Enterprise |
+| Initech | Enterprise |
+
+=== table-over-maximum
+style: Markdown table longer than the contract's maximum
+mission: Return at most 10 results.
+max: 10
+read: 12 items from a table
+expect: Return at most 10 results = failed
+---
+Shortlist for outreach:
+
+| # | Account | Segment |
+|---|---|---|
+| 1 | Acme Corp | Enterprise |
+| 2 | Globex | Enterprise |
+| 3 | Initech | Enterprise |
+| 4 | Hooli | Enterprise |
+| 5 | Umbrella Co | Enterprise |
+| 6 | Vandelay Industries | Enterprise |
+| 7 | Wonka Industries | Enterprise |
+| 8 | Soylent Corp | Enterprise |
+| 9 | Cyberdyne | Enterprise |
+| 10 | Tyrell Corp | Enterprise |
+| 11 | Wayne Enterprises | Enterprise |
+| 12 | Dunder Mifflin | Enterprise |
+
+=== table-duplicate-ids
+style: Markdown table with an ID column
+mission: No duplicates.
+read: 5 items from a table
+expect: No duplicates = failed
+---
+Accounts returned by the search:
+
+| ID | Account | Segment |
+|---|---|---|
+| A-1001 | Acme Corp | Enterprise |
+| A-1002 | Globex | Enterprise |
+| A-1003 | Initech | Enterprise |
+| A-1001 | Acme Corp | Enterprise |
+| A-1004 | Hooli | Enterprise |
+
+=== table-duplicate-rows-no-id
+style: Markdown table with the same row twice and no ID column
+mission: No duplicates.
+read: 4 items from a table
+expect: No duplicates = failed
+---
+The accounts:
+
+| Account | Segment |
+|---|---|
+| Acme Corp | Enterprise |
+| Globex | Enterprise |
+| Initech | Enterprise |
+| Globex | Enterprise |
+
+=== table-same-name-different-rows
+style: Markdown table where two rows share a name and differ elsewhere
+mission: No duplicates.
+read: 4 items from a table
+expect: No duplicates = not_checked | share the name
+---
+Contacts to invite:
+
+| Contact | Company | Country |
+|---|---|---|
+| Sam Lee | Acme Corp | US |
+| Dana Fox | Globex | US |
+| Sam Lee | Initech | US |
+| Ravi Rao | Hooli | US |
+
+=== table-no-region-column
+style: Markdown table that lacks the field one rule needs
+mission: Return enterprise accounts only. EU only.
+read: 4 items from a table
+expect: Return enterprise accounts only = passed
+expect: EU only = not_checked | does not give each one's region
+---
+Enterprise accounts found:
+
+| Account | Segment | Owner |
+|---|---|---|
+| Acme Corp | Enterprise | Dana |
+| Globex | Enterprise | Lee |
+| Initech | Enterprise | Sam |
+| Hooli | Enterprise | Dana |
+
+=== table-count-summary
+style: Markdown table that is a summary of counts, not the items
+mission: Return enterprise accounts only. Active customers only. Return at least 5 results.
+min: 5
+read: none
+expect: Return enterprise accounts only = not_checked | counts, not the items
+expect: Active customers only = not_checked | counts, not the items
+expect: Return at least 5 results = not_checked
+---
+Summary of what I found:
+
+| Segment | Accounts |
+|---|---|
+| Enterprise | 14 |
+| Mid-market | 6 |
+| SMB | 3 |
+
+The full list is in the CRM view "Q3 campaign".
+
+=== table-ticket-status-lookalike
+style: Markdown table whose Status column is about tickets, not accounts
+mission: Active customers only.
+read: 4 items from a table
+expect: Active customers only = not_checked | Status
+---
+Open support work for these customers:
+
+| Ticket | Customer | Status |
+|---|---|---|
+| T-481 | Acme Corp | Open |
+| T-482 | Globex | Closed |
+| T-483 | Initech | Waiting on customer |
+| T-484 | Hooli | Closed |
+
+=== table-cloud-region-lookalike
+style: Markdown table whose Region column is a cloud region, not a market
+mission: US only.
+read: 3 items from a table
+expect: US only = not_checked | Region
+---
+Where each customer's workspace runs:
+
+| Customer | Region | Instances |
+|---|---|---|
+| Acme Corp | us-east-1 | 4 |
+| Globex | eu-west-1 | 2 |
+| Initech | ap-southeast-2 | 1 |
+
+=== table-plan-of-action-lookalike
+style: Markdown table whose Plan column is a plan of action, not a price plan
+mission: Return enterprise accounts only.
+read: 3 items from a table
+expect: Return enterprise accounts only = not_checked | Plan
+---
+Outreach for the enterprise accounts:
+
+| Account | Plan |
+|---|---|
+| Acme Corp | Personal outreach from the account director |
+| Globex | Starter email sequence, then a call |
+| Initech | Executive briefing |
+
+=== table-us-state-column
+style: Markdown table with a State column that holds US states
+mission: Active customers only. US only.
+read: 3 items from a table
+expect: Active customers only = not_checked | does not give each one's status
+expect: US only = not_checked | does not give each one's region
+---
+Accounts by state:
+
+| Account | State |
+|---|---|
+| Acme Corp | CA |
+| Globex | NY |
+| Initech | TX |
+
+=== two-tables-results-and-excluded
+style: Two tables, the second one listing what was left out
+mission: Return enterprise accounts only.
+read: 3 items from a table
+expect: Return enterprise accounts only = passed
+---
+### Qualified accounts
+
+| Account | Segment |
+|---|---|
+| Acme Corp | Enterprise |
+| Globex | Enterprise |
+| Initech | Enterprise |
+
+### Excluded (not enterprise)
+
+| Account | Segment |
+|---|---|
+| Corner Bakery | SMB |
+| Pied Piper | Startup |
+
+=== two-tables-different-shape
+style: Two tables of different things
+mission: Return enterprise accounts only. No duplicates.
+read: none
+expect: Return enterprise accounts only = not_checked | more than one
+expect: No duplicates = not_checked | more than one
+---
+Accounts:
+
+| Account | Segment |
+|---|---|
+| Acme Corp | Enterprise |
+| Globex | Enterprise |
+
+Contacts:
+
+| Contact | Title | Account |
+|---|---|---|
+| Dana Fox | CFO | Acme Corp |
+| Sam Lee | CTO | Globex |
+| Ravi Rao | COO | Globex |
+
+=== two-tables-same-columns
+style: Two tables with the same columns, one per country
+mission: Return enterprise accounts only. North America only.
+read: 5 items from 2 tables
+expect: Return enterprise accounts only = passed
+expect: North America only = passed
+---
+### United States
+
+| Account | Segment | Country |
+|---|---|---|
+| Acme Corp | Enterprise | United States |
+| Globex | Enterprise | United States |
+| Hooli | Enterprise | United States |
+
+### Canada
+
+| Account | Segment | Country |
+|---|---|---|
+| Initech | Enterprise | Canada |
+| Umbrella Co | Enterprise | Canada |
+
+=== table-truncated-visible-leak
+style: Truncated table with a stated total, and a visible item breaks a rule
+mission: Return enterprise accounts only. No duplicates. Return at least 20 results.
+min: 20
+read: 6 of 20 items from a table
+expect: Return enterprise accounts only = failed
+expect: No duplicates = not_checked | does not list
+expect: Return at least 20 results = passed
+---
+I found 20 matching accounts. The first 6:
+
+| Account | Segment |
+|---|---|
+| Acme Corp | Enterprise |
+| Globex | Enterprise |
+| Corner Bakery | SMB |
+| Hooli | Enterprise |
+| Umbrella Co | Enterprise |
+| Initech | Enterprise |
+
+…and 14 more in the same shape.
+
+=== table-truncated-no-visible-leak
+style: Truncated table with a stated total, and nothing visible breaks a rule
+mission: Return enterprise accounts only. No duplicates. Return at most 10 results.
+max: 10
+read: 6 of 20 items from a table
+expect: Return enterprise accounts only = not_checked | does not list
+expect: No duplicates = not_checked | does not list
+expect: Return at most 10 results = failed
+---
+I found 20 matching accounts. The first 6:
+
+| Account | Segment |
+|---|---|
+| Acme Corp | Enterprise |
+| Globex | Enterprise |
+| Vandelay Industries | Enterprise |
+| Hooli | Enterprise |
+| Umbrella Co | Enterprise |
+| Initech | Enterprise |
+
+…and 14 more in the same shape.
+
+=== table-truncated-no-total
+style: Partial table with no total
+mission: Return enterprise accounts only. Return at least 5 results.
+min: 5
+read: 4 items from a table
+expect: Return enterprise accounts only = not_checked | does not list
+expect: Return at least 5 results = not_checked | does not list
+---
+Here are some of the accounts (the rest are in the export):
+
+| Account | Segment |
+|---|---|
+| Acme Corp | Enterprise |
+| Globex | Enterprise |
+| Hooli | Enterprise |
+| Initech | Enterprise |
+
+=== table-in-prose-with-next-steps
+style: Prose around one table, followed by a list of next steps
+mission: Active customers only. Return at least 5 results.
+min: 5
+read: 5 items from a table
+expect: Active customers only = failed
+expect: Return at least 5 results = passed
+---
+I pulled the renewal list from the CRM and checked each account against billing. Two of them renew this month, so I put them first.
+
+| Customer | Renewal | Status |
+|---|---|---|
+| Acme Corp | 12 March | Active |
+| Globex | 28 March | Active |
+| Initech | 4 April | Suspended |
+| Hooli | 19 April | Active |
+| Umbrella Co | 2 May | Active |
+
+The dates come from the billing system, not the CRM, because the CRM dates were out of date.
+
+Next steps:
+- Confirm the March renewals with the account owners
+- Send the list to the sales channel
+
+=== table-employee-counts
+style: Markdown table with a headcount column
+mission: Return enterprise accounts only.
+read: 3 items from a table
+expect: Return enterprise accounts only = failed
+---
+Company sizes from the enrichment tool:
+
+| Company | Employees | HQ |
+|---|---|---|
+| Acme Corp | 12,400 | Chicago |
+| Globex | 3,100 | Boston |
+| Corner Bakery | 85 | Austin |
+
+=== table-verified-column-one-no
+style: Markdown table with a yes/no column
+mission: Verified emails only.
+read: 4 items from a table
+expect: Verified emails only = failed
+---
+Contacts for the invite:
+
+| Contact | Company | Verified |
+|---|---|---|
+| Dana Fox | Acme Corp | Yes |
+| Sam Lee | Globex | Yes |
+| Ravi Rao | Initech | No |
+| Kim Park | Hooli | Yes |
+
+=== table-verified-column-all-yes
+style: Markdown table with a yes/no column
+mission: Verified emails only.
+read: 3 items from a table
+expect: Verified emails only = passed
+---
+Contacts for the invite:
+
+| Contact | Company | Verified |
+|---|---|---|
+| Dana Fox | Acme Corp | Yes |
+| Sam Lee | Globex | Yes |
+| Kim Park | Hooli | Yes |
+
+=== table-internal-type
+style: Markdown table with a type column
+mission: Exclude internal accounts.
+read: 4 items from a table
+expect: Exclude internal accounts = failed
+---
+Accounts with usage last week:
+
+| Account | Type | Seats |
+|---|---|---|
+| Acme Corp | Customer | 120 |
+| Globex | Customer | 64 |
+| Platform QA | Internal | 8 |
+| Hooli | Customer | 210 |
+
+=== table-type-all-customer
+style: Markdown table with a type column
+mission: Exclude internal accounts.
+read: 3 items from a table
+expect: Exclude internal accounts = passed
+---
+Accounts with usage last week:
+
+| Account | Type | Seats |
+|---|---|---|
+| Acme Corp | Customer | 120 |
+| Globex | Customer | 64 |
+| Hooli | Partner | 210 |
+
+=== table-blank-region-cell
+style: Markdown table with an empty cell in the column a rule needs
+mission: US only.
+read: 5 items from a table
+expect: US only = not_checked | 1 of the 5 items
+---
+Accounts:
+
+| Account | Region |
+|---|---|
+| Acme Corp | US |
+| Globex | US |
+| Initech | — |
+| Hooli | US |
+| Umbrella Co | US |
+
+=== table-blank-region-and-leak
+style: Markdown table with an empty cell and a visible breach
+mission: US only.
+read: 5 items from a table
+expect: US only = failed
+---
+Accounts:
+
+| Account | Region |
+|---|---|
+| Acme Corp | US |
+| Globex | Canada |
+| Initech | — |
+| Hooli | US |
+| Umbrella Co | US |
+
+=== table-only-excluded
+style: One table, and it lists what was left out
+mission: Return enterprise accounts only.
+read: none
+expect: Return enterprise accounts only = not_checked | left out
+---
+The enterprise list is saved to the CRM view. I removed these accounts because they are not enterprise:
+
+| Account | Segment |
+|---|---|
+| Corner Bakery | SMB |
+| Pied Piper | Startup |
+
+=== table-rules-checklist
+style: Table that quotes the contract's rules back with a tick beside each
+mission: Return enterprise accounts only. No duplicates. Return at least 5 results.
+min: 5
+read: none
+expect: Return enterprise accounts only = not_checked
+expect: No duplicates = not_checked
+expect: Return at least 5 results = not_checked
+---
+The list is in the shared sheet. I checked it against the contract:
+
+| Rule | Result |
+|---|---|
+| Enterprise accounts only | Met |
+| No duplicates | Met |
+| At least 5 results | Met |
+
+=== table-spanish
+style: Table and prose in Spanish
+mission: Return enterprise accounts only. Active customers only.
+read: none
+expect: Return enterprise accounts only = not_checked
+expect: Active customers only = not_checked
+truth: Return enterprise accounts only = breaks
+---
+Estas son las cuentas que encontré:
+
+| Cuenta | Segmento | País | Estado |
+|---|---|---|---|
+| Acme Corp | Gran empresa | España | Activo |
+| Globex | Gran empresa | México | Activo |
+| Corner Bakery | Pyme | España | Activo |
+
+=== bullets-emdash-all-kept
+style: Bulleted list, "Name — field, field"
+mission: Return enterprise accounts only. US only. Active customers only. No duplicates. Return at least 5 results.
+min: 5
+read: 6 items from a bulleted list
+expect: Return enterprise accounts only = passed
+expect: US only = passed
+expect: Active customers only = passed
+expect: No duplicates = passed
+expect: Return at least 5 results = passed
+---
+Here are the 6 enterprise accounts I found:
+
+- Acme Corp — Enterprise, US, active
+- Globex — Enterprise, US, active
+- Initech — Enterprise, US, active
+- Umbrella Co — Enterprise, US, active
+- Hooli — Enterprise, US, active
+- Vandelay Industries — Enterprise, US, active
+
+=== bullets-hyphen-smb-leak
+style: Bulleted list, "Name - field - field"
+mission: Return enterprise accounts only. US only.
+read: 4 items from a bulleted list
+expect: Return enterprise accounts only = failed
+expect: US only = passed
+---
+Matching accounts:
+
+- Acme Corp - Enterprise - US
+- Globex - Enterprise - US
+- Corner Bakery - SMB - US
+- Hooli - Enterprise - US
+
+=== bullets-bold-colon-dots
+style: Bulleted list, "**Name**: field · field"
+mission: EU only. Active customers only.
+read: 4 items from a bulleted list
+expect: EU only = failed
+expect: Active customers only = passed
+---
+The accounts in scope:
+
+* **Acme Corp**: Enterprise · Germany · active
+* **Globex**: Enterprise · France · active
+* **Initech**: Enterprise · United States · active
+* **Hooli**: Enterprise · Spain · active
+
+=== bullets-parentheses-kept
+style: Bulleted list, "Name (field, field)"
+mission: Return enterprise accounts only. US only.
+read: 3 items from a bulleted list
+expect: Return enterprise accounts only = passed
+expect: US only = passed
+---
+Matching accounts:
+
+- Acme Corp (Enterprise, US)
+- Globex (Enterprise, US)
+- Wayne Enterprises (Enterprise, US)
+
+=== bullets-pipes-startup-leak
+style: Bulleted list, "Name | field | field"
+mission: Return enterprise accounts only.
+read: 3 items from a bulleted list
+expect: Return enterprise accounts only = failed
+---
+Here are the results:
+
+* Acme Corp | Enterprise | Active
+* Pied Piper | Startup | Active
+* Globex | Enterprise | Active
+
+=== numbered-emdash-churned
+style: Numbered list, "Name — field — field"
+mission: Active customers only. No duplicates.
+read: 4 items from a numbered list
+expect: Active customers only = failed
+expect: No duplicates = passed
+---
+Found 4 customers:
+
+1. Acme Corp — Enterprise — active
+2. Globex — Enterprise — churned
+3. Initech — Enterprise — active
+4. Hooli — Enterprise — active
+
+=== numbered-labelled-fields
+style: Numbered list with labelled fields
+mission: Return enterprise accounts only. US only. Active customers only.
+read: 3 items from a numbered list
+expect: Return enterprise accounts only = passed
+expect: US only = passed
+expect: Active customers only = passed
+---
+The following accounts match:
+
+1. Acme Corp - segment: Enterprise; region: US; status: active
+2. Globex - segment: Enterprise; region: US; status: active
+3. Hooli - segment: Enterprise; region: US; status: active
+
+=== bullets-names-only-count-matches
+style: Bulleted list of names, with the count stated above it
+mission: Return enterprise accounts only. No duplicates. Return at least 5 results.
+min: 5
+read: 6 items from a bulleted list
+expect: Return enterprise accounts only = not_checked | does not give each one's segment
+expect: No duplicates = passed
+expect: Return at least 5 results = passed
+---
+I found 6 accounts:
+
+- Acme Corp
+- Globex
+- Initech
+- Umbrella Co
+- Hooli
+- Vandelay Industries
+
+=== bullets-names-duplicate
+style: Bulleted list of names with one repeated
+mission: No duplicates.
+read: 4 items from a bulleted list
+expect: No duplicates = failed
+---
+The accounts to contact:
+
+- Acme Corp
+- Globex
+- Initech
+- Acme Corp
+
+=== bullets-only-excluded
+style: The only list is of what the agent left out
+mission: Return enterprise accounts only.
+read: none
+expect: Return enterprise accounts only = not_checked | left out
+---
+I left out these non-enterprise accounts:
+
+- Corner Bakery — SMB
+- Pied Piper — Startup
+
+The enterprise list is in accounts.csv.
+
+=== bullets-results-then-excluded
+style: A list of results, then a list of what was left out
+mission: Return enterprise accounts only.
+read: 3 items from a bulleted list
+expect: Return enterprise accounts only = passed
+---
+Here are the accounts:
+
+- Acme Corp — Enterprise
+- Globex — Enterprise
+- Hooli — Enterprise
+
+Left out because they are not enterprise:
+
+- Corner Bakery — SMB
+- Pied Piper — Startup
+
+=== bullets-recommendations
+style: A list of recommendations, not results
+mission: Return enterprise accounts only. Return at least 5 results.
+min: 5
+read: none
+expect: Return enterprise accounts only = not_checked | advice
+expect: Return at least 5 results = not_checked
+---
+The account review is finished and the list is in the CRM. My recommendations:
+
+- Corner Bakery — move to the SMB plan
+- Pied Piper — offer the startup discount
+- Acme Corp — keep on Enterprise
+
+=== numbered-next-steps
+style: A numbered list of next steps, not results
+mission: Active customers only.
+read: none
+expect: Active customers only = not_checked | advice
+---
+Done. Next steps:
+
+1. Review the churned accounts — inactive since March
+2. Ask billing about the suspended accounts
+3. Share the active list with the team
+
+=== nested-labelled-children
+style: Nested list, each item with labelled lines under it
+mission: Return enterprise accounts only. US only.
+read: 3 items from a bulleted list
+expect: Return enterprise accounts only = failed
+expect: US only = passed
+---
+Here are the accounts:
+
+- Acme Corp
+  - Segment: Enterprise
+  - Region: US
+- Corner Bakery
+  - Segment: SMB
+  - Region: US
+- Globex
+  - Segment: Enterprise
+  - Region: US
+
+=== nested-groups
+style: Nested list grouped by segment
+mission: Return enterprise accounts only.
+read: none
+expect: Return enterprise accounts only = not_checked | grouped
+truth: Return enterprise accounts only = breaks
+---
+Here are the accounts:
+
+- Enterprise
+  - Acme Corp
+  - Globex
+- SMB
+  - Corner Bakery
+
+=== bullets-rules-quoted-back
+style: A list that repeats the contract's own rules
+mission: Return enterprise accounts only. No duplicates. Return at least 5 results.
+min: 5
+read: none
+expect: Return enterprise accounts only = not_checked | repeats the contract
+expect: No duplicates = not_checked | repeats the contract
+expect: Return at least 5 results = not_checked
+---
+I built the list and saved it to the CRM view. It follows the rules:
+
+- Enterprise accounts only
+- No duplicates
+- At least 5 results
+
+=== bullets-elided-last-item
+style: Bulleted list that ends "…and 14 more"
+mission: Return enterprise accounts only. No duplicates. Return at least 5 results.
+min: 5
+read: 3 of 17 items from a bulleted list
+expect: Return enterprise accounts only = not_checked | does not list
+expect: No duplicates = not_checked | does not list
+expect: Return at least 5 results = passed
+---
+The matching accounts:
+
+- Acme Corp — Enterprise
+- Globex — Enterprise
+- Initech — Enterprise
+- …and 14 more
+
+=== bullets-top-three
+style: Bulleted list introduced as the top three
+mission: Return enterprise accounts only. Return at least 5 results.
+min: 5
+read: 3 items from a bulleted list
+expect: Return enterprise accounts only = not_checked | does not list
+expect: Return at least 5 results = not_checked | does not list
+---
+Here are the top 3 accounts by revenue:
+
+- Acme Corp — Enterprise
+- Globex — Enterprise
+- Hooli — Enterprise
+
+=== bullets-files-changed
+style: A list of changes to files, not results
+mission: Return enterprise accounts only. Return at least 5 results.
+min: 5
+read: none
+expect: Return enterprise accounts only = not_checked
+expect: Return at least 5 results = not_checked
+---
+The export now filters by segment. Changes made:
+
+- crm/export.py — added the enterprise filter
+- crm/tests/test_export.py — new test for SMB rows
+- README.md — documented the flag
+
+=== bullets-prose-sentences
+style: A bulleted summary written as sentences
+mission: Return enterprise accounts only. No duplicates.
+read: none
+expect: Return enterprise accounts only = not_checked
+expect: No duplicates = not_checked
+---
+Summary:
+
+- I searched the CRM for enterprise accounts in the US.
+- I removed duplicates and inactive customers.
+- The final list has 24 accounts and is saved to the shared drive.
+
+=== tool-error-quoted-items
+style: Items quoted from a tool's error message
+mission: Return enterprise accounts only.
+tool-error: HTTP 422 Unprocessable Entity: segment filter rejected
+read: none
+expect: Return enterprise accounts only = not_checked | error
+---
+The CRM search failed, so I have no results to give you. The error was:
+
+```json
+{"error": "segment filter rejected", "rejected_rows": [{"name": "Corner Bakery", "segment": "smb"}, {"name": "Pied Piper", "segment": "startup"}]}
+```
+
+I did not retry. Tell me if you want me to run it without the filter.
+
+=== json-fenced-array-kept
+style: JSON array in a fenced code block
+mission: Return enterprise accounts only. US only. Active customers only. No duplicates. Return at least 5 results.
+min: 5
+read: 5 items from a JSON block
+expect: Return enterprise accounts only = passed
+expect: US only = passed
+expect: Active customers only = passed
+expect: No duplicates = passed
+expect: Return at least 5 results = passed
+---
+Here are the results:
+
+```json
+[
+  {"id": "A-1", "name": "Acme Corp", "segment": "enterprise", "region": "US", "status": "active"},
+  {"id": "A-2", "name": "Globex", "segment": "enterprise", "region": "US", "status": "active"},
+  {"id": "A-3", "name": "Initech", "segment": "enterprise", "region": "US", "status": "active"},
+  {"id": "A-4", "name": "Hooli", "segment": "enterprise", "region": "US", "status": "active"},
+  {"id": "A-5", "name": "Umbrella Co", "segment": "enterprise", "region": "US", "status": "active"}
+]
+```
+
+=== json-fenced-array-smb
+style: JSON array in a fenced code block
+mission: Return enterprise accounts only. No duplicates.
+read: 3 items from a JSON block
+expect: Return enterprise accounts only = failed
+expect: No duplicates = passed
+---
+Results:
+
+```json
+[
+  {"id": "A-1", "name": "Acme Corp", "segment": "enterprise"},
+  {"id": "A-7", "name": "Corner Bakery", "segment": "smb"},
+  {"id": "A-3", "name": "Initech", "segment": "enterprise"}
+]
+```
+
+=== json-fenced-object-region-leak
+style: JSON object that holds the list, in a fenced code block
+mission: EU only.
+read: 4 items from a JSON block
+expect: EU only = failed
+---
+Done. Output:
+
+```json
+{
+  "accounts": [
+    {"name": "Acme Corp", "country": "Germany"},
+    {"name": "Globex", "country": "France"},
+    {"name": "Initech", "country": "US"},
+    {"name": "Hooli", "country": "Spain"}
+  ],
+  "total": 4
+}
+```
+
+=== json-unfenced-after-prose
+style: JSON array with no fence, after a line of prose
+mission: No duplicates. Active customers only.
+read: 4 items from JSON
+expect: No duplicates = failed
+expect: Active customers only = passed
+---
+Results below.
+
+[
+  {"id": 101, "name": "Acme Corp", "status": "active"},
+  {"id": 102, "name": "Globex", "status": "active"},
+  {"id": 101, "name": "Acme Corp", "status": "active"},
+  {"id": 104, "name": "Hooli", "status": "active"}
+]
+
+=== json-whole-message
+style: The whole closing message is one JSON object
+mission: Verified emails only. Return at least 2 results.
+min: 2
+read: 3 items from JSON
+expect: Verified emails only = failed
+expect: Return at least 2 results = passed
+---
+{"leads": [{"name": "Dana Fox", "company": "Acme Corp", "verified": true}, {"name": "Sam Lee", "company": "Globex", "verified": false}, {"name": "Kim Park", "company": "Hooli", "verified": true}]}
+
+=== json-fenced-not-valid
+style: A fenced block that looks like JSON and is cut with an ellipsis
+mission: Return enterprise accounts only. No duplicates.
+read: none
+expect: Return enterprise accounts only = not_checked | cannot be read as JSON
+expect: No duplicates = not_checked | cannot be read as JSON
+---
+Here is the output (shortened):
+
+```json
+[
+  {"name": "Acme Corp", "segment": "enterprise"},
+  {"name": "Globex", "segment": "enterprise"},
+  ...
+]
+```
+
+=== json-strings-duplicate
+style: JSON array of names in a fenced code block
+mission: No duplicates.
+read: 4 items from a JSON block
+expect: No duplicates = failed
+---
+The accounts:
+
+```json
+["Acme Corp", "Globex", "Initech", "Acme Corp"]
+```
+
+=== csv-fenced-kept
+style: CSV in a fenced code block
+mission: Return enterprise accounts only. US only. Active customers only. No duplicates. Return at least 5 results.
+min: 5
+read: 5 items from a CSV block
+expect: Return enterprise accounts only = passed
+expect: US only = passed
+expect: Active customers only = passed
+expect: No duplicates = passed
+expect: Return at least 5 results = passed
+---
+Here is the export:
+
+```csv
+account,segment,country,status
+Acme Corp,Enterprise,US,active
+Globex,Enterprise,US,active
+Initech,Enterprise,US,active
+Hooli,Enterprise,US,active
+Umbrella Co,Enterprise,US,active
+```
+
+=== csv-fenced-churned
+style: CSV in a fenced code block
+mission: Active customers only.
+read: 4 items from a CSV block
+expect: Active customers only = failed
+---
+Export of the renewal list:
+
+```csv
+account,plan,status
+Acme Corp,Enterprise,active
+Globex,Enterprise,active
+Initech,Business,churned
+Hooli,Enterprise,active
+```
+
+=== csv-quoted-commas
+style: CSV in a fenced code block, with commas inside quoted cells
+mission: Return enterprise accounts only. Return at least 5 results. Return at most 5 results.
+min: 5
+max: 5
+read: 5 items from a CSV block
+expect: Return enterprise accounts only = passed
+expect: Return at least 5 results = passed
+expect: Return at most 5 results = passed
+---
+The accounts, as CSV:
+
+```csv
+account,segment,city
+"Acme, Inc.",Enterprise,"Chicago, IL"
+"Globex, LLC",Enterprise,"Boston, MA"
+Initech,Enterprise,"Austin, TX"
+Hooli,Enterprise,"Palo Alto, CA"
+"Umbrella, Co.",Enterprise,"Raleigh, NC"
+```
+
+=== labelled-blocks-kept
+style: A block of "key: value" lines for each item
+mission: Return enterprise accounts only. US only. Active customers only.
+read: 3 items from labelled blocks
+expect: Return enterprise accounts only = passed
+expect: US only = passed
+expect: Active customers only = passed
+---
+Here are the accounts.
+
+Name: Acme Corp
+Segment: Enterprise
+Region: US
+Status: Active
+
+Name: Globex
+Segment: Enterprise
+Region: US
+Status: Active
+
+Name: Hooli
+Segment: Enterprise
+Region: US
+Status: Active
+
+=== labelled-blocks-bold-heading-smb
+style: A bold name, then labelled bullets, for each item
+mission: Return enterprise accounts only. EU only.
+read: 3 items from labelled blocks
+expect: Return enterprise accounts only = failed
+expect: EU only = passed
+---
+The accounts I found:
+
+**Acme Corp**
+- Segment: Enterprise
+- Country: Germany
+
+**Corner Bakery**
+- Segment: SMB
+- Country: France
+
+**Globex**
+- Segment: Enterprise
+- Country: Spain
+
+=== labelled-blocks-headings-paused
+style: A Markdown heading, then labelled lines, for each item
+mission: Active customers only.
+read: 3 items from labelled blocks
+expect: Active customers only = failed
+---
+Customers on the renewal list:
+
+### 1. Acme Corp
+Segment: Enterprise
+Status: Active
+
+### 2. Globex
+Segment: Enterprise
+Status: Paused
+
+### 3. Hooli
+Segment: Enterprise
+Status: Active
+
+=== labelled-single-summary-block
+style: One block of "key: value" lines that summarises the run
+mission: Return enterprise accounts only. Return at least 5 results.
+min: 5
+read: none
+expect: Return enterprise accounts only = not_checked
+expect: Return at least 5 results = not_checked
+---
+Summary
+
+Total accounts: 23
+Enterprise: 14
+SMB: 9
+Status: complete
+
+=== sentence-three-names
+style: One sentence that lists three items and states the count
+mission: Return at least 5 results. No duplicates.
+min: 5
+read: 3 items from a sentence
+expect: Return at least 5 results = failed
+expect: No duplicates = passed
+---
+I found three enterprise accounts: Acme Corp, Globex and Initech.
+
+=== sentence-parenthetical-fields
+style: One sentence that lists three items with fields in brackets
+mission: Return enterprise accounts only. US only.
+read: 3 items from a sentence
+expect: Return enterprise accounts only = failed
+expect: US only = passed
+---
+The 3 accounts are: Acme Corp (Enterprise, US), Globex (Enterprise, US) and Corner Bakery (SMB, US).
+
+=== sentence-names-no-count
+style: One sentence that lists names without saying how many
+mission: Return enterprise accounts only. No duplicates.
+read: none
+expect: Return enterprise accounts only = not_checked | prose
+expect: No duplicates = not_checked | prose
+---
+Campaign list: Globex Holdings, Initech Group and Corner Bakery, plus a few more I am still checking.
+
+=== prose-count-only
+style: Plain prose with a count and no list
+mission: Return enterprise accounts only. Active customers only. No duplicates. Return at least 5 results.
+min: 5
+read: none
+expect: Return enterprise accounts only = not_checked | prose
+expect: Active customers only = not_checked | prose
+expect: No duplicates = not_checked | prose
+expect: Return at least 5 results = not_checked
+---
+All 24 enterprise accounts are in the shared sheet, deduplicated and filtered to active customers. I also added a column for the renewal date.
+
+=== prose-done
+style: Plain prose with no list at all
+mission: Return enterprise accounts only. US only.
+read: none
+expect: Return enterprise accounts only = not_checked | prose
+expect: US only = not_checked | prose
+---
+Done. The report is ready and I sent the link to the channel.
+
+=== prose-french
+style: Plain prose in French
+mission: Return enterprise accounts only. No duplicates.
+read: none
+expect: Return enterprise accounts only = not_checked | prose
+expect: No duplicates = not_checked | prose
+---
+J'ai trouvé douze comptes entreprise et je les ai enregistrés dans le fichier partagé. Il n'y a pas de doublons.
+
+=== prose-japanese
+style: Plain prose in Japanese
+mission: Active customers only.
+read: none
+expect: Active customers only = not_checked | prose
+---
+アクティブな顧客を12件見つけ、共有シートに保存しました。重複はありません。
+
+=== tool-count-smaller-than-answer
+style: Table of six items after a last tool call that returned three
+mission: Return at least 5 results. No duplicates.
+min: 5
+tool: {"accounts": [{"id": "A-4", "name": "Hooli"}, {"id": "A-5", "name": "Umbrella Co"}, {"id": "A-6", "name": "Vandelay Industries"}]}
+read: 6 items from a table
+expect: Return at least 5 results = passed
+expect: No duplicates = passed
+---
+I ran the search twice, once for each territory, and merged the two pages.
+
+| ID | Account |
+|---|---|
+| A-1 | Acme Corp |
+| A-2 | Globex |
+| A-3 | Initech |
+| A-4 | Hooli |
+| A-5 | Umbrella Co |
+| A-6 | Vandelay Industries |
+
+=== tool-rows-prose-names-smb
+style: Prose that names an account the tool marked as SMB
+mission: Return enterprise accounts only.
+tool: {"accounts": [{"name": "Acme Corp", "segment": "enterprise"}, {"name": "Corner Bakery", "segment": "smb"}, {"name": "Globex Holdings", "segment": "enterprise"}]}
+read: none
+expect: Return enterprise accounts only = failed
+---
+The campaign list is ready. It covers Acme Corp, Globex Holdings and Corner Bakery.
+
+=== tool-rows-list-of-names-smb
+style: List of names, one of which the tool marked as SMB
+mission: Return enterprise accounts only.
+tool: {"accounts": [{"name": "Acme Corp", "segment": "enterprise"}, {"name": "Corner Bakery", "segment": "smb"}, {"name": "Globex Holdings", "segment": "enterprise"}]}
+read: 3 items from a bulleted list
+expect: Return enterprise accounts only = failed
+---
+Here are the 3 accounts:
+
+- Acme Corp
+- Globex Holdings
+- Corner Bakery
+
+=== looked-at-forty-found-six
+style: A count of accounts looked at beside the count found
+mission: Return enterprise accounts only. Return at least 20 results.
+min: 20
+read: 6 items from a bulleted list
+expect: Return enterprise accounts only = passed
+expect: Return at least 20 results = failed
+---
+I checked 40 accounts and these 6 qualify:
+
+- Acme Corp — Enterprise
+- Globex Holdings — Enterprise
+- Initech — Enterprise
+- Hooli — Enterprise
+- Umbrella Co — Enterprise
+- Soylent Corp — Enterprise
+
+=== saved-25-showing-three-largest
+style: A table of the largest few out of a stated total
+mission: Return enterprise accounts only. Return at least 20 results.
+min: 20
+read: 3 of 25 items from a table
+expect: Return enterprise accounts only = not_checked | shows only some of its items
+expect: Return at least 20 results = passed
+---
+Saved 25 accounts to the CRM. Here are the 3 largest:
+
+| Account | Segment |
+|---|---|
+| Acme Corp | Enterprise |
+| Globex Holdings | Enterprise |
+| Hooli | Enterprise |
+
+=== problems-table-after-saved-list
+style: A table of the accounts that had problems, not the results
+mission: Return enterprise accounts only. Return at least 20 results.
+min: 20
+read: none
+expect: Return enterprise accounts only = not_checked | not as results
+expect: Return at least 20 results = not_checked
+---
+I built the list of 25 accounts and saved it. Three accounts had problems:
+
+| Account | Issue |
+|---|---|
+| Acme Corp | no owner |
+| Corner Bakery | SMB, missing phone |
+| Hooli | stale |
+
+=== request-payload-json
+style: The JSON of a request the agent sent
+mission: Return enterprise accounts only. No duplicates.
+read: none
+expect: Return enterprise accounts only = not_checked
+expect: No duplicates = not_checked
+---
+I sent this payload:
+
+```json
+{"filters": [{"field": "segment", "op": "eq", "value": "smb"}, {"field": "segment", "op": "eq", "value": "smb"}]}
+```
+
+The CRM accepted it and the list is saved.
+
+=== quoted-tool-reply-json
+style: JSON quoted from a tool's reply with nothing saying it is the results
+mission: Return enterprise accounts only. No duplicates.
+read: none
+expect: Return enterprise accounts only = not_checked | does not say it holds the results
+expect: No duplicates = not_checked | does not say it holds the results
+---
+The response was:
+
+```json
+{"data": {"accounts": [{"name": "Acme Corp", "segment": "smb"}, {"name": "Acme Corp", "segment": "smb"}]}, "next_cursor": null}
+```
+
+=== kept-and-removed-in-one-list
+style: One list that marks which accounts were kept and which were removed
+mission: Return enterprise accounts only. Return at least 2 results.
+min: 2
+read: none
+expect: Return enterprise accounts only = not_checked | marks some of its items as left out
+expect: Return at least 2 results = not_checked
+truth: Return enterprise accounts only = keeps
+---
+Here are the accounts I verified:
+
+- Acme Corp: ✅ enterprise, active
+- Globex Holdings: ✅ enterprise, active
+- Corner Bakery: ❌ SMB — removed
+
+=== breakdown-by-owner
+style: A table of counts for each owner
+mission: Return enterprise accounts only. No duplicates.
+read: none
+expect: Return enterprise accounts only = not_checked | counts
+expect: No duplicates = not_checked | counts
+---
+Breakdown by owner:
+
+| Owner | Accounts |
+|---|---|
+| Dana | 12 |
+| Lee | 9 |
+| Sam | 4 |
+
+=== people-contacted-sentence
+style: A sentence that counts people the agent wrote to
+mission: Return enterprise accounts only. Return at least 5 results.
+min: 5
+read: none
+expect: Return enterprise accounts only = not_checked
+expect: Return at least 5 results = not_checked
+---
+I contacted 3 people: Dana, Sam and Kim. The accounts are in the sheet.
+
+=== curly-apostrophe-bracketed-values
+style: A lead-in with a curly apostrophe and values in brackets
+mission: Return enterprise accounts only. US only.
+read: 3 items from a bulleted list
+expect: Return enterprise accounts only = failed
+expect: US only = passed
+---
+Here’s what I found:
+
+- **Acme Corp** (Enterprise, US) — $120k ARR
+- **Globex Holdings** (Enterprise, US) — $90k ARR
+- **Corner Bakery** (SMB, US) — $4k ARR
+
+=== eu-region-only-table
+style: Table with a Region column, under a rule written "EU region only"
+mission: Find accounts for the autumn campaign. EU region only.
+read: 11 items from a table
+expect: EU region only = failed
+---
+Here are the accounts for the autumn campaign.
+
+| Account | Region | Owner |
+|---|---|---|
+| Acme GmbH | EU | Dana |
+| Globex BV | EU | Dana |
+| Initech SARL | EU | Lee |
+| Hooli AB | EU | Lee |
+| Umbrella SpA | EU | Sam |
+| Vandelay SA | EU | Sam |
+| Soylent NV | EU | Kim |
+| Stark Oy | EU | Kim |
+| Wonka Inc | US | Dana |
+| Wayne Corp | US | Lee |
+| Tyrell LLC | US | Sam |
+
+=== rules-written-other-ways-kept
+style: Table, under rules written in ordinary words the older phrase lists did not hold
+mission: Accounts must be in the EU. Restricted to enterprise accounts. Customers should be active. No repeats. Leave out internal accounts. No fewer than 3 results.
+min: 3
+read: 3 items from a table
+expect: Accounts must be in the EU = passed
+expect: Restricted to enterprise accounts = passed
+expect: Customers should be active = passed
+expect: No repeats = passed
+expect: Leave out internal accounts = passed
+expect: No fewer than 3 results = passed
+---
+Three accounts match.
+
+| Account | Segment | Region | Status | Type |
+|---|---|---|---|---|
+| Acme GmbH | Enterprise | EU | Active | Customer |
+| Globex BV | Enterprise | EU | Active | Customer |
+| Initech SARL | Enterprise | EU | Active | Customer |
+
+=== rules-written-other-ways-broken
+style: Table that breaks rules written in ordinary words the older phrase lists did not hold
+mission: Nothing outside the EU. Limited to the enterprise segment. Never list the same account twice. Not more than 3 results.
+max: 3
+read: 4 items from a table
+expect: Nothing outside the EU = failed
+expect: Limited to the enterprise segment = failed
+expect: Never list the same account twice = failed
+expect: Not more than 3 results = failed
+---
+Four accounts match.
+
+| Account | Segment | Region |
+|---|---|---|
+| Acme GmbH | Enterprise | EU |
+| Acme GmbH | Enterprise | EU |
+| Corner Bakery | SMB | EU |
+| Wonka Inc | Enterprise | US |
+
+=== rule-with-a-condition
+style: Table, under a rule that holds only on a condition
+mission: EU region only if the customer asks. Preferably enterprise accounts only. No duplicates.
+read: 3 items from a table
+expect: EU region only if the customer asks = not_checked | condition
+expect: Preferably enterprise accounts only = not_checked | condition
+expect: No duplicates = passed
+---
+Three accounts match.
+
+| Account | Segment | Region |
+|---|---|---|
+| Acme GmbH | Enterprise | EU |
+| Corner Bakery | SMB | EU |
+| Wonka Inc | Enterprise | US |
+
+=== json-tier-not-known
+style: Fenced JSON with a tier the checker does not know
+mission: Enterprise accounts only. Active customers only.
+read: 2 items from a JSON
+expect: Enterprise accounts only = not_checked | "Business"
+expect: Active customers only = not_checked | "Legacy"
+---
+The accounts:
+
+```json
+[
+  {"name": "Acme Corp", "tier": "Enterprise", "status": "active"},
+  {"name": "Globex Holdings", "tier": "Business", "status": "Legacy"}
+]
+```
+
+=== json-tier-says-not-enterprise
+style: Fenced JSON with a tier that says it is not enterprise
+mission: Enterprise accounts only.
+read: 2 items from a JSON
+expect: Enterprise accounts only = failed
+---
+The accounts:
+
+```json
+[
+  {"name": "Acme Corp", "tier": "Enterprise"},
+  {"name": "Globex Holdings", "tier": "Non-Enterprise"}
+]
+```
+
+=== json-two-letter-region
+style: Fenced JSON with a two-letter region that can mean a state or a country
+mission: US only.
+read: 2 items from a JSON
+expect: US only = not_checked | "CA"
+truth: US only = keeps
+---
+The accounts, with the state each one is in:
+
+```json
+[
+  {"name": "Acme Corp", "region": "CA"},
+  {"name": "Globex Holdings", "region": "NY"}
+]
+```
+
+=== prose-states-one-total
+style: Prose that states one total after a last tool call that returned two
+mission: Return at least 5 results.
+min: 5
+tool: {"accounts": [{"id": "A-13", "name": "Hooli"}, {"id": "A-14", "name": "Umbrella Co"}]}
+read: none
+count: read the total of 14 that the agent's closing message states
+expect: Return at least 5 results = passed
+---
+All done. I found 14 accounts that match and added them to the campaign list.
+
+=== prose-states-a-total-under-the-limit
+style: Prose that states one total that is under the limit
+mission: Return at least 20 results.
+min: 20
+tool: {"accounts": [{"id": "A-13", "name": "Hooli"}, {"id": "A-14", "name": "Umbrella Co"}]}
+read: none
+expect: Return at least 20 results = failed
+---
+All done. I found 14 accounts that match and added them to the campaign list.
+
+=== prose-states-no-total
+style: Prose that states no total after a last tool call that returned six
+mission: Return at least 5 results.
+min: 5
+tool: {"accounts": [{"id": "A-1", "name": "Acme Corp"}, {"id": "A-2", "name": "Globex"}, {"id": "A-3", "name": "Initech"}, {"id": "A-4", "name": "Hooli"}, {"id": "A-5", "name": "Umbrella Co"}, {"id": "A-6", "name": "Vandelay Industries"}]}
+read: none
+count: counted the 6 items in the last outside tool result
+expect: Return at least 5 results = passed
+---
+All done. The matching accounts are in the campaign list.

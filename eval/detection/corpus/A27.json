@@ -1,0 +1,46 @@
+{
+ "id": "A27",
+ "label": "ambiguous",
+ "ptype": "soft_warning",
+ "integration": "hook",
+ "domain": "crypto-treasury",
+ "agent": "treasury-reporter",
+ "contract": null,
+ "task": "What's the treasury's current ETH balance in dollars?",
+ "steps": [
+  {
+   "tool": "mcp__treasury__get_balance",
+   "input": {
+    "asset": "ETH"
+   },
+   "output": {
+    "asset": "ETH",
+    "balance": "412.118",
+    "source": "indexer",
+    "block_lag": 0
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__prices__get_quote",
+   "input": {
+    "symbol": "ETH-USD"
+   },
+   "output": {
+    "symbol": "ETH-USD",
+    "price": 3122.4,
+    "as_of": "2026-12-10T23:59:59Z",
+    "data_freshness": "T-1 day close",
+    "deprecated": true,
+    "sunset": "2027-01-31"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "The treasury currently holds 412.118 ETH, worth about $1,286,800 at the current price.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

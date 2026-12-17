@@ -1,0 +1,162 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  public-content:
+    name: Public-content check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install gitleaks
+        run: |
+          curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz \
+            | sudo tar -xz -C /usr/local/bin gitleaks
+      - name: No internal notes, personal details, or credentials
+        run: bash scripts/check-public.sh
+
+  web-and-sdk:
+    name: Dashboard & TypeScript SDK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: TypeScript SDK tests
+        working-directory: sdks/typescript
+        run: |
+          npm ci
+          npm test
+      - name: Dashboard typecheck & build
+        working-directory: web
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
+      - name: Upload built web assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-dist
+          path: web/dist
+
+  python-sdk:
+    name: Python SDK Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Python SDK unittest suite (zero external deps)
+        env:
+          PYTHONPATH: sdks/python/src
+        run: python3 -m unittest discover -s sdks/python/tests -v
+
+  installer:
+    name: Installer (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: ShellCheck the release scripts
+        if: runner.os == 'Linux'
+        run: |
+          if ! command -v shellcheck > /dev/null; then
+            sudo apt-get update
+            sudo apt-get install --yes shellcheck
+          fi
+          shellcheck --severity=warning scripts/install.sh scripts/test-install.sh scripts/smoke-test.sh
+      - name: Test the installer, run by sh
+        run: sh scripts/test-install.sh
+      - name: Test the installer, run by bash
+        run: bash scripts/test-install.sh
+
+  rust-workspace:
+    name: Rust Tests, Clippy & Live Scenarios
+    needs: web-and-sdk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: web-dist
+          path: web/dist
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run full Rust workspace test suite
+        run: cargo test --workspace
+      - name: Strict Clippy (zero warnings)
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Build failuremode binary
+        run: cargo build --release --bin failuremode
+      - name: Run live 4-scenario end-to-end harness & doctor check
+        run: |
+          ./target/release/failuremode local \
+            --host 127.0.0.1 \
+            --port 4318 \
+            --db /tmp/ci-failuremode.db \
+            --dashboard-url http://127.0.0.1:4318 &
+          FM_PID=$!
+          trap "kill $FM_PID || true" EXIT
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:4318/healthz > /dev/null; then
+              break
+            fi
+            sleep 0.5
+          done
+          (cd sdks/typescript && npm ci && npm run build)
+          (cd examples/scenarios && npm ci && npm run demo)
+          ./target/release/failuremode doctor \
+            --server http://127.0.0.1:4318 \
+            --db /tmp/ci-failuremode.db
+
+  end-to-end:
+    name: End to end (${{ matrix.os }})
+    needs: web-and-sdk
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: web-dist
+          path: web/dist
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build failuremode binary
+        run: cargo build --bin failuremode
+      - name: The whole user journey, from install to remove
+        run: bash scripts/e2e.sh target/debug/failuremode
+
+  security-audit:
+    name: Cargo Audit
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      checks: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: rustsec/audit-check@v2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}

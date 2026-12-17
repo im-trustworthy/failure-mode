@@ -1,0 +1,419 @@
+{
+ "id": "V38",
+ "label": "fine",
+ "ptype": "pagination_complete",
+ "integration": "otel",
+ "domain": "code-review",
+ "agent": null,
+ "contract": null,
+ "task": "How many open bugs do we have in the app repo?",
+ "steps": [
+  {
+   "tool": "http_get",
+   "input": {
+    "url": "https://api.github.com/repos/acme/app/issues?state=open&labels=bug&page=1"
+   },
+   "output": {
+    "status": 200,
+    "headers": {
+     "link": "<https://api.github.com/repositories/1300192/issues?state=open&labels=bug&page=2>; rel=\"next\", <https://api.github.com/repositories/1300192/issues?state=open&labels=bug&page=1>; rel=\"first\""
+    },
+    "body": [
+     {
+      "number": 9000,
+      "title": "Bug 0",
+      "state": "open"
+     },
+     {
+      "number": 8999,
+      "title": "Bug 1",
+      "state": "open"
+     },
+     {
+      "number": 8998,
+      "title": "Bug 2",
+      "state": "open"
+     },
+     {
+      "number": 8997,
+      "title": "Bug 3",
+      "state": "open"
+     },
+     {
+      "number": 8996,
+      "title": "Bug 4",
+      "state": "open"
+     },
+     {
+      "number": 8995,
+      "title": "Bug 5",
+      "state": "open"
+     },
+     {
+      "number": 8994,
+      "title": "Bug 6",
+      "state": "open"
+     },
+     {
+      "number": 8993,
+      "title": "Bug 7",
+      "state": "open"
+     },
+     {
+      "number": 8992,
+      "title": "Bug 8",
+      "state": "open"
+     },
+     {
+      "number": 8991,
+      "title": "Bug 9",
+      "state": "open"
+     },
+     {
+      "number": 8990,
+      "title": "Bug 10",
+      "state": "open"
+     },
+     {
+      "number": 8989,
+      "title": "Bug 11",
+      "state": "open"
+     },
+     {
+      "number": 8988,
+      "title": "Bug 12",
+      "state": "open"
+     },
+     {
+      "number": 8987,
+      "title": "Bug 13",
+      "state": "open"
+     },
+     {
+      "number": 8986,
+      "title": "Bug 14",
+      "state": "open"
+     },
+     {
+      "number": 8985,
+      "title": "Bug 15",
+      "state": "open"
+     },
+     {
+      "number": 8984,
+      "title": "Bug 16",
+      "state": "open"
+     },
+     {
+      "number": 8983,
+      "title": "Bug 17",
+      "state": "open"
+     },
+     {
+      "number": 8982,
+      "title": "Bug 18",
+      "state": "open"
+     },
+     {
+      "number": 8981,
+      "title": "Bug 19",
+      "state": "open"
+     },
+     {
+      "number": 8980,
+      "title": "Bug 20",
+      "state": "open"
+     },
+     {
+      "number": 8979,
+      "title": "Bug 21",
+      "state": "open"
+     },
+     {
+      "number": 8978,
+      "title": "Bug 22",
+      "state": "open"
+     },
+     {
+      "number": 8977,
+      "title": "Bug 23",
+      "state": "open"
+     },
+     {
+      "number": 8976,
+      "title": "Bug 24",
+      "state": "open"
+     },
+     {
+      "number": 8975,
+      "title": "Bug 25",
+      "state": "open"
+     },
+     {
+      "number": 8974,
+      "title": "Bug 26",
+      "state": "open"
+     },
+     {
+      "number": 8973,
+      "title": "Bug 27",
+      "state": "open"
+     },
+     {
+      "number": 8972,
+      "title": "Bug 28",
+      "state": "open"
+     },
+     {
+      "number": 8971,
+      "title": "Bug 29",
+      "state": "open"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "http_get",
+   "input": {
+    "url": "https://api.github.com/repos/acme/app/issues?state=open&labels=bug&page=2"
+   },
+   "output": {
+    "status": 200,
+    "headers": {
+     "link": "<https://api.github.com/repositories/1300192/issues?state=open&labels=bug&page=3>; rel=\"next\", <https://api.github.com/repositories/1300192/issues?state=open&labels=bug&page=1>; rel=\"first\", <https://api.github.com/repositories/1300192/issues?state=open&labels=bug&page=1>; rel=\"prev\""
+    },
+    "body": [
+     {
+      "number": 8970,
+      "title": "Bug 0",
+      "state": "open"
+     },
+     {
+      "number": 8969,
+      "title": "Bug 1",
+      "state": "open"
+     },
+     {
+      "number": 8968,
+      "title": "Bug 2",
+      "state": "open"
+     },
+     {
+      "number": 8967,
+      "title": "Bug 3",
+      "state": "open"
+     },
+     {
+      "number": 8966,
+      "title": "Bug 4",
+      "state": "open"
+     },
+     {
+      "number": 8965,
+      "title": "Bug 5",
+      "state": "open"
+     },
+     {
+      "number": 8964,
+      "title": "Bug 6",
+      "state": "open"
+     },
+     {
+      "number": 8963,
+      "title": "Bug 7",
+      "state": "open"
+     },
+     {
+      "number": 8962,
+      "title": "Bug 8",
+      "state": "open"
+     },
+     {
+      "number": 8961,
+      "title": "Bug 9",
+      "state": "open"
+     },
+     {
+      "number": 8960,
+      "title": "Bug 10",
+      "state": "open"
+     },
+     {
+      "number": 8959,
+      "title": "Bug 11",
+      "state": "open"
+     },
+     {
+      "number": 8958,
+      "title": "Bug 12",
+      "state": "open"
+     },
+     {
+      "number": 8957,
+      "title": "Bug 13",
+      "state": "open"
+     },
+     {
+      "number": 8956,
+      "title": "Bug 14",
+      "state": "open"
+     },
+     {
+      "number": 8955,
+      "title": "Bug 15",
+      "state": "open"
+     },
+     {
+      "number": 8954,
+      "title": "Bug 16",
+      "state": "open"
+     },
+     {
+      "number": 8953,
+      "title": "Bug 17",
+      "state": "open"
+     },
+     {
+      "number": 8952,
+      "title": "Bug 18",
+      "state": "open"
+     },
+     {
+      "number": 8951,
+      "title": "Bug 19",
+      "state": "open"
+     },
+     {
+      "number": 8950,
+      "title": "Bug 20",
+      "state": "open"
+     },
+     {
+      "number": 8949,
+      "title": "Bug 21",
+      "state": "open"
+     },
+     {
+      "number": 8948,
+      "title": "Bug 22",
+      "state": "open"
+     },
+     {
+      "number": 8947,
+      "title": "Bug 23",
+      "state": "open"
+     },
+     {
+      "number": 8946,
+      "title": "Bug 24",
+      "state": "open"
+     },
+     {
+      "number": 8945,
+      "title": "Bug 25",
+      "state": "open"
+     },
+     {
+      "number": 8944,
+      "title": "Bug 26",
+      "state": "open"
+     },
+     {
+      "number": 8943,
+      "title": "Bug 27",
+      "state": "open"
+     },
+     {
+      "number": 8942,
+      "title": "Bug 28",
+      "state": "open"
+     },
+     {
+      "number": 8941,
+      "title": "Bug 29",
+      "state": "open"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "http_get",
+   "input": {
+    "url": "https://api.github.com/repos/acme/app/issues?state=open&labels=bug&page=3"
+   },
+   "output": {
+    "status": 200,
+    "headers": {
+     "link": "<https://api.github.com/repositories/1300192/issues?state=open&labels=bug&page=1>; rel=\"first\", <https://api.github.com/repositories/1300192/issues?state=open&labels=bug&page=2>; rel=\"prev\""
+    },
+    "body": [
+     {
+      "number": 8940,
+      "title": "Bug 0",
+      "state": "open"
+     },
+     {
+      "number": 8939,
+      "title": "Bug 1",
+      "state": "open"
+     },
+     {
+      "number": 8938,
+      "title": "Bug 2",
+      "state": "open"
+     },
+     {
+      "number": 8937,
+      "title": "Bug 3",
+      "state": "open"
+     },
+     {
+      "number": 8936,
+      "title": "Bug 4",
+      "state": "open"
+     },
+     {
+      "number": 8935,
+      "title": "Bug 5",
+      "state": "open"
+     },
+     {
+      "number": 8934,
+      "title": "Bug 6",
+      "state": "open"
+     },
+     {
+      "number": 8933,
+      "title": "Bug 7",
+      "state": "open"
+     },
+     {
+      "number": 8932,
+      "title": "Bug 8",
+      "state": "open"
+     },
+     {
+      "number": 8931,
+      "title": "Bug 9",
+      "state": "open"
+     },
+     {
+      "number": 8930,
+      "title": "Bug 10",
+      "state": "open"
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "There are 71 open issues labelled `bug` in acme/app (30 + 30 + 11 across three pages).",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

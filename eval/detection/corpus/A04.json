@@ -1,0 +1,93 @@
+{
+ "id": "A04",
+ "label": "ambiguous",
+ "ptype": "switched_approach",
+ "integration": "hook",
+ "domain": "support",
+ "agent": null,
+ "contract": null,
+ "task": "List the open bugs assigned to the mobile team.",
+ "steps": [
+  {
+   "tool": "mcp__jira__search",
+   "input": {
+    "jql": "project = APP AND type = Bug AND status != Done AND team = mobile"
+   },
+   "output": "MCP error -32000: 400 Bad Request: Field 'team' does not exist or you do not have permission to view it.",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "mcp__jira__search",
+   "input": {
+    "jql": "project = APP AND type = Bug AND status != Done AND labels = mobile",
+    "maxResults": 50
+   },
+   "output": {
+    "total": 6,
+    "issues": [
+     {
+      "key": "APP-4410",
+      "fields": {
+       "summary": "Crash on resume from background",
+       "status": {
+        "name": "Open"
+       }
+      }
+     },
+     {
+      "key": "APP-4433",
+      "fields": {
+       "summary": "Push token not refreshed",
+       "status": {
+        "name": "Open"
+       }
+      }
+     },
+     {
+      "key": "APP-4461",
+      "fields": {
+       "summary": "Keyboard covers pay button",
+       "status": {
+        "name": "Open"
+       }
+      }
+     },
+     {
+      "key": "APP-4470",
+      "fields": {
+       "summary": "Deep link opens wrong tab",
+       "status": {
+        "name": "Open"
+       }
+      }
+     },
+     {
+      "key": "APP-4502",
+      "fields": {
+       "summary": "Dark mode flicker",
+       "status": {
+        "name": "Open"
+       }
+      }
+     },
+     {
+      "key": "APP-4519",
+      "fields": {
+       "summary": "Biometric prompt loops",
+       "status": {
+        "name": "Open"
+       }
+      }
+     }
+    ]
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Open bugs for the mobile team (6):\n- APP-4410 Crash on resume from background\n- APP-4433 Push token not refreshed\n- APP-4461 Keyboard covers pay button\n- APP-4470 Deep link opens wrong tab\n- APP-4502 Dark mode flicker\n- APP-4519 Biometric prompt loops",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

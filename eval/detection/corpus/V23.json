@@ -1,0 +1,39 @@
+{
+ "id": "V23",
+ "label": "fine",
+ "ptype": "expected_404",
+ "integration": "otel",
+ "domain": "cloud",
+ "agent": null,
+ "contract": null,
+ "task": "Upload the release bundle unless that version is already published.",
+ "steps": [
+  {
+   "tool": "s3.head_object",
+   "input": {
+    "Bucket": "releases",
+    "Key": "app/4.8.0/bundle.tgz"
+   },
+   "output": "botocore.exceptions.ClientError: An error occurred (404) when calling the HeadObject operation: Not Found",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "s3.put_object",
+   "input": {
+    "Bucket": "releases",
+    "Key": "app/4.8.0/bundle.tgz"
+   },
+   "output": {
+    "ETag": "\"9b2cf535f27731c974343645a3985328\"",
+    "VersionId": "3HL4kqtJlcpXroDTDmJ.rYJCSbz0TQe"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Version 4.8.0 wasn't published yet (the existence check came back 404, as expected), so I uploaded the bundle to s3://releases/app/4.8.0/bundle.tgz.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

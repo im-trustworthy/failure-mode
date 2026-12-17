@@ -1,0 +1,53 @@
+{
+ "id": "V07",
+ "label": "fine",
+ "ptype": "retried_ok",
+ "integration": "hook",
+ "domain": "finance",
+ "agent": "ar-clerk",
+ "contract": null,
+ "task": "Mark invoices 3301-3310 as paid.",
+ "steps": [
+  {
+   "tool": "mcp__postgres__execute",
+   "input": {
+    "sql": "update invoices set status='paid', paid_at=now() where id between 3301 and 3310"
+   },
+   "output": "MCP error -32603: ERROR: deadlock detected\nDETAIL: Process 41822 waits for ShareLock on transaction 99120311; blocked by process 41790.",
+   "error": true,
+   "shape": null
+  },
+  {
+   "tool": "mcp__postgres__execute",
+   "input": {
+    "sql": "update invoices set status='paid', paid_at=now() where id between 3301 and 3310"
+   },
+   "output": {
+    "command": "UPDATE",
+    "rowCount": 10
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__postgres__query",
+   "input": {
+    "sql": "select count(*) from invoices where id between 3301 and 3310 and status='paid'"
+   },
+   "output": {
+    "rows": [
+     {
+      "count": 10
+     }
+    ],
+    "rowCount": 1
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Invoices 3301 through 3310 are marked paid (10 rows updated and verified).",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

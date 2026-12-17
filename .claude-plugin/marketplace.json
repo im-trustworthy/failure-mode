@@ -1,0 +1,16 @@
+{
+  "name": "failuremode",
+  "description": "FailureMode for Claude Code: silent failure detection for AI agents. Catches answers that hide a failed or cut-off tool call.",
+  "owner": {
+    "name": "FailureMode",
+    "url": "https://github.com/im-trustworthy/failure-mode"
+  },
+  "plugins": [
+    {
+      "name": "failuremode",
+      "source": "./plugin",
+      "description": "Records what Claude Code's tools return and flags answers that hide a failed or cut-off tool call. Adds the FailureMode tools and skills for setup, the Inbox, contracts, and pausing or removing it.",
+      "category": "monitoring"
+    }
+  ]
+}

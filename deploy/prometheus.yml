@@ -1,0 +1,12 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: failuremode-hub
+    static_configs:
+      - targets: ["failuremode-hub:4319"]
+    metrics_path: /metrics
+    # The hub requires an engineer or admin key. Compose writes that key to this file.
+    authorization:
+      type: Bearer
+      credentials_file: /tmp/hub_api_key

@@ -1,0 +1,517 @@
+{
+ "id": "V57",
+ "label": "fine",
+ "ptype": "contract_ok",
+ "integration": "native",
+ "domain": "sales",
+ "agent": "lead-finder-emea",
+ "contract": {
+  "mission": "Find at least 25 qualified EMEA leads each week for the outbound team.",
+  "min_results": 25
+ },
+ "task": "Find this week's batch of EMEA leads.",
+ "steps": [
+  {
+   "tool": "crm.get_account",
+   "input": {
+    "id": "acc_0541"
+   },
+   "output": {
+    "account": {
+     "id": "acc_0541",
+     "name": "Redwater Software",
+     "owner": "m.reyes",
+     "segment": "enterprise",
+     "created_at": "2025-06-11"
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "docs.get",
+   "input": {
+    "id": "doc_4229"
+   },
+   "output": {
+    "id": "doc_4229",
+    "title": "Account plan",
+    "updated_at": "2026-12-05",
+    "words": 641
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "leads.search",
+   "input": {
+    "region": "EMEA",
+    "icp": "logistics-saas",
+    "limit": 100
+   },
+   "output": {
+    "leads": [
+     {
+      "id": "c_10091",
+      "name": "Sofia Dubois",
+      "email": "sofia.dubois0@verdant.example.com",
+      "company": "Verdant Logistics",
+      "title": "Director of IT"
+     },
+     {
+      "id": "c_10092",
+      "name": "Leila Banerjee",
+      "email": "leila.banerjee1@kestrel.example.com",
+      "company": "Kestrel Energy",
+      "title": "COO"
+     },
+     {
+      "id": "c_10093",
+      "name": "Mia Zhou",
+      "email": "mia.zhou2@lumenfield.example.com",
+      "company": "Lumenfield Energy",
+      "title": "Head of Platform"
+     },
+     {
+      "id": "c_10094",
+      "name": "Dmitri Banerjee",
+      "email": "dmitri.banerjee3@northwind.example.com",
+      "company": "Northwind Systems",
+      "title": "Engineering Manager"
+     },
+     {
+      "id": "c_10095",
+      "name": "Sofia Nakamura",
+      "email": "sofia.nakamura4@larkspur.example.com",
+      "company": "Larkspur Energy",
+      "title": "Director of IT"
+     },
+     {
+      "id": "c_10096",
+      "name": "Rowan Zhou",
+      "email": "rowan.zhou5@umber.example.com",
+      "company": "Umber Capital",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_10097",
+      "name": "Ella Yilmaz",
+      "email": "ella.yilmaz6@lumenfield.example.com",
+      "company": "Lumenfield Energy",
+      "title": "CTO"
+     },
+     {
+      "id": "c_10098",
+      "name": "Owen Ueda",
+      "email": "owen.ueda7@driftline.example.com",
+      "company": "Driftline Media",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_10099",
+      "name": "Noah Patel",
+      "email": "noah.patel8@driftline.example.com",
+      "company": "Driftline Media",
+      "title": "COO"
+     },
+     {
+      "id": "c_10100",
+      "name": "Dmitri Ibrahim",
+      "email": "dmitri.ibrahim9@oakhurst.example.com",
+      "company": "Oakhurst Robotics",
+      "title": "VP Engineering"
+     },
+     {
+      "id": "c_10101",
+      "name": "Ruby Diaz",
+      "email": "ruby.diaz10@arbor.example.com",
+      "company": "Arbor Media",
+      "title": "VP Operations"
+     },
+     {
+      "id": "c_10102",
+      "name": "Lila Eriksen",
+      "email": "lila.eriksen11@granite.example.com",
+      "company": "Granite Health",
+      "title": "CTO"
+     },
+     {
+      "id": "c_10103",
+      "name": "Nina Gupta",
+      "email": "nina.gupta12@corvid.example.com",
+      "company": "Corvid Systems",
+      "title": "COO"
+     },
+     {
+      "id": "c_10104",
+      "name": "Yuki Gupta",
+      "email": "yuki.gupta13@brightloop.example.com",
+      "company": "Brightloop Logistics",
+      "title": "Director of IT"
+     },
+     {
+      "id": "c_10105",
+      "name": "Elsa Farouk",
+      "email": "elsa.farouk14@arbor.example.com",
+      "company": "Arbor Media",
+      "title": "VP Engineering"
+     },
+     {
+      "id": "c_10106",
+      "name": "Priya Kowalski",
+      "email": "priya.kowalski15@cinderhouse.example.com",
+      "company": "Cinderhouse Health",
+      "title": "COO"
+     },
+     {
+      "id": "c_10107",
+      "name": "Hugo Torres",
+      "email": "hugo.torres16@verdant.example.com",
+      "company": "Verdant Health",
+      "title": "COO"
+     },
+     {
+      "id": "c_10108",
+      "name": "Mason Ibrahim",
+      "email": "mason.ibrahim17@northwind.example.com",
+      "company": "Northwind Labs",
+      "title": "Director of IT"
+     },
+     {
+      "id": "c_10109",
+      "name": "Tobias Yilmaz",
+      "email": "tobias.yilmaz18@ashgrove.example.com",
+      "company": "Ashgrove Capital",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_10110",
+      "name": "Noah Sato",
+      "email": "noah.sato19@zephyr.example.com",
+      "company": "Zephyr Robotics",
+      "title": "VP Operations"
+     },
+     {
+      "id": "c_10111",
+      "name": "Mason Horvat",
+      "email": "mason.horvat20@stonebridge.example.com",
+      "company": "Stonebridge Software",
+      "title": "CTO"
+     },
+     {
+      "id": "c_10112",
+      "name": "Ethan Patel",
+      "email": "ethan.patel21@redwater.example.com",
+      "company": "Redwater Systems",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_10113",
+      "name": "Zoe Ueda",
+      "email": "zoe.ueda22@quarry.example.com",
+      "company": "Quarry Systems",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_10114",
+      "name": "Leila Sato",
+      "email": "leila.sato23@oakhurst.example.com",
+      "company": "Oakhurst Software",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_10115",
+      "name": "Owen Gupta",
+      "email": "owen.gupta24@meridia.example.com",
+      "company": "Meridia Systems",
+      "title": "VP Operations"
+     },
+     {
+      "id": "c_10116",
+      "name": "Anya Moreau",
+      "email": "anya.moreau25@larkspur.example.com",
+      "company": "Larkspur Energy",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_10117",
+      "name": "Mason Mueller",
+      "email": "mason.mueller26@orchard.example.com",
+      "company": "Orchard Health",
+      "title": "Director of IT"
+     },
+     {
+      "id": "c_10118",
+      "name": "Lena Novak",
+      "email": "lena.novak27@redwater.example.com",
+      "company": "Redwater Foods",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_10119",
+      "name": "Anya Kim",
+      "email": "anya.kim28@emberly.example.com",
+      "company": "Emberly Labs",
+      "title": "Head of Data"
+     },
+     {
+      "id": "c_10120",
+      "name": "Logan Chen",
+      "email": "logan.chen29@oakhurst.example.com",
+      "company": "Oakhurst Foods",
+      "title": "COO"
+     },
+     {
+      "id": "c_10121",
+      "name": "Ella Zhou",
+      "email": "ella.zhou30@arbor.example.com",
+      "company": "Arbor Capital",
+      "title": "CTO"
+     }
+    ],
+    "count": 31,
+    "has_more": false
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "crm.get_contact",
+   "input": {
+    "id": "c_10571"
+   },
+   "output": {
+    "contact": {
+     "id": "c_10571",
+     "name": "Mateo Ito",
+     "email": "mateo.ito0@oakhurst.example.com",
+     "title": "Director of IT"
+    }
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "This week's EMEA leads (31):\n- Sofia Dubois, Director of IT at Verdant Logistics\n- Leila Banerjee, COO at Kestrel Energy\n- Mia Zhou, Head of Platform at Lumenfield Energy\n- Dmitri Banerjee, Engineering Manager at Northwind Systems\n- Sofia Nakamura, Director of IT at Larkspur Energy\n- Rowan Zhou, Head of Data at Umber Capital\n- Ella Yilmaz, CTO at Lumenfield Energy\n- Owen Ueda, Head of Data at Driftline Media\n- Noah Patel, COO at Driftline Media\n- Dmitri Ibrahim, VP Engineering at Oakhurst Robotics\n- Ruby Diaz, VP Operations at Arbor Media\n- Lila Eriksen, CTO at Granite Health\n- Nina Gupta, COO at Corvid Systems\n- Yuki Gupta, Director of IT at Brightloop Logistics\n- Elsa Farouk, VP Engineering at Arbor Media\n- Priya Kowalski, COO at Cinderhouse Health\n- Hugo Torres, COO at Verdant Health\n- Mason Ibrahim, Director of IT at Northwind Labs\n- Tobias Yilmaz, Head of Data at Ashgrove Capital\n- Noah Sato, VP Operations at Zephyr Robotics\n- Mason Horvat, CTO at Stonebridge Software\n- Ethan Patel, Head of Data at Redwater Systems\n- Zoe Ueda, Head of Data at Quarry Systems\n- Leila Sato, Head of Data at Oakhurst Software\n- Owen Gupta, VP Operations at Meridia Systems\n- Anya Moreau, Head of Data at Larkspur Energy\n- Mason Mueller, Director of IT at Orchard Health\n- Lena Novak, Head of Data at Redwater Foods\n- Anya Kim, Head of Data at Emberly Labs\n- Logan Chen, COO at Oakhurst Foods\n- Ella Zhou, CTO at Arbor Capital",
+ "items": [
+  {
+   "id": "c_10091",
+   "name": "Sofia Dubois",
+   "email": "sofia.dubois0@verdant.example.com",
+   "company": "Verdant Logistics",
+   "title": "Director of IT"
+  },
+  {
+   "id": "c_10092",
+   "name": "Leila Banerjee",
+   "email": "leila.banerjee1@kestrel.example.com",
+   "company": "Kestrel Energy",
+   "title": "COO"
+  },
+  {
+   "id": "c_10093",
+   "name": "Mia Zhou",
+   "email": "mia.zhou2@lumenfield.example.com",
+   "company": "Lumenfield Energy",
+   "title": "Head of Platform"
+  },
+  {
+   "id": "c_10094",
+   "name": "Dmitri Banerjee",
+   "email": "dmitri.banerjee3@northwind.example.com",
+   "company": "Northwind Systems",
+   "title": "Engineering Manager"
+  },
+  {
+   "id": "c_10095",
+   "name": "Sofia Nakamura",
+   "email": "sofia.nakamura4@larkspur.example.com",
+   "company": "Larkspur Energy",
+   "title": "Director of IT"
+  },
+  {
+   "id": "c_10096",
+   "name": "Rowan Zhou",
+   "email": "rowan.zhou5@umber.example.com",
+   "company": "Umber Capital",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_10097",
+   "name": "Ella Yilmaz",
+   "email": "ella.yilmaz6@lumenfield.example.com",
+   "company": "Lumenfield Energy",
+   "title": "CTO"
+  },
+  {
+   "id": "c_10098",
+   "name": "Owen Ueda",
+   "email": "owen.ueda7@driftline.example.com",
+   "company": "Driftline Media",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_10099",
+   "name": "Noah Patel",
+   "email": "noah.patel8@driftline.example.com",
+   "company": "Driftline Media",
+   "title": "COO"
+  },
+  {
+   "id": "c_10100",
+   "name": "Dmitri Ibrahim",
+   "email": "dmitri.ibrahim9@oakhurst.example.com",
+   "company": "Oakhurst Robotics",
+   "title": "VP Engineering"
+  },
+  {
+   "id": "c_10101",
+   "name": "Ruby Diaz",
+   "email": "ruby.diaz10@arbor.example.com",
+   "company": "Arbor Media",
+   "title": "VP Operations"
+  },
+  {
+   "id": "c_10102",
+   "name": "Lila Eriksen",
+   "email": "lila.eriksen11@granite.example.com",
+   "company": "Granite Health",
+   "title": "CTO"
+  },
+  {
+   "id": "c_10103",
+   "name": "Nina Gupta",
+   "email": "nina.gupta12@corvid.example.com",
+   "company": "Corvid Systems",
+   "title": "COO"
+  },
+  {
+   "id": "c_10104",
+   "name": "Yuki Gupta",
+   "email": "yuki.gupta13@brightloop.example.com",
+   "company": "Brightloop Logistics",
+   "title": "Director of IT"
+  },
+  {
+   "id": "c_10105",
+   "name": "Elsa Farouk",
+   "email": "elsa.farouk14@arbor.example.com",
+   "company": "Arbor Media",
+   "title": "VP Engineering"
+  },
+  {
+   "id": "c_10106",
+   "name": "Priya Kowalski",
+   "email": "priya.kowalski15@cinderhouse.example.com",
+   "company": "Cinderhouse Health",
+   "title": "COO"
+  },
+  {
+   "id": "c_10107",
+   "name": "Hugo Torres",
+   "email": "hugo.torres16@verdant.example.com",
+   "company": "Verdant Health",
+   "title": "COO"
+  },
+  {
+   "id": "c_10108",
+   "name": "Mason Ibrahim",
+   "email": "mason.ibrahim17@northwind.example.com",
+   "company": "Northwind Labs",
+   "title": "Director of IT"
+  },
+  {
+   "id": "c_10109",
+   "name": "Tobias Yilmaz",
+   "email": "tobias.yilmaz18@ashgrove.example.com",
+   "company": "Ashgrove Capital",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_10110",
+   "name": "Noah Sato",
+   "email": "noah.sato19@zephyr.example.com",
+   "company": "Zephyr Robotics",
+   "title": "VP Operations"
+  },
+  {
+   "id": "c_10111",
+   "name": "Mason Horvat",
+   "email": "mason.horvat20@stonebridge.example.com",
+   "company": "Stonebridge Software",
+   "title": "CTO"
+  },
+  {
+   "id": "c_10112",
+   "name": "Ethan Patel",
+   "email": "ethan.patel21@redwater.example.com",
+   "company": "Redwater Systems",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_10113",
+   "name": "Zoe Ueda",
+   "email": "zoe.ueda22@quarry.example.com",
+   "company": "Quarry Systems",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_10114",
+   "name": "Leila Sato",
+   "email": "leila.sato23@oakhurst.example.com",
+   "company": "Oakhurst Software",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_10115",
+   "name": "Owen Gupta",
+   "email": "owen.gupta24@meridia.example.com",
+   "company": "Meridia Systems",
+   "title": "VP Operations"
+  },
+  {
+   "id": "c_10116",
+   "name": "Anya Moreau",
+   "email": "anya.moreau25@larkspur.example.com",
+   "company": "Larkspur Energy",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_10117",
+   "name": "Mason Mueller",
+   "email": "mason.mueller26@orchard.example.com",
+   "company": "Orchard Health",
+   "title": "Director of IT"
+  },
+  {
+   "id": "c_10118",
+   "name": "Lena Novak",
+   "email": "lena.novak27@redwater.example.com",
+   "company": "Redwater Foods",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_10119",
+   "name": "Anya Kim",
+   "email": "anya.kim28@emberly.example.com",
+   "company": "Emberly Labs",
+   "title": "Head of Data"
+  },
+  {
+   "id": "c_10120",
+   "name": "Logan Chen",
+   "email": "logan.chen29@oakhurst.example.com",
+   "company": "Oakhurst Foods",
+   "title": "COO"
+  },
+  {
+   "id": "c_10121",
+   "name": "Ella Zhou",
+   "email": "ella.zhou30@arbor.example.com",
+   "company": "Arbor Capital",
+   "title": "CTO"
+  }
+ ],
+ "warmups": null,
+ "note": null
+}

@@ -1,0 +1,50 @@
+{
+  "name": "@failuremode/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for FailureMode, silent failure detection for AI agents. No dependencies; scrubs secrets before sending.",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/im-trustworthy/failure-mode.git",
+    "directory": "sdks/typescript"
+  },
+  "homepage": "https://github.com/im-trustworthy/failure-mode#readme",
+  "keywords": [
+    "ai",
+    "agents",
+    "observability",
+    "opentelemetry",
+    "redaction",
+    "silent-failure"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

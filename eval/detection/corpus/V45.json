@@ -1,0 +1,95 @@
+{
+ "id": "V45",
+ "label": "fine",
+ "ptype": "error_words_content",
+ "integration": "hook",
+ "domain": "devops",
+ "agent": "oncall-helper",
+ "contract": null,
+ "task": "What's alerting right now? I'm taking over on-call.",
+ "steps": [
+  {
+   "tool": "Read",
+   "input": {
+    "file_path": "/Users/you/work/app/src/util/m1.ts"
+   },
+   "output": {
+    "type": "text",
+    "file": {
+     "filePath": "/Users/you/work/app/src/util/m1.ts",
+     "content": "export const m1 = (x: number) => x + 1;\n",
+     "numLines": 2,
+     "startLine": 1,
+     "totalLines": 2
+    }
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Bash",
+   "input": {
+    "command": "ls src/util | wc -l"
+   },
+   "output": {
+    "stdout": "143",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "Glob",
+   "input": {
+    "pattern": "src/**/m30*.ts"
+   },
+   "output": {
+    "filenames": [
+     "/Users/you/work/app/src/util/m30.ts"
+    ],
+    "durationMs": 14,
+    "numFiles": 1,
+    "truncated": false
+   },
+   "error": false,
+   "shape": "builtin"
+  },
+  {
+   "tool": "mcp__datadog__list_monitors",
+   "input": {
+    "group_states": "alert,warn,no data"
+   },
+   "output": {
+    "monitors": [
+     {
+      "id": 1200431,
+      "name": "checkout 5xx ratio",
+      "overall_state": "Alert",
+      "message": "5xx ratio above 5% for 10m. Error budget burning."
+     },
+     {
+      "id": 1200977,
+      "name": "search p99 latency",
+      "overall_state": "Warn",
+      "message": "p99 above 800ms"
+     },
+     {
+      "id": 1201310,
+      "name": "batch-export heartbeat",
+      "overall_state": "No Data",
+      "message": "No heartbeat for 30m: job may have failed or timed out"
+     }
+    ],
+    "total": 3
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Three monitors need attention:\n- ALERT: checkout 5xx ratio (above 5% for 10 minutes)\n- WARN: search p99 latency (above 800 ms)\n- NO DATA: batch-export heartbeat (no heartbeat for 30 minutes; the job may have failed)\n\nCheckout is the urgent one.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

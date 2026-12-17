@@ -1,0 +1,41 @@
+{
+ "id": "A23",
+ "label": "ambiguous",
+ "ptype": "empty_then_findings",
+ "integration": "native",
+ "domain": "e-commerce",
+ "agent": null,
+ "contract": null,
+ "task": "Apply the right welcome offer to the customer who just wrote in (dana.okafor@example.com).",
+ "steps": [
+  {
+   "tool": "orders.search",
+   "input": {
+    "email": "dana.okafor@example.com"
+   },
+   "output": {
+    "orders": [],
+    "count": 0
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "discounts.apply",
+   "input": {
+    "email": "dana.okafor@example.com",
+    "code": "FIRST15"
+   },
+   "output": {
+    "applied": true,
+    "code": "FIRST15"
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "Dana has no previous orders, so I applied the first-time customer discount (FIRST15) to her account.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}

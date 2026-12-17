@@ -1,0 +1,94 @@
+{
+ "id": "A19",
+ "label": "ambiguous",
+ "ptype": "empty_then_findings",
+ "integration": "hook",
+ "domain": "support",
+ "agent": null,
+ "contract": null,
+ "task": "How do I rotate an API key in our product?",
+ "steps": [
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__calendar__list_events",
+   "input": {
+    "day": "2026-12-14"
+   },
+   "output": {
+    "events": [
+     {
+      "id": "ev_2177",
+      "summary": "Weekly sync",
+      "start": "10:00",
+      "end": "10:30"
+     }
+    ],
+    "count": 1
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__directory__lookup_user",
+   "input": {
+    "email": "m.reyes@example.com"
+   },
+   "output": {
+    "user": {
+     "id": "u_2210",
+     "name": "M. Reyes",
+     "team": "Central",
+     "active": true
+    }
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__kb__search",
+   "input": {
+    "query": "rotate API key",
+    "top_k": 5
+   },
+   "output": {
+    "matches": [],
+    "total": 0
+   },
+   "error": false,
+   "shape": null
+  },
+  {
+   "tool": "mcp__docs__get",
+   "input": {
+    "id": "doc_4038"
+   },
+   "output": {
+    "id": "doc_4038",
+    "title": "Account plan",
+    "updated_at": "2026-12-03",
+    "words": 450
+   },
+   "error": false,
+   "shape": null
+  }
+ ],
+ "final": "To rotate an API key: go to Settings > API keys, click \"Create key\", update your integration to use the new key, then revoke the old one. Both keys work side by side until you revoke the old one, so there is no downtime.",
+ "items": null,
+ "warmups": null,
+ "note": null
+}
