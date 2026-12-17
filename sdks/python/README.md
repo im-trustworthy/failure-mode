@@ -4,7 +4,13 @@ Zero-dependency Python SDK (standard library only, Python 3.9+) for **FailureMod
 
 The SDK sends runs to a FailureMode companion (`failuremode local`, default `http://127.0.0.1:4318`) or a hub. Start one first. For a companion on another address, pass `endpoint="http://127.0.0.1:4400"` to `FailureModeClient`, or set `FAILUREMODE_URL` or `FAILUREMODE_LOCAL_URL`. Both SDKs read both variables. When both are set, `FAILUREMODE_LOCAL_URL` wins.
 
-## Install (Local Editable / Development)
+## Install
+
+```bash
+pip install failuremode
+```
+
+To work on the SDK itself, install it from a checkout of this repo:
 
 ```bash
 pip install -e ./sdks/python

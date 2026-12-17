@@ -37,8 +37,8 @@ that half of it was missing.
 unless you turn on a hub, an alert or a model-backed critic yourself.
 
 **Status: pre-1.0 (`0.1.0`).** Install it with one command, or build it from source. The release
-binaries are not notarized by Apple yet, there is no Homebrew tap, and the SDKs are installed from
-a checkout. Detection rules, redaction patterns and the storage format can still change. The
+binaries are not notarized by Apple yet, and there is no Homebrew tap. Detection rules, redaction
+patterns and the storage format can still change. The
 [roadmap](ROADMAP.md) says what is shipped and what is left before 1.0.
 
 ## Pick your path
@@ -542,14 +542,11 @@ Each guide is a short walkthrough with screenshots.
 | Ollama, LM Studio, vLLM, llama.cpp | [Local models](docs/guides/local-llm.md) | A proxy in front of the local server |
 | Grok Bot, OpenAI Dots, Claude Duet, Meta Muse | [Cloud bots](docs/guides/cloud-agents.md) | A wrapper around the remote tools they call |
 
-**In your own code.** There are two small SDKs with no dependencies. Install them from a checkout
-of this repository, because they are not on npm or PyPI yet. The TypeScript one is built once
-first, because the checkout holds only its source:
+**In your own code.** There are two small SDKs with no dependencies, one on npm and one on PyPI:
 
 ```bash
-(cd sdks/typescript && npm ci && npm run build)
-npm install ./sdks/typescript
-pip install -e ./sdks/python
+npm install @failuremode/sdk
+pip install failuremode
 ```
 
 ```ts

@@ -6,9 +6,12 @@ The SDK sends runs to a FailureMode companion (`failuremode local`, default `htt
 
 ## Install
 
-`@failuremode/sdk` is not published to npm yet. From a checkout of this repo, build it once, then
-install it. The checkout holds only the source, so without the build the import fails with
-`ERR_MODULE_NOT_FOUND`:
+```bash
+npm install @failuremode/sdk
+```
+
+To work on the SDK itself, install it from a checkout of this repo. Build it once first: the
+checkout holds only the source, so without the build the import fails with `ERR_MODULE_NOT_FOUND`.
 
 ```bash
 (cd sdks/typescript && npm ci && npm run build)

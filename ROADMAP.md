@@ -82,7 +82,7 @@ FailureMode is pre-1.0. The current version is `0.1.0`. Everything under "Shippe
 2. **Harden the live critic providers.** `--critic anthropic` holds the answer to a fixed JSON shape, retries rate limits and overloads, and names the right next step for each error. Still to do: the same error handling for `--critic gemini`, measured prompt precision on messy traces, and a way to finish the model check after answering a client that cannot wait for it.
 3. **Exercise every capture adapter against live agents.** Streaming and protocol edge cases in `wrap`, `wrap-http`, `hook`, and `proxy` across Claude Code, Grok, OpenAI, and Anthropic clients.
 4. **Signed binaries.** `v0.1.0` is published and the one-line installer downloads it. The macOS binaries are not code signed or notarized, so Gatekeeper blocks a copy downloaded in a browser.
-5. **Package registries.** A Homebrew tap, `@failuremode/sdk` on npm, and `failuremode` on PyPI. The release workflow already builds and checks both packages, and uploads each only when its registry token (`PYPI_API_TOKEN`, `NPM_TOKEN`) is configured. A pre-release tag never uploads them. Nothing has been published to a registry.
+5. **A Homebrew tap.** `@failuremode/sdk` is on npm and `failuremode` is on PyPI: the release workflow builds and checks both packages, and uploads each only when its registry token (`PYPI_API_TOKEN`, `NPM_TOKEN`) is configured. A pre-release tag never uploads them. There is no Homebrew tap yet.
 6. **A stable storage schema** with versioned migrations.
 7. **Tests for the PostgreSQL store and the deploy templates.**
 
