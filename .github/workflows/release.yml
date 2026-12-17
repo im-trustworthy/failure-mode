@@ -505,6 +505,6 @@ jobs:
           if [ -n "$(npm view "$name@$version" version 2>/dev/null)" ]; then
             echo "$name $version is already on npm and was left as it is." >> "$GITHUB_STEP_SUMMARY"
           else
-            npm publish "$tarball" --access public
+            npm publish "./$tarball" --access public
             echo "Published $name $version to npm." >> "$GITHUB_STEP_SUMMARY"
           fi
